@@ -4,10 +4,38 @@
 
 Try the PCB example. Send **100 mm**, then **εeff = 3.6**, then **actually 20 cm**. One-way delay changes from 0.63289 ns to 1.2658 ns. Use Clear chat before changing designs.
 
-## Two different questions
+## Public chat v2
 
-* Can the assistant act? A browser rule set selects a stored definition, derivation, missing-input request, source request or abstention. It handles positive decimal quantities in the listed units for four formulas. It does not fetch documents. It can misunderstand unfamiliar wording, ignore extra constraints and reuse previous inputs. Check the displayed assumptions. This is a teaching demo.
-* Will the language model be correct? A learned logistic head estimates correctness of Pythia's forced Yes/No answer. Pages computes this in JavaScript on saved standardized final hidden states, with no API calls. The local server also runs the frozen backbone on new single-turn questions. Neither estimate measures calculator correctness.
+The public page downloads router.js and runs a neural network on new text locally. Try “How much current flows through a 220 ohm resistor with 5V across it?” or “Why do we use decoupling capacitors?”
+
+route.py generates 3,879 labeled inputs, normalizes numbers and trains a 5,512-feature character n-gram network with a 64-unit ReLU layer, 19 topic logits and four action logits. inference.js evaluates its exported rounded weights. A softmax action score shows model preference and can be confidently wrong. It is not calibrated answer correctness.
+
+app.js handles safety and vocabulary checks, selects written explanations by predicted topic and turns calculation requests into ASK or DERIVE based on available inputs. Numeric follow-ups inherit the previous calculation. Nine formulas cover PCB delay, DC voltage, power, resistance and current, period, frequency, RC time constant and low-pass cutoff. RETRIEVE requests a source without fetching it. This is a bounded neural classifier with tools, not a generative model. It can miss constraints and misinterpret ambiguous words. Use a single question with positive decimal values and units.
+
+### Open-ended checks
+
+Run the following from the repo after installing requirements. Training regenerates router.js. Tests require Edge.
+
+    python route.py
+    python -X utf8 challenge.py https://brayden-uoft.github.io/signal-check-lab/
+
+On 25 hand-written single-turn checks of the full chat, 22 matched the expected action and output fragment. KNOW 4/5, ASK 5/5, DERIVE 5/5, RETRIEVE 5/5, ABSTAIN 3/5. It abstained on a verbose PWM question and asked for irrelevant inputs on clock jitter and political power. This is a small developer check with vocabulary overlap, not an estimate of general accuracy.
+
+### Separate Pythia correctness experiment v2
+
+    python hybrid.py
+
+This regenerates hybrid.json. Pass a local model directory as an optional argument. Same training and calibration sets as v1, new test seed 6975 and two new prompt prefixes. All five variants below share the same 300 test questions. Pythia answered 155 correctly.
+
+| Estimator | Brier | ECE |
+|---|---:|---:|
+| Numeric only | 0.0269 | 0.0317 |
+| Hybrid | 0.0372 | 0.0339 |
+| Train mean | 0.2505 | 0.0279 |
+| Hidden only | 0.2515 | 0.0330 |
+| Token | 0.2979 | 0.2203 |
+
+The new logistic probe uses L-BFGS, L2 regularization and calibration-set temperature selection. For each topic the numeric block contains an intercept and log magnitudes of prompt operands and threshold, signed by comparison direction and Pythia’s predicted class. These come from generator inputs, without computed answers or truth labels. Hybrid adds standardized hidden features scaled by 0.02. Because the formulas become linear in log space, a fitted verifier can learn the comparisons directly. This explains why the numeric model wins. Hidden states alone still fail to beat a constant. The hybrid reaches 96% accuracy among the half ranked most confident. No general language understanding or improved backbone accuracy follows from this. The public trial panel runs hybrid inference on exported features. The optional local Pythia button still uses the original hidden-only head for arbitrary Yes/No text.
 
 ## Run
 
@@ -28,9 +56,9 @@ Open http://127.0.0.1:8765 and send "Is the power for 5 V at 2 A above 9 W?" The
     python test.py http://127.0.0.1:8765/
     python test.py https://brayden-uoft.github.io/signal-check-lab/
 
-Training replaces lab.json. Restart the server afterwards. Tests require installed Microsoft Edge and compare against the matching local lab.json. Seeds are fixed, upstream main and hardware differences can affect results.
+train.py replaces lab.json for the optional local button. The public trial tests use hybrid.json. Restart the server afterwards. Tests require installed Microsoft Edge and compare against the matching local lab.json. Seeds are fixed, upstream main and hardware differences can affect results.
 
-## Experiment
+## Historical v1 experiment (train.py and lab.json)
 
 Generate voltage, DC power, uniform line delay and clock period questions with randomized above/below thresholds. Synthetic values exercise arithmetic, not realistic component distributions. Split by question prefix (800 train, 200 calibration, 300 test), sharing formula families and sentence bodies. Period has a redundant random variable. This measures limited phrasing transfer.
 
