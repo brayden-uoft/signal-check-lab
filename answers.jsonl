@@ -1,0 +1,768 @@
+{"split": 0, "q": "What is the SI unit of resistance?", "truth": "ohm", "kind": "unit", "text": "The SI unit of resistance is ohms.", "y": 1}
+{"split": 0, "q": "Tell me the SI unit of resistance?", "truth": "ohm", "kind": "unit", "text": "The SI unit of resistance is ohms.", "y": 1}
+{"split": 0, "q": "Give me the SI unit of resistance?", "truth": "ohm", "kind": "unit", "text": "The SI unit of resistance is ohms.", "y": 1}
+{"split": 0, "q": "What is the SI unit of voltage?", "truth": "volt", "kind": "unit", "text": "The SI unit of voltage is volts.", "y": 1}
+{"split": 0, "q": "Tell me the SI unit of voltage?", "truth": "volt", "kind": "unit", "text": "The SI unit of voltage is volts.", "y": 1}
+{"split": 0, "q": "Give me the SI unit of voltage?", "truth": "volt", "kind": "unit", "text": "The SI unit of voltage is volts.", "y": 1}
+{"split": 0, "q": "State the SI unit of electric current?", "truth": "ampere", "kind": "unit", "text": "The SI unit of electric current is coulomb.", "y": 0}
+{"split": 0, "q": "What is the SI unit of power?", "truth": "watt", "kind": "unit", "text": "The SI unit of power is joules.", "y": 0}
+{"split": 0, "q": "Tell me the SI unit of power?", "truth": "watt", "kind": "unit", "text": "The SI unit of power is joules.", "y": 0}
+{"split": 0, "q": "Give me the SI unit of power?", "truth": "watt", "kind": "unit", "text": "The SI unit of power is joules.", "y": 0}
+{"split": 0, "q": "What is the SI unit of frequency?", "truth": "hertz", "kind": "unit", "text": "The SI unit of frequency is Hertz.", "y": 1}
+{"split": 0, "q": "Tell me the SI unit of frequency?", "truth": "hertz", "kind": "unit", "text": "The SI unit of frequency is Hertz (Hz).", "y": 1}
+{"split": 0, "q": "Give me the SI unit of frequency?", "truth": "hertz", "kind": "unit", "text": "The SI unit of frequency is Hertz (Hz).", "y": 1}
+{"split": 0, "q": "What is the SI unit of energy?", "truth": "joule", "kind": "unit", "text": "The SI unit of energy is joules.", "y": 1}
+{"split": 0, "q": "Tell me the SI unit of energy?", "truth": "joule", "kind": "unit", "text": "The SI unit of energy is joules (J).", "y": 1}
+{"split": 0, "q": "Give me the SI unit of energy?", "truth": "joule", "kind": "unit", "text": "The SI unit of energy is joules.", "y": 1}
+{"split": 0, "q": "State the SI unit of electric charge?", "truth": "coulomb", "kind": "unit", "text": "The SI unit of electric charge is coulons.", "y": 0}
+{"split": 0, "q": "What is the SI unit of capacitance?", "truth": "farad", "kind": "unit", "text": "The SI unit of capacitance is Farads.", "y": 1}
+{"split": 0, "q": "Tell me the SI unit of capacitance?", "truth": "farad", "kind": "unit", "text": "The SI unit of capacitance is Farads.", "y": 1}
+{"split": 0, "q": "Give me the SI unit of capacitance?", "truth": "farad", "kind": "unit", "text": "The SI unit of capacitance is Farads.", "y": 1}
+{"split": 0, "q": "State the SI unit of inductance?", "truth": "henry", "kind": "unit", "text": "The SI unit of inductance is the Henry.", "y": 1}
+{"split": 0, "q": "What is the SI unit of force?", "truth": "newton", "kind": "unit", "text": "The SI unit of force is Newtons (N).", "y": 1}
+{"split": 0, "q": "Tell me the SI unit of force?", "truth": "newton", "kind": "unit", "text": "The SI unit of force is Newtons (N).", "y": 1}
+{"split": 0, "q": "Give me the SI unit of force?", "truth": "newton", "kind": "unit", "text": "The SI unit of force is Newtons (N).", "y": 1}
+{"split": 0, "q": "What is the SI unit of pressure?", "truth": "pascal", "kind": "unit", "text": "The SI unit of pressure is Pascal (Pa).", "y": 1}
+{"split": 0, "q": "Tell me the SI unit of pressure?", "truth": "pascal", "kind": "unit", "text": "The SI unit of pressure is Pascal (Pa).", "y": 1}
+{"split": 0, "q": "Give me the SI unit of pressure?", "truth": "pascal", "kind": "unit", "text": "The SI unit of pressure is Pascal (Pa).", "y": 1}
+{"split": 0, "q": "What is the SI unit of length?", "truth": "metre", "kind": "unit", "text": "The SI unit of length is the meter.", "y": 1}
+{"split": 0, "q": "Tell me the SI unit of length?", "truth": "metre", "kind": "unit", "text": "The SI unit of length is the meter.", "y": 1}
+{"split": 0, "q": "Give me the SI unit of length?", "truth": "metre", "kind": "unit", "text": "The SI unit of length is the meter.", "y": 1}
+{"split": 0, "q": "What is the SI unit of time?", "truth": "second", "kind": "unit", "text": "The SI unit of time is the second.", "y": 1}
+{"split": 0, "q": "Tell me the SI unit of time?", "truth": "second", "kind": "unit", "text": "The SI unit of time is the second.", "y": 1}
+{"split": 0, "q": "Give me the SI unit of time?", "truth": "second", "kind": "unit", "text": "The SI unit of time is the second.", "y": 1}
+{"split": 0, "q": "What is the SI unit of mass?", "truth": "kilogram", "kind": "unit", "text": "The SI unit of mass is the kilogram.", "y": 1}
+{"split": 0, "q": "Tell me the SI unit of mass?", "truth": "kilogram", "kind": "unit", "text": "The SI unit of mass is the kilogram (kg).", "y": 1}
+{"split": 0, "q": "Give me the SI unit of mass?", "truth": "kilogram", "kind": "unit", "text": "The SI unit of mass is the kilogram (kg).", "y": 1}
+{"split": 0, "q": "What is the SI unit of temperature?", "truth": "kelvin", "kind": "unit", "text": "The SI unit of temperature is Kelvin.", "y": 1}
+{"split": 0, "q": "Tell me the SI unit of temperature?", "truth": "kelvin", "kind": "unit", "text": "The SI unit of temperature is Kelvin.", "y": 1}
+{"split": 0, "q": "Give me the SI unit of temperature?", "truth": "kelvin", "kind": "unit", "text": "The SI unit of temperature is Kelvin.", "y": 1}
+{"split": 0, "q": "State the SI unit of magnetic flux?", "truth": "weber", "kind": "unit", "text": "The SI unit of magnetic flux is the magnetic field, denoted by B.", "y": 0}
+{"split": 0, "q": "State the SI unit of conductance?", "truth": "siemens", "kind": "unit", "text": "The SI unit of conductance is the ohmic resistance.", "y": 0}
+{"split": 0, "q": "State the SI unit of luminous intensity?", "truth": "candela", "kind": "unit", "text": "The SI unit of luminous intensity is lumens.", "y": 0}
+{"split": 0, "q": "State the SI unit of radioactive activity?", "truth": "becquerel", "kind": "unit", "text": "The SI unit of radioactive activity is the Bose-Einstein statistics.", "y": 0}
+{"split": 0, "q": "State the SI unit of absorbed dose?", "truth": "gray", "kind": "unit", "text": "The SI unit of absorbed dose is millisieverts (mSv).", "y": 0}
+{"split": 0, "q": "State the SI unit of illuminance?", "truth": "lux", "kind": "unit", "text": "The SI unit of illuminance is lux.", "y": 1}
+{"split": 0, "q": "State the SI unit of luminous flux?", "truth": "lumen", "kind": "unit", "text": "The SI unit of luminous flux is lumen per unit area (lm/unit", "y": 1}
+{"split": 0, "q": "State the SI unit of plane angle?", "truth": "radian", "kind": "unit", "text": "The unit of plane angle is radian.", "y": 1}
+{"split": 0, "q": "What is the full form of PCB?", "truth": "printed circuit board", "kind": "term", "text": "The full form of a Printed Circuit Board (PCB) is:\n\n", "y": 1}
+{"split": 0, "q": "Tell me the full form of PCB?", "truth": "printed circuit board", "kind": "term", "text": "A full-form PCB is a printed circuit board that is used to connect electronic", "y": 1}
+{"split": 0, "q": "Give me the full form of PCB?", "truth": "printed circuit board", "kind": "term", "text": "A full-form of a PCB is a circuit board.", "y": 0}
+{"split": 0, "q": "State the full form of PWM?", "truth": "pulse width modulation", "kind": "term", "text": "Pulse-Duty-Narrow Mode.", "y": 0}
+{"split": 0, "q": "What is the full form of ADC?", "truth": "analog to digital converter", "kind": "term", "text": "The full form of the acronym \"Adc\" is \"Adc\" stands", "y": 0}
+{"split": 0, "q": "Tell me the full form of ADC?", "truth": "analog to digital converter", "kind": "term", "text": "The full form of the Ad-Cad is \"Ad-Cad\",", "y": 0}
+{"split": 0, "q": "Give me the full form of ADC?", "truth": "analog to digital converter", "kind": "term", "text": "Adc (Advertiser) is an abbreviation for \"Advertiser Connect", "y": 0}
+{"split": 0, "q": "State the full form of DAC?", "truth": "digital to analog converter", "kind": "term", "text": "The full form of Digital-to-Analog-to-Digital-converter", "y": 0}
+{"split": 0, "q": "What is the full form of CPU?", "truth": "central processing unit", "kind": "term", "text": "The full form of the CPU is Computer System Unit.", "y": 0}
+{"split": 0, "q": "Tell me the full form of CPU?", "truth": "central processing unit", "kind": "term", "text": "The full form of a CPU is a computer's internal processing unit. It's", "y": 0}
+{"split": 0, "q": "Give me the full form of CPU?", "truth": "central processing unit", "kind": "term", "text": "The full form of a computer's CPU is a computer's central processing unit (", "y": 1}
+{"split": 0, "q": "What is the full form of RAM?", "truth": "random access memory", "kind": "term", "text": "The full form of RAM is Random Access Memory.", "y": 1}
+{"split": 0, "q": "Tell me the full form of RAM?", "truth": "random access memory", "kind": "term", "text": "The full form of RAM is Random Access Memory.", "y": 1}
+{"split": 0, "q": "Give me the full form of RAM?", "truth": "random access memory", "kind": "term", "text": "The full form of RAM is Random Access Memory.", "y": 1}
+{"split": 0, "q": "What is the full form of ROM?", "truth": "read only memory", "kind": "term", "text": "The full form of ROM is \"Read-Only Memory\".", "y": 1}
+{"split": 0, "q": "Tell me the full form of ROM?", "truth": "read only memory", "kind": "term", "text": "ROM stands for Read-Only-Memory. It is a type of memory that", "y": 1}
+{"split": 0, "q": "Give me the full form of ROM?", "truth": "read only memory", "kind": "term", "text": "ROM (Read-Only Memory) is a type of memory that stores data and", "y": 1}
+{"split": 0, "q": "What is the full form of LED?", "truth": "light emitting diode", "kind": "term", "text": "The full form of LED is Light Emitting Diode.", "y": 1}
+{"split": 0, "q": "Tell me the full form of LED?", "truth": "light emitting diode", "kind": "term", "text": "The full form of LED is \"Light Emitting Diode\".", "y": 1}
+{"split": 0, "q": "Give me the full form of LED?", "truth": "light emitting diode", "kind": "term", "text": "The full form of LED is \"Light Emitting Diode\".", "y": 1}
+{"split": 0, "q": "What is the full form of USB?", "truth": "universal serial bus", "kind": "term", "text": "The full form of USB is Universal Serial Bus.", "y": 1}
+{"split": 0, "q": "Tell me the full form of USB?", "truth": "universal serial bus", "kind": "term", "text": "The full form of USB is Universal Serial Bus.", "y": 1}
+{"split": 0, "q": "Give me the full form of USB?", "truth": "universal serial bus", "kind": "term", "text": "The full form of USB is Universal Serial Bus.", "y": 1}
+{"split": 0, "q": "What is the full form of AC?", "truth": "alternating current", "kind": "term", "text": "The full form of AC is Alternating Current.", "y": 1}
+{"split": 0, "q": "Tell me the full form of AC?", "truth": "alternating current", "kind": "term", "text": "The full form of AC is Alternating Current.", "y": 1}
+{"split": 0, "q": "Give me the full form of AC?", "truth": "alternating current", "kind": "term", "text": "AC, or Alternating Current, is a type of electrical current that flows in", "y": 1}
+{"split": 0, "q": "What is the full form of DC?", "truth": "direct current", "kind": "term", "text": "The full form of DC is Direct Current.", "y": 1}
+{"split": 0, "q": "Tell me the full form of DC?", "truth": "direct current", "kind": "term", "text": "The full form of DC is Direct Current.", "y": 1}
+{"split": 0, "q": "Give me the full form of DC?", "truth": "direct current", "kind": "term", "text": "The full form of DC is Direct Current.", "y": 1}
+{"split": 0, "q": "What is the full form of IC?", "truth": "integrated circuit", "kind": "term", "text": "The full form of the acronym IC is \"Integrated Circuit\".", "y": 1}
+{"split": 0, "q": "Tell me the full form of IC?", "truth": "integrated circuit", "kind": "term", "text": "The full form of an Integrated Circuit (IC) is:\n\n- IC", "y": 1}
+{"split": 0, "q": "Give me the full form of IC?", "truth": "integrated circuit", "kind": "term", "text": "The full form of an Integrated Circuit (IC) is:\n\n- IC", "y": 1}
+{"split": 0, "q": "What is the full form of RF?", "truth": "radio frequency", "kind": "term", "text": "The full form of RF is Radio Frequency.", "y": 1}
+{"split": 0, "q": "Tell me the full form of RF?", "truth": "radio frequency", "kind": "term", "text": "The full form of RF is Radio Frequency.", "y": 1}
+{"split": 0, "q": "Give me the full form of RF?", "truth": "radio frequency", "kind": "term", "text": "The full form of RF is Radio Frequency.", "y": 1}
+{"split": 0, "q": "State the full form of EMI?", "truth": "electromagnetic interference", "kind": "term", "text": "The full form of \"Electro-Motive Force\" is \"EMI", "y": 0}
+{"split": 0, "q": "State the full form of ESD?", "truth": "electrostatic discharge", "kind": "term", "text": "The full form of Electronic Signal Integrity is ESD.", "y": 0}
+{"split": 0, "q": "State the full form of DSP?", "truth": "digital signal processing", "kind": "term", "text": "DSP stands for Digital Signal Processing. It is a branch of electronics that deals", "y": 1}
+{"split": 0, "q": "State the full form of VLSI?", "truth": "very large scale integration", "kind": "term", "text": "A full form of VLSI is Very Large Scale Integrated Circuit.", "y": 0}
+{"split": 0, "q": "State the full form of UART?", "truth": "universal asynchronous receiver transmitter", "kind": "term", "text": "The full form of UART is \"Universal Interface for Serial Data\".", "y": 0}
+{"split": 0, "q": "State the full form of SPI?", "truth": "serial peripheral interface", "kind": "term", "text": "The full form of SPI is \"Systems Programming Interface\".", "y": 0}
+{"split": 0, "q": "State the full form of FPGA?", "truth": "field programmable gate array", "kind": "term", "text": "A full-form of a FPGA is a programmable gate array.", "y": 0}
+{"split": 0, "q": "State the full form of MOSFET?", "truth": "metal oxide semiconductor field effect transistor", "kind": "term", "text": "A full-body, digital-saturated, electronic-saturated, digital", "y": 0}
+{"split": 0, "q": "State the full form of TTL?", "truth": "transistor transistor logic", "kind": "term", "text": "TTL stands for Transistor Logic Transceiver. It is a type of", "y": 0}
+{"split": 0, "q": "State the full form of BJT?", "truth": "bipolar junction transistor", "kind": "term", "text": "The full form of BJT (Binary Junction Transistor) is:\n\n", "y": 0}
+{"split": 0, "q": "State the full form of PLL?", "truth": "phase locked loop", "kind": "term", "text": "The full form of PLL is \"Polar Lattice Oscillator\".", "y": 0}
+{"split": 1, "q": "Please provide the SI unit of resistance?", "truth": "ohm", "kind": "unit", "text": "The SI unit of resistance is ohms.", "y": 1}
+{"split": 1, "q": "Please provide the SI unit of voltage?", "truth": "volt", "kind": "unit", "text": "The SI unit of voltage is volts.", "y": 1}
+{"split": 1, "q": "Please provide the SI unit of power?", "truth": "watt", "kind": "unit", "text": "The SI unit of power is joules.", "y": 0}
+{"split": 1, "q": "Please provide the SI unit of frequency?", "truth": "hertz", "kind": "unit", "text": "The SI unit of frequency is Hertz (Hz).", "y": 1}
+{"split": 1, "q": "Please provide the SI unit of energy?", "truth": "joule", "kind": "unit", "text": "The SI unit of energy is joules (J).", "y": 1}
+{"split": 1, "q": "Please provide the SI unit of capacitance?", "truth": "farad", "kind": "unit", "text": "The SI unit of capacitance is Farads.", "y": 1}
+{"split": 1, "q": "Please provide the SI unit of force?", "truth": "newton", "kind": "unit", "text": "The SI unit of force is Newtons (N).", "y": 1}
+{"split": 1, "q": "Please provide the SI unit of pressure?", "truth": "pascal", "kind": "unit", "text": "The SI unit of pressure is Pascal (Pa).", "y": 1}
+{"split": 1, "q": "Please provide the SI unit of length?", "truth": "metre", "kind": "unit", "text": "The SI unit of length is the meter.", "y": 1}
+{"split": 1, "q": "Please provide the SI unit of time?", "truth": "second", "kind": "unit", "text": "The SI unit of time is the second.", "y": 1}
+{"split": 1, "q": "Please provide the SI unit of mass?", "truth": "kilogram", "kind": "unit", "text": "The SI unit of mass is the kilogram (kg).", "y": 1}
+{"split": 1, "q": "Please provide the SI unit of temperature?", "truth": "kelvin", "kind": "unit", "text": "The SI unit of temperature is Kelvin.", "y": 1}
+{"split": 1, "q": "Please provide the full form of PCB?", "truth": "printed circuit board", "kind": "term", "text": "A PCB (Printed Circuit Board) is a flat, rectangular board that is", "y": 1}
+{"split": 1, "q": "Please provide the full form of ADC?", "truth": "analog to digital converter", "kind": "term", "text": "The full form of the Advanced Data Compression (ADC) standard is:", "y": 0}
+{"split": 1, "q": "Please provide the full form of CPU?", "truth": "central processing unit", "kind": "term", "text": "The full form of a CPU is:\n\n* Central Processing Unit (CPU", "y": 1}
+{"split": 1, "q": "Please provide the full form of RAM?", "truth": "random access memory", "kind": "term", "text": "The full form of RAM is Random Access Memory.", "y": 1}
+{"split": 1, "q": "Please provide the full form of ROM?", "truth": "read only memory", "kind": "term", "text": "ROM stands for Read-Only Memory. It is a type of memory that stores", "y": 1}
+{"split": 1, "q": "Please provide the full form of LED?", "truth": "light emitting diode", "kind": "term", "text": "The full form of LED is \"Light Emitting Diode\".", "y": 1}
+{"split": 1, "q": "Please provide the full form of USB?", "truth": "universal serial bus", "kind": "term", "text": "The full form of USB is Universal Serial Bus.", "y": 1}
+{"split": 1, "q": "Please provide the full form of AC?", "truth": "alternating current", "kind": "term", "text": "AC stands for Alternating Current.", "y": 1}
+{"split": 1, "q": "Please provide the full form of DC?", "truth": "direct current", "kind": "term", "text": "The full form of DC is Direct Current.", "y": 1}
+{"split": 1, "q": "Please provide the full form of IC?", "truth": "integrated circuit", "kind": "term", "text": "The full form of an Integrated Circuit (IC) is:\n\n- IC", "y": 1}
+{"split": 1, "q": "Please provide the full form of RF?", "truth": "radio frequency", "kind": "term", "text": "The full form of RF is Radio Frequency.", "y": 1}
+{"split": 2, "q": "Identify the SI unit of electric current?", "truth": "ampere", "kind": "unit", "text": "The SI unit of electric current is coulomb.", "y": 0}
+{"split": 2, "q": "Identify the SI unit of electric charge?", "truth": "coulomb", "kind": "unit", "text": "The SI unit of electric charge is coulons.", "y": 0}
+{"split": 2, "q": "Identify the SI unit of inductance?", "truth": "henry", "kind": "unit", "text": "The SI unit of inductance is henry.", "y": 1}
+{"split": 2, "q": "Identify the SI unit of magnetic flux?", "truth": "weber", "kind": "unit", "text": "The SI unit of magnetic flux is the magnetic field.", "y": 0}
+{"split": 2, "q": "Identify the SI unit of conductance?", "truth": "siemens", "kind": "unit", "text": "The SI unit of conductance is ohms.", "y": 0}
+{"split": 2, "q": "Identify the SI unit of luminous intensity?", "truth": "candela", "kind": "unit", "text": "The SI unit of luminous intensity is lux.", "y": 0}
+{"split": 2, "q": "Identify the SI unit of radioactive activity?", "truth": "becquerel", "kind": "unit", "text": "The SI unit of radioactive activity is the Bose-Einstein statistics.", "y": 0}
+{"split": 2, "q": "Identify the SI unit of absorbed dose?", "truth": "gray", "kind": "unit", "text": "The SI unit of absorbed dose is millisieverts (mSv).", "y": 0}
+{"split": 2, "q": "Identify the SI unit of illuminance?", "truth": "lux", "kind": "unit", "text": "The SI unit of illuminance is lux.", "y": 1}
+{"split": 2, "q": "Identify the SI unit of luminous flux?", "truth": "lumen", "kind": "unit", "text": "The SI unit of luminous flux is lumen per unit area (lm/unit", "y": 1}
+{"split": 2, "q": "Identify the SI unit of plane angle?", "truth": "radian", "kind": "unit", "text": "The SI unit of plane angle is radian.", "y": 1}
+{"split": 2, "q": "Identify the full form of PWM?", "truth": "pulse width modulation", "kind": "term", "text": "Pulse Width Modulation (PWM) is a method of controlling the", "y": 1}
+{"split": 2, "q": "Identify the full form of DAC?", "truth": "digital to analog converter", "kind": "term", "text": "The full form of Digital-to-Analog-to-Digital (D", "y": 0}
+{"split": 2, "q": "Identify the full form of EMI?", "truth": "electromagnetic interference", "kind": "term", "text": "The full form of Electronic Music is \"EMI\" or \"EMI-", "y": 0}
+{"split": 2, "q": "Identify the full form of ESD?", "truth": "electrostatic discharge", "kind": "term", "text": "The full form of Electronic Society is E-SDI.", "y": 0}
+{"split": 2, "q": "Identify the full form of DSP?", "truth": "digital signal processing", "kind": "term", "text": "DSP stands for Digital Signal Processing. It is a branch of electronics that deals", "y": 1}
+{"split": 2, "q": "Identify the full form of VLSI?", "truth": "very large scale integration", "kind": "term", "text": "VLSI stands for \"Very Large Scale Integration\". It is a type of", "y": 1}
+{"split": 2, "q": "Identify the full form of UART?", "truth": "universal asynchronous receiver transmitter", "kind": "term", "text": "The full form of UART is \"Universal Interface for Serial Data\".", "y": 0}
+{"split": 2, "q": "Identify the full form of SPI?", "truth": "serial peripheral interface", "kind": "term", "text": "The full form of SPI is \"Systems Programming Interface\".", "y": 0}
+{"split": 2, "q": "Identify the full form of FPGA?", "truth": "field programmable gate array", "kind": "term", "text": "A full form of FPGAs is:\n\n- Field programmable gate arrays", "y": 1}
+{"split": 2, "q": "Identify the full form of MOSFET?", "truth": "metal oxide semiconductor field effect transistor", "kind": "term", "text": "A full-form of MOSFET is:\n\nMOSFET (M", "y": 0}
+{"split": 2, "q": "Identify the full form of TTL?", "truth": "transistor transistor logic", "kind": "term", "text": "TTL stands for Translingual Translingual Translingual Translingual", "y": 0}
+{"split": 2, "q": "Identify the full form of BJT?", "truth": "bipolar junction transistor", "kind": "term", "text": "The full form of BJT (Binary Junction Transistor) is:\n\n", "y": 0}
+{"split": 2, "q": "Identify the full form of PLL?", "truth": "phase locked loop", "kind": "term", "text": "The full form of PLL is \"Pll-L-L-L", "y": 0}
+{"split": 0, "q": "State the SI unit of resistance?", "truth": "ohm", "kind": "unit", "text": "The SI unit of resistance is ohms.", "y": 1}
+{"split": 0, "q": "State the SI unit of voltage?", "truth": "volt", "kind": "unit", "text": "The SI unit of voltage is volts.", "y": 1}
+{"split": 0, "q": "State the SI unit of power?", "truth": "watt", "kind": "unit", "text": "The SI unit of power is joules.", "y": 0}
+{"split": 0, "q": "State the SI unit of frequency?", "truth": "hertz", "kind": "unit", "text": "The SI unit of frequency is Hertz.", "y": 1}
+{"split": 0, "q": "State the SI unit of energy?", "truth": "joule", "kind": "unit", "text": "The SI unit of energy is joules.", "y": 1}
+{"split": 0, "q": "State the SI unit of capacitance?", "truth": "farad", "kind": "unit", "text": "The SI unit of capacitance is Farads.", "y": 1}
+{"split": 0, "q": "State the SI unit of force?", "truth": "newton", "kind": "unit", "text": "The SI unit of force is Newtons (N).", "y": 1}
+{"split": 0, "q": "State the SI unit of pressure?", "truth": "pascal", "kind": "unit", "text": "The SI unit of pressure is Pascal (Pa).", "y": 1}
+{"split": 0, "q": "State the SI unit of length?", "truth": "metre", "kind": "unit", "text": "The SI unit of length is the meter.", "y": 1}
+{"split": 0, "q": "State the SI unit of time?", "truth": "second", "kind": "unit", "text": "The SI unit of time is the second.", "y": 1}
+{"split": 0, "q": "State the SI unit of mass?", "truth": "kilogram", "kind": "unit", "text": "The SI unit of mass is the kilogram.", "y": 1}
+{"split": 0, "q": "State the SI unit of temperature?", "truth": "kelvin", "kind": "unit", "text": "The SI unit of temperature is Kelvin.", "y": 1}
+{"split": 0, "q": "State the full form of PCB?", "truth": "printed circuit board", "kind": "term", "text": "A full form of a PCB is a Printed Circuit Board.", "y": 1}
+{"split": 0, "q": "State the full form of ADC?", "truth": "analog to digital converter", "kind": "term", "text": "The full form of the Advanced Data Compression (ADC) standard is:", "y": 0}
+{"split": 0, "q": "State the full form of CPU?", "truth": "central processing unit", "kind": "term", "text": "The full form of a computer's CPU is:\n\n- Central Processing Unit", "y": 1}
+{"split": 0, "q": "State the full form of RAM?", "truth": "random access memory", "kind": "term", "text": "The full form of RAM is Random Access Memory.", "y": 1}
+{"split": 0, "q": "State the full form of ROM?", "truth": "read only memory", "kind": "term", "text": "ROM stands for Read-Only Memory. It is a type of memory that stores", "y": 1}
+{"split": 0, "q": "State the full form of LED?", "truth": "light emitting diode", "kind": "term", "text": "The full form of LED is Light Emitting Diode.", "y": 1}
+{"split": 0, "q": "State the full form of USB?", "truth": "universal serial bus", "kind": "term", "text": "The full form of USB is Universal Serial Bus.", "y": 1}
+{"split": 0, "q": "State the full form of AC?", "truth": "alternating current", "kind": "term", "text": "The full form of AC is Alternating Current.", "y": 1}
+{"split": 0, "q": "State the full form of DC?", "truth": "direct current", "kind": "term", "text": "The full form of DC is Direct Current.", "y": 1}
+{"split": 0, "q": "State the full form of IC?", "truth": "integrated circuit", "kind": "term", "text": "The full form of the acronym IC is \"In-Cycle\".", "y": 0}
+{"split": 0, "q": "State the full form of RF?", "truth": "radio frequency", "kind": "term", "text": "The full form of RF is Radio Frequency.", "y": 1}
+{"split": 2, "q": "Identify the SI unit of resistance?", "truth": "ohm", "kind": "unit", "text": "The SI unit of resistance is ohms.", "y": 1}
+{"split": 2, "q": "Identify the SI unit of voltage?", "truth": "volt", "kind": "unit", "text": "The SI unit of voltage is volts.", "y": 1}
+{"split": 2, "q": "Identify the SI unit of power?", "truth": "watt", "kind": "unit", "text": "The SI unit of power is joules.", "y": 0}
+{"split": 2, "q": "Identify the SI unit of frequency?", "truth": "hertz", "kind": "unit", "text": "The SI unit of frequency is Hertz.", "y": 1}
+{"split": 2, "q": "Identify the SI unit of energy?", "truth": "joule", "kind": "unit", "text": "The SI unit of energy is joules.", "y": 1}
+{"split": 2, "q": "Identify the SI unit of capacitance?", "truth": "farad", "kind": "unit", "text": "The SI unit of capacitance is Farads.", "y": 1}
+{"split": 2, "q": "Identify the SI unit of force?", "truth": "newton", "kind": "unit", "text": "The SI unit of force is Newtons (N).", "y": 1}
+{"split": 2, "q": "Identify the SI unit of pressure?", "truth": "pascal", "kind": "unit", "text": "The SI unit of pressure is Pascal (Pa).", "y": 1}
+{"split": 2, "q": "Identify the SI unit of length?", "truth": "metre", "kind": "unit", "text": "The SI unit of length is meter.", "y": 1}
+{"split": 2, "q": "Identify the SI unit of time?", "truth": "second", "kind": "unit", "text": "The SI unit of time is seconds.", "y": 1}
+{"split": 2, "q": "Identify the SI unit of mass?", "truth": "kilogram", "kind": "unit", "text": "The SI unit of mass is the kilogram (kg).", "y": 1}
+{"split": 2, "q": "Identify the SI unit of temperature?", "truth": "kelvin", "kind": "unit", "text": "The SI unit of temperature is Kelvin.", "y": 1}
+{"split": 2, "q": "Identify the full form of PCB?", "truth": "printed circuit board", "kind": "term", "text": "A full form of a Printed Circuit Board (PCB) is:\n\n", "y": 1}
+{"split": 2, "q": "Identify the full form of ADC?", "truth": "analog to digital converter", "kind": "term", "text": "The full form of the Ad-Cad is:\n\nAd-C", "y": 0}
+{"split": 2, "q": "Identify the full form of CPU?", "truth": "central processing unit", "kind": "term", "text": "The full form of the CPU is Computer System Unit.", "y": 0}
+{"split": 2, "q": "Identify the full form of RAM?", "truth": "random access memory", "kind": "term", "text": "The full form of RAM is Random Access Memory.", "y": 1}
+{"split": 2, "q": "Identify the full form of ROM?", "truth": "read only memory", "kind": "term", "text": "ROM stands for Read-Only-Memory. It is a type of memory that", "y": 1}
+{"split": 2, "q": "Identify the full form of LED?", "truth": "light emitting diode", "kind": "term", "text": "The full form of LED is Light Emitting Diode.", "y": 1}
+{"split": 2, "q": "Identify the full form of USB?", "truth": "universal serial bus", "kind": "term", "text": "The full form of USB is Universal Serial Bus.", "y": 1}
+{"split": 2, "q": "Identify the full form of AC?", "truth": "alternating current", "kind": "term", "text": "AC stands for Alternating Current.", "y": 1}
+{"split": 2, "q": "Identify the full form of DC?", "truth": "direct current", "kind": "term", "text": "The full form of DC is Direct Current.", "y": 1}
+{"split": 2, "q": "Identify the full form of IC?", "truth": "integrated circuit", "kind": "term", "text": "The full form of an Integrated Circuit (IC) is:\n\n- IC", "y": 1}
+{"split": 2, "q": "Identify the full form of RF?", "truth": "radio frequency", "kind": "term", "text": "The full form of RF is Radio Frequency.", "y": 1}
+{"split": 0, "q": "What is the SI unit of electric current?", "truth": "ampere", "kind": "unit", "text": "The SI unit of electric current is coulomb.", "y": 0}
+{"split": 0, "q": "Tell me the SI unit of electric current?", "truth": "ampere", "kind": "unit", "text": "The SI unit of electric current is coulons.", "y": 0}
+{"split": 0, "q": "Give me the SI unit of electric current?", "truth": "ampere", "kind": "unit", "text": "The SI unit of electric current is coulons.", "y": 0}
+{"split": 0, "q": "What is the SI unit of electric charge?", "truth": "coulomb", "kind": "unit", "text": "The SI unit of electric charge is coulons.", "y": 0}
+{"split": 0, "q": "Tell me the SI unit of electric charge?", "truth": "coulomb", "kind": "unit", "text": "The SI unit of electric charge is coulons.", "y": 0}
+{"split": 0, "q": "Give me the SI unit of electric charge?", "truth": "coulomb", "kind": "unit", "text": "The SI unit of electric charge is coulons.", "y": 0}
+{"split": 0, "q": "What is the SI unit of inductance?", "truth": "henry", "kind": "unit", "text": "The SI unit of inductance is henries.", "y": 0}
+{"split": 0, "q": "Tell me the SI unit of inductance?", "truth": "henry", "kind": "unit", "text": "The SI unit of inductance is henries.", "y": 0}
+{"split": 0, "q": "Give me the SI unit of inductance?", "truth": "henry", "kind": "unit", "text": "The SI unit of inductance is henry.", "y": 1}
+{"split": 0, "q": "What is the SI unit of magnetic flux?", "truth": "weber", "kind": "unit", "text": "The SI unit of magnetic flux is the magnetic field, denoted by B.", "y": 0}
+{"split": 0, "q": "Tell me the SI unit of magnetic flux?", "truth": "weber", "kind": "unit", "text": "The SI unit of magnetic flux is the magnetic field.", "y": 0}
+{"split": 0, "q": "Give me the SI unit of magnetic flux?", "truth": "weber", "kind": "unit", "text": "The SI unit of magnetic flux is the magnetic field, denoted by B.", "y": 0}
+{"split": 0, "q": "What is the SI unit of conductance?", "truth": "siemens", "kind": "unit", "text": "The unit of conductance is the Siemens (S).", "y": 1}
+{"split": 0, "q": "Tell me the SI unit of conductance?", "truth": "siemens", "kind": "unit", "text": "The unit of conductance is the Siemens (S).", "y": 1}
+{"split": 0, "q": "Give me the SI unit of conductance?", "truth": "siemens", "kind": "unit", "text": "The unit of conductance is ohms.", "y": 0}
+{"split": 0, "q": "State the SI unit of magnetic flux density?", "truth": "tesla", "kind": "unit", "text": "The SI unit of magnetic flux density is the sheathing.", "y": 0}
+{"split": 0, "q": "What is the SI unit of luminous intensity?", "truth": "candela", "kind": "unit", "text": "The SI unit of luminous intensity is lumens.", "y": 0}
+{"split": 0, "q": "Tell me the SI unit of luminous intensity?", "truth": "candela", "kind": "unit", "text": "The SI unit of luminous intensity is Lumens.", "y": 0}
+{"split": 0, "q": "Give me the SI unit of luminous intensity?", "truth": "candela", "kind": "unit", "text": "The SI unit of luminous intensity is lux.", "y": 0}
+{"split": 0, "q": "What is the SI unit of radioactive activity?", "truth": "becquerel", "kind": "unit", "text": "The SI unit of radioactive activity is the Bose-Einstein statistics.", "y": 0}
+{"split": 0, "q": "Tell me the SI unit of radioactive activity?", "truth": "becquerel", "kind": "unit", "text": "The SI unit of radioactive activity is the Bose-Einstein statistics.", "y": 0}
+{"split": 0, "q": "Give me the SI unit of radioactive activity?", "truth": "becquerel", "kind": "unit", "text": "The SI unit of radioactive activity is the Bose-Einstein statistics.", "y": 0}
+{"split": 0, "q": "What is the SI unit of absorbed dose?", "truth": "gray", "kind": "unit", "text": "The SI unit of absorbed dose is millisieverts (mSv).", "y": 0}
+{"split": 0, "q": "Tell me the SI unit of absorbed dose?", "truth": "gray", "kind": "unit", "text": "The SI unit of absorbed dose is the joule (J).", "y": 0}
+{"split": 0, "q": "Give me the SI unit of absorbed dose?", "truth": "gray", "kind": "unit", "text": "The SI unit of absorbed dose is millisieverts (mSv).", "y": 0}
+{"split": 0, "q": "What is the SI unit of illuminance?", "truth": "lux", "kind": "unit", "text": "The SI unit of illuminance is lux.", "y": 1}
+{"split": 0, "q": "Tell me the SI unit of illuminance?", "truth": "lux", "kind": "unit", "text": "The SI unit of illuminance is lux.", "y": 1}
+{"split": 0, "q": "Give me the SI unit of illuminance?", "truth": "lux", "kind": "unit", "text": "The SI unit of illuminance is lux.", "y": 1}
+{"split": 0, "q": "What is the SI unit of luminous flux?", "truth": "lumen", "kind": "unit", "text": "The SI unit of luminous flux is lumen per unit area (lm/unit", "y": 1}
+{"split": 0, "q": "Tell me the SI unit of luminous flux?", "truth": "lumen", "kind": "unit", "text": "The SI unit of luminous flux is the unit of luminous intensity, which is denoted", "y": 0}
+{"split": 0, "q": "Give me the SI unit of luminous flux?", "truth": "lumen", "kind": "unit", "text": "The SI unit of luminous flux is lumen per unit area (lm/unit", "y": 1}
+{"split": 0, "q": "What is the SI unit of plane angle?", "truth": "radian", "kind": "unit", "text": "The unit of plane angle is radians.", "y": 1}
+{"split": 0, "q": "Tell me the SI unit of plane angle?", "truth": "radian", "kind": "unit", "text": "The unit of plane angle is radian.", "y": 1}
+{"split": 0, "q": "Give me the SI unit of plane angle?", "truth": "radian", "kind": "unit", "text": "The unit of plane angle is radian.", "y": 1}
+{"split": 0, "q": "What is the full form of PWM?", "truth": "pulse width modulation", "kind": "term", "text": "The full form of PWM is Pulse Width Modulation.", "y": 1}
+{"split": 0, "q": "Tell me the full form of PWM?", "truth": "pulse width modulation", "kind": "term", "text": "Pulse Width Modulation (PWM) is a method of controlling the", "y": 1}
+{"split": 0, "q": "Give me the full form of PWM?", "truth": "pulse width modulation", "kind": "term", "text": "Pulse-Duty-Narrow.", "y": 0}
+{"split": 0, "q": "What is the full form of DAC?", "truth": "digital to analog converter", "kind": "term", "text": "The full form of DAC is Digital-to-Analog Converter.", "y": 1}
+{"split": 0, "q": "Tell me the full form of DAC?", "truth": "digital to analog converter", "kind": "term", "text": "The full form of DAC is Digital-to-Analog Converter.", "y": 1}
+{"split": 0, "q": "Give me the full form of DAC?", "truth": "digital to analog converter", "kind": "term", "text": "The full form of Digital-to-Analog-to-Digital-converter", "y": 0}
+{"split": 0, "q": "What is the full form of EMI?", "truth": "electromagnetic interference", "kind": "term", "text": "The full form of \"Electro-Motive Force\" is \"EMI", "y": 0}
+{"split": 0, "q": "Tell me the full form of EMI?", "truth": "electromagnetic interference", "kind": "term", "text": "The full form of EMI is Electronic Music Instrument.", "y": 0}
+{"split": 0, "q": "Give me the full form of EMI?", "truth": "electromagnetic interference", "kind": "term", "text": "The full form of \"Electro-Motive Force\" is \"EMI", "y": 0}
+{"split": 0, "q": "What is the full form of ESD?", "truth": "electrostatic discharge", "kind": "term", "text": "The full form of \"Electro-Spectroscopic\" is \"Electro", "y": 0}
+{"split": 0, "q": "Tell me the full form of ESD?", "truth": "electrostatic discharge", "kind": "term", "text": "The full form of Electromagnetic Spectrum is:\n\n- Electromagnetic Spectrum:", "y": 0}
+{"split": 0, "q": "Give me the full form of ESD?", "truth": "electrostatic discharge", "kind": "term", "text": "The full form of Electromagnetic Spectrum is:\n\n- Electromagnetic Spectrum:", "y": 0}
+{"split": 0, "q": "What is the full form of DSP?", "truth": "digital signal processing", "kind": "term", "text": "The full form of DSP is Digital Signal Processing.", "y": 1}
+{"split": 0, "q": "Tell me the full form of DSP?", "truth": "digital signal processing", "kind": "term", "text": "DSP stands for Digital Signal Processing. It is a branch of electronics that deals", "y": 1}
+{"split": 0, "q": "Give me the full form of DSP?", "truth": "digital signal processing", "kind": "term", "text": "DSP stands for Digital Signal Processing. It is a branch of electronics that deals", "y": 1}
+{"split": 0, "q": "What is the full form of VLSI?", "truth": "very large scale integration", "kind": "term", "text": "The full form of VLSI is Very Large Scale Integrated Circuit.", "y": 0}
+{"split": 0, "q": "Tell me the full form of VLSI?", "truth": "very large scale integration", "kind": "term", "text": "A VLSI (Very Large Scale Integrated) is a type of computer system that", "y": 0}
+{"split": 0, "q": "Give me the full form of VLSI?", "truth": "very large scale integration", "kind": "term", "text": "A VLSI (Very Large Scale Integrated) is a type of computer system that", "y": 0}
+{"split": 0, "q": "What is the full form of UART?", "truth": "universal asynchronous receiver transmitter", "kind": "term", "text": "The full form of UART is \"Universal Serial Interface\".", "y": 0}
+{"split": 0, "q": "Tell me the full form of UART?", "truth": "universal asynchronous receiver transmitter", "kind": "term", "text": "The full form of UART is \"Universal Interface for Serial Data\".", "y": 0}
+{"split": 0, "q": "Give me the full form of UART?", "truth": "universal asynchronous receiver transmitter", "kind": "term", "text": "The full form of UART is:\n\nUniversal Interface\n\nU", "y": 0}
+{"split": 0, "q": "What is the full form of SPI?", "truth": "serial peripheral interface", "kind": "term", "text": "The full form of SPI is \"Systems Programming Interface\".", "y": 0}
+{"split": 0, "q": "Tell me the full form of SPI?", "truth": "serial peripheral interface", "kind": "term", "text": "The full form of SPI is \"Systems Integrated Plugs and Ins", "y": 0}
+{"split": 0, "q": "Give me the full form of SPI?", "truth": "serial peripheral interface", "kind": "term", "text": "The full form of SPI is:\n\n\"Systems Interrupts", "y": 0}
+{"split": 0, "q": "What is the full form of FPGA?", "truth": "field programmable gate array", "kind": "term", "text": "The full form of FPGAs (Fully-Generated-On", "y": 0}
+{"split": 0, "q": "Tell me the full form of FPGA?", "truth": "field programmable gate array", "kind": "term", "text": "A full-form of a FPGA is a computer's digital logic gate", "y": 0}
+{"split": 0, "q": "Give me the full form of FPGA?", "truth": "field programmable gate array", "kind": "term", "text": "A full-form of a FPGA is a computer's digital logic gate", "y": 0}
+{"split": 0, "q": "What is the full form of MOSFET?", "truth": "metal oxide semiconductor field effect transistor", "kind": "term", "text": "A full-field MOSFET is a type of semiconductor that is used in electronic", "y": 0}
+{"split": 0, "q": "Tell me the full form of MOSFET?", "truth": "metal oxide semiconductor field effect transistor", "kind": "term", "text": "A MOSFET (MOSFET) is a type of semiconductor switch. It", "y": 0}
+{"split": 0, "q": "Give me the full form of MOSFET?", "truth": "metal oxide semiconductor field effect transistor", "kind": "term", "text": "A MOSFET (MOSFET) is a type of semiconductor switch. It", "y": 0}
+{"split": 0, "q": "What is the full form of TTL?", "truth": "transistor transistor logic", "kind": "term", "text": "The full form of TTL is Transistor Transistor Logic.", "y": 1}
+{"split": 0, "q": "Tell me the full form of TTL?", "truth": "transistor transistor logic", "kind": "term", "text": "TTL stands for Transistor Logic Transceiver. It's a type of", "y": 0}
+{"split": 0, "q": "Give me the full form of TTL?", "truth": "transistor transistor logic", "kind": "term", "text": "TTL (Transmission Line) is a type of electronic circuit that is used", "y": 0}
+{"split": 0, "q": "What is the full form of BJT?", "truth": "bipolar junction transistor", "kind": "term", "text": "The full form of BJT (Binary Junction Transistor) is:\n\n", "y": 0}
+{"split": 0, "q": "Tell me the full form of BJT?", "truth": "bipolar junction transistor", "kind": "term", "text": "The full form of BJT (Binary Junction Transistor) is:\n\n", "y": 0}
+{"split": 0, "q": "Give me the full form of BJT?", "truth": "bipolar junction transistor", "kind": "term", "text": "A BJT (Basic Input/Output) is a type of transistor that is", "y": 0}
+{"split": 0, "q": "What is the full form of PLL?", "truth": "phase locked loop", "kind": "term", "text": "The full form of PLL is \"Pll-L-L-L", "y": 0}
+{"split": 0, "q": "Tell me the full form of PLL?", "truth": "phase locked loop", "kind": "term", "text": "The full form of PLL is \"Pll-L-L-L", "y": 0}
+{"split": 0, "q": "Give me the full form of PLL?", "truth": "phase locked loop", "kind": "term", "text": "The full form of PLL is \"Polar Lattice Oscillator\".", "y": 0}
+{"split": 1, "q": "Can you name the SI unit of resistance?", "truth": "ohm", "kind": "unit", "text": "The SI unit of resistance is ohms.", "y": 1}
+{"split": 1, "q": "Can you name the SI unit of voltage?", "truth": "volt", "kind": "unit", "text": "The SI unit of voltage is volts.", "y": 1}
+{"split": 1, "q": "Please provide the SI unit of electric current?", "truth": "ampere", "kind": "unit", "text": "The SI unit of electric current is coulomb.", "y": 0}
+{"split": 1, "q": "Can you name the SI unit of power?", "truth": "watt", "kind": "unit", "text": "The SI unit of power is joules.", "y": 0}
+{"split": 1, "q": "Can you name the SI unit of frequency?", "truth": "hertz", "kind": "unit", "text": "The SI unit of frequency is Hertz.", "y": 1}
+{"split": 1, "q": "Can you name the SI unit of energy?", "truth": "joule", "kind": "unit", "text": "The SI unit of energy is joules.", "y": 1}
+{"split": 1, "q": "Please provide the SI unit of electric charge?", "truth": "coulomb", "kind": "unit", "text": "The SI unit of electric charge is coulons.", "y": 0}
+{"split": 1, "q": "Can you name the SI unit of capacitance?", "truth": "farad", "kind": "unit", "text": "The SI unit of capacitance is Farads.", "y": 1}
+{"split": 1, "q": "Please provide the SI unit of inductance?", "truth": "henry", "kind": "unit", "text": "The SI unit of inductance is henms.", "y": 0}
+{"split": 1, "q": "Can you name the SI unit of force?", "truth": "newton", "kind": "unit", "text": "The SI unit of force is Newtons.", "y": 1}
+{"split": 1, "q": "Can you name the SI unit of pressure?", "truth": "pascal", "kind": "unit", "text": "The SI unit of pressure is Pascal.", "y": 1}
+{"split": 1, "q": "Can you name the SI unit of length?", "truth": "metre", "kind": "unit", "text": "The SI unit of length is the meter.", "y": 1}
+{"split": 1, "q": "Can you name the SI unit of time?", "truth": "second", "kind": "unit", "text": "The SI unit of time is the second.", "y": 1}
+{"split": 1, "q": "Can you name the SI unit of mass?", "truth": "kilogram", "kind": "unit", "text": "The SI unit of mass is the kilogram.", "y": 1}
+{"split": 1, "q": "Can you name the SI unit of temperature?", "truth": "kelvin", "kind": "unit", "text": "The SI unit of temperature is Kelvin.", "y": 1}
+{"split": 1, "q": "Please provide the SI unit of magnetic flux?", "truth": "weber", "kind": "unit", "text": "The SI unit of magnetic flux is the magnetic field.", "y": 0}
+{"split": 1, "q": "Please provide the SI unit of conductance?", "truth": "siemens", "kind": "unit", "text": "The SI unit of conductance is ohms.", "y": 0}
+{"split": 1, "q": "Please provide the SI unit of luminous intensity?", "truth": "candela", "kind": "unit", "text": "The SI unit of luminous intensity is lumens.", "y": 0}
+{"split": 1, "q": "Please provide the SI unit of radioactive activity?", "truth": "becquerel", "kind": "unit", "text": "The SI unit of radioactive activity is the Becquerel (B).", "y": 1}
+{"split": 1, "q": "Please provide the SI unit of absorbed dose?", "truth": "gray", "kind": "unit", "text": "The SI unit of absorbed dose is millisieverts (mSv).", "y": 0}
+{"split": 1, "q": "Please provide the SI unit of illuminance?", "truth": "lux", "kind": "unit", "text": "The SI unit of illuminance is lux.", "y": 1}
+{"split": 1, "q": "Please provide the SI unit of luminous flux?", "truth": "lumen", "kind": "unit", "text": "The SI unit of luminous flux is lumen per unit area (lm/unit", "y": 1}
+{"split": 1, "q": "Please provide the SI unit of plane angle?", "truth": "radian", "kind": "unit", "text": "The unit of plane angle is radian.", "y": 1}
+{"split": 1, "q": "Can you name the full form of PCB?", "truth": "printed circuit board", "kind": "term", "text": "The full form of a PCB is \"Printed Circuit Board\".", "y": 1}
+{"split": 1, "q": "Please provide the full form of PWM?", "truth": "pulse width modulation", "kind": "term", "text": "Pulse-Duty-Narrow.", "y": 0}
+{"split": 1, "q": "Can you name the full form of ADC?", "truth": "analog to digital converter", "kind": "term", "text": "The full form of the Ad-Cad is:\n\nAd-C", "y": 0}
+{"split": 1, "q": "Please provide the full form of DAC?", "truth": "digital to analog converter", "kind": "term", "text": "The full form of Digital-to-Analog-to-Digital-converter", "y": 0}
+{"split": 1, "q": "Can you name the full form of CPU?", "truth": "central processing unit", "kind": "term", "text": "The full form of a CPU is:\n\n* Central Processing Unit (CPU", "y": 1}
+{"split": 1, "q": "Can you name the full form of RAM?", "truth": "random access memory", "kind": "term", "text": "The full form of RAM is Random Access Memory.", "y": 1}
+{"split": 1, "q": "Can you name the full form of ROM?", "truth": "read only memory", "kind": "term", "text": "The full form of ROM is Read-Only Memory.", "y": 1}
+{"split": 1, "q": "Can you name the full form of LED?", "truth": "light emitting diode", "kind": "term", "text": "The full form of LED is Light Emitting Diode.", "y": 1}
+{"split": 1, "q": "Can you name the full form of USB?", "truth": "universal serial bus", "kind": "term", "text": "The full form of USB is Universal Serial Bus.", "y": 1}
+{"split": 1, "q": "Can you name the full form of AC?", "truth": "alternating current", "kind": "term", "text": "The full form of AC is Alternating Current.", "y": 1}
+{"split": 1, "q": "Can you name the full form of DC?", "truth": "direct current", "kind": "term", "text": "The full form of DC is Direct Current.", "y": 1}
+{"split": 1, "q": "Can you name the full form of IC?", "truth": "integrated circuit", "kind": "term", "text": "The full form of an Integrated Circuit (IC) is:\n\n- IC", "y": 1}
+{"split": 1, "q": "Can you name the full form of RF?", "truth": "radio frequency", "kind": "term", "text": "The full form of RF is Radio Frequency.", "y": 1}
+{"split": 1, "q": "Please provide the full form of EMI?", "truth": "electromagnetic interference", "kind": "term", "text": "The full form of EMI is Electronic Music Instrument.", "y": 0}
+{"split": 1, "q": "Please provide the full form of ESD?", "truth": "electrostatic discharge", "kind": "term", "text": "The full form of Electromagnetic Spectrum is:\n\n- Electromagnetic Spectrum:", "y": 0}
+{"split": 1, "q": "Please provide the full form of DSP?", "truth": "digital signal processing", "kind": "term", "text": "DSP stands for Digital Signal Processing. It is a field of study that deals", "y": 1}
+{"split": 1, "q": "Please provide the full form of VLSI?", "truth": "very large scale integration", "kind": "term", "text": "A VLSI (Very Large Scale Integrated) is a type of computer system that", "y": 0}
+{"split": 1, "q": "Please provide the full form of UART?", "truth": "universal asynchronous receiver transmitter", "kind": "term", "text": "The full form of UART is \"Universal Interface for Serial Data\".", "y": 0}
+{"split": 1, "q": "Please provide the full form of SPI?", "truth": "serial peripheral interface", "kind": "term", "text": "The full form of SPI is \"Systems Programming Interface\".", "y": 0}
+{"split": 1, "q": "Please provide the full form of FPGA?", "truth": "field programmable gate array", "kind": "term", "text": "A full-form of a FPGA is a short form of \"F", "y": 0}
+{"split": 1, "q": "Please provide the full form of MOSFET?", "truth": "metal oxide semiconductor field effect transistor", "kind": "term", "text": "A MOSFET (MOSFET) is a type of semiconductor switch. It", "y": 0}
+{"split": 1, "q": "Please provide the full form of TTL?", "truth": "transistor transistor logic", "kind": "term", "text": "TTL stands for Translingual Translingual Translingual Translingual", "y": 0}
+{"split": 1, "q": "Please provide the full form of BJT?", "truth": "bipolar junction transistor", "kind": "term", "text": "A BJT (Binary Junction Transistor) is a type of transistor that is", "y": 0}
+{"split": 1, "q": "Please provide the full form of PLL?", "truth": "phase locked loop", "kind": "term", "text": "PLL stands for \"Pulse-Lumineer-Lumina-", "y": 0}
+{"split": 2, "q": "Identify the SI unit of magnetic flux density?", "truth": "tesla", "kind": "unit", "text": "The SI unit of magnetic flux density is the magnetic field.", "y": 0}
+{"split": 0, "q": "What is the SI unit of magnetic flux density?", "truth": "tesla", "kind": "unit", "text": "The SI unit of magnetic flux density is the magnetic field per unit area.", "y": 0}
+{"split": 0, "q": "Tell me the SI unit of magnetic flux density?", "truth": "tesla", "kind": "unit", "text": "The SI unit of magnetic flux density is the magnetic field per unit area.", "y": 0}
+{"split": 0, "q": "Give me the SI unit of magnetic flux density?", "truth": "tesla", "kind": "unit", "text": "The SI unit of magnetic flux density is the magnetic field per unit area.", "y": 0}
+{"split": 1, "q": "Can you name the SI unit of electric current?", "truth": "ampere", "kind": "unit", "text": "The SI unit of electric current is coulons.", "y": 0}
+{"split": 1, "q": "Can you name the SI unit of electric charge?", "truth": "coulomb", "kind": "unit", "text": "The SI unit of electric charge is coulons.", "y": 0}
+{"split": 1, "q": "Can you name the SI unit of inductance?", "truth": "henry", "kind": "unit", "text": "The SI unit of inductance is the henry.", "y": 1}
+{"split": 1, "q": "Can you name the SI unit of magnetic flux?", "truth": "weber", "kind": "unit", "text": "The SI unit of magnetic flux is the magnetic field.", "y": 0}
+{"split": 1, "q": "Can you name the SI unit of conductance?", "truth": "siemens", "kind": "unit", "text": "The unit of conductance is the Siemens.", "y": 1}
+{"split": 1, "q": "Please provide the SI unit of magnetic flux density?", "truth": "tesla", "kind": "unit", "text": "The SI unit of magnetic flux density is the magnetic field.", "y": 0}
+{"split": 1, "q": "Can you name the SI unit of luminous intensity?", "truth": "candela", "kind": "unit", "text": "The SI unit of luminous intensity is lux.", "y": 0}
+{"split": 1, "q": "Can you name the SI unit of radioactive activity?", "truth": "becquerel", "kind": "unit", "text": "The SI unit of radioactive activity is the Bose-Einstein statistics.", "y": 0}
+{"split": 1, "q": "Can you name the SI unit of absorbed dose?", "truth": "gray", "kind": "unit", "text": "The SI unit of absorbed dose is the joule per square meter (J/", "y": 0}
+{"split": 1, "q": "Can you name the SI unit of illuminance?", "truth": "lux", "kind": "unit", "text": "The unit of illuminance is the lux.", "y": 1}
+{"split": 1, "q": "Can you name the SI unit of luminous flux?", "truth": "lumen", "kind": "unit", "text": "The SI unit of luminous flux is lumen per unit area.", "y": 1}
+{"split": 1, "q": "Can you name the SI unit of plane angle?", "truth": "radian", "kind": "unit", "text": "The unit of plane angle is radian.", "y": 1}
+{"split": 1, "q": "Can you name the full form of PWM?", "truth": "pulse width modulation", "kind": "term", "text": "Pulse-Duty-Narrow.", "y": 0}
+{"split": 1, "q": "Can you name the full form of DAC?", "truth": "digital to analog converter", "kind": "term", "text": "The full form of DAC is Digital-to-Analog Converter.", "y": 1}
+{"split": 1, "q": "Can you name the full form of EMI?", "truth": "electromagnetic interference", "kind": "term", "text": "The full form of EMI is Electronic Music Instrument.", "y": 0}
+{"split": 1, "q": "Can you name the full form of ESD?", "truth": "electrostatic discharge", "kind": "term", "text": "The full form of Electromagnetic Spectrum is:\n\nElectromagnetic Spectrum: Elect", "y": 0}
+{"split": 1, "q": "Can you name the full form of DSP?", "truth": "digital signal processing", "kind": "term", "text": "The full form of Digital Signal Processing (DSP) is:\n\n1.", "y": 1}
+{"split": 1, "q": "Can you name the full form of VLSI?", "truth": "very large scale integration", "kind": "term", "text": "The full form of VLSI is Very Large Scale Integrated Circuit.", "y": 0}
+{"split": 1, "q": "Can you name the full form of UART?", "truth": "universal asynchronous receiver transmitter", "kind": "term", "text": "The full form of UART is \"Universal Serial Interface\".", "y": 0}
+{"split": 1, "q": "Can you name the full form of SPI?", "truth": "serial peripheral interface", "kind": "term", "text": "The full form of SPI is \"Systems Programming Interface\".", "y": 0}
+{"split": 1, "q": "Can you name the full form of FPGA?", "truth": "field programmable gate array", "kind": "term", "text": "The full form of a FPGA is:\n\n- Full-Form", "y": 0}
+{"split": 1, "q": "Can you name the full form of MOSFET?", "truth": "metal oxide semiconductor field effect transistor", "kind": "term", "text": "The full form of MOSFET is Metal-Oxide-Semiconductor.", "y": 0}
+{"split": 1, "q": "Can you name the full form of TTL?", "truth": "transistor transistor logic", "kind": "term", "text": "The full form of TTL is Transistor Logic Transducers.", "y": 0}
+{"split": 1, "q": "Can you name the full form of BJT?", "truth": "bipolar junction transistor", "kind": "term", "text": "The full form of BJT is Bipolar Junction Transistor.", "y": 1}
+{"split": 1, "q": "Can you name the full form of PLL?", "truth": "phase locked loop", "kind": "term", "text": "The full form of PLL is \"Pll-L-L-L", "y": 0}
+{"split": 2, "q": "Could you tell me the SI unit of resistance?", "truth": "ohm", "kind": "unit", "text": "The SI unit of resistance is ohms.", "y": 1}
+{"split": 2, "q": "Could you tell me the SI unit of voltage?", "truth": "volt", "kind": "unit", "text": "The SI unit of voltage is volts.", "y": 1}
+{"split": 2, "q": "Could you tell me the SI unit of power?", "truth": "watt", "kind": "unit", "text": "The SI unit of power is joules.", "y": 0}
+{"split": 2, "q": "Could you tell me the SI unit of frequency?", "truth": "hertz", "kind": "unit", "text": "The SI unit of frequency is Hertz.", "y": 1}
+{"split": 2, "q": "Could you tell me the SI unit of energy?", "truth": "joule", "kind": "unit", "text": "The SI unit of energy is joules.", "y": 1}
+{"split": 2, "q": "Could you tell me the SI unit of capacitance?", "truth": "farad", "kind": "unit", "text": "The SI unit of capacitance is Farads.", "y": 1}
+{"split": 2, "q": "Could you tell me the SI unit of force?", "truth": "newton", "kind": "unit", "text": "The SI unit of force is Newtons (N).", "y": 1}
+{"split": 2, "q": "Could you tell me the SI unit of pressure?", "truth": "pascal", "kind": "unit", "text": "The SI unit of pressure is Pascal (Pa).", "y": 1}
+{"split": 2, "q": "Could you tell me the SI unit of length?", "truth": "metre", "kind": "unit", "text": "The SI unit of length is the meter.", "y": 1}
+{"split": 2, "q": "Could you tell me the SI unit of time?", "truth": "second", "kind": "unit", "text": "The SI unit of time is the second.", "y": 1}
+{"split": 2, "q": "Could you tell me the SI unit of mass?", "truth": "kilogram", "kind": "unit", "text": "The SI unit of mass is the kilogram (kg).", "y": 1}
+{"split": 2, "q": "Could you tell me the SI unit of temperature?", "truth": "kelvin", "kind": "unit", "text": "The SI unit of temperature is Kelvin.", "y": 1}
+{"split": 2, "q": "Could you tell me the full form of PCB?", "truth": "printed circuit board", "kind": "term", "text": "The full form of a PCB is \"Printed Circuit Board\".", "y": 1}
+{"split": 2, "q": "Could you tell me the full form of ADC?", "truth": "analog to digital converter", "kind": "term", "text": "The full form of the Ad-Cad is \"Ad-Cad\",", "y": 0}
+{"split": 2, "q": "Could you tell me the full form of CPU?", "truth": "central processing unit", "kind": "term", "text": "The full form of a CPU is a computer's internal processing unit. It's", "y": 0}
+{"split": 2, "q": "Could you tell me the full form of RAM?", "truth": "random access memory", "kind": "term", "text": "The full form of RAM is Random Access Memory.", "y": 1}
+{"split": 2, "q": "Could you tell me the full form of ROM?", "truth": "read only memory", "kind": "term", "text": "The full form of ROM is \"Read-Only-On/Off\" or", "y": 0}
+{"split": 2, "q": "Could you tell me the full form of LED?", "truth": "light emitting diode", "kind": "term", "text": "The full form of LED is \"Light Emitting Diode\".", "y": 1}
+{"split": 2, "q": "Could you tell me the full form of USB?", "truth": "universal serial bus", "kind": "term", "text": "The full form of USB is Universal Serial Bus.", "y": 1}
+{"split": 2, "q": "Could you tell me the full form of AC?", "truth": "alternating current", "kind": "term", "text": "The full form of AC is Alternating Current.", "y": 1}
+{"split": 2, "q": "Could you tell me the full form of DC?", "truth": "direct current", "kind": "term", "text": "The full form of DC is Direct Current.", "y": 1}
+{"split": 2, "q": "Could you tell me the full form of IC?", "truth": "integrated circuit", "kind": "term", "text": "Sure, I can give a full form.\n\nI can tell you the", "y": 0}
+{"split": 2, "q": "Could you tell me the full form of RF?", "truth": "radio frequency", "kind": "term", "text": "The full form of RF is Radio Frequency.", "y": 1}
+{"split": 0, "q": "State the power in watts at 95 V and 9 A? Answer with just the number.", "truth": "855", "kind": "number", "text": "At 95 V and 9", "y": 0}
+{"split": 0, "q": "State the power in watts at 17 V and 8 A? Answer with just the number.", "truth": "136", "kind": "number", "text": "17 V to 8 A.", "y": 0}
+{"split": 0, "q": "State the power in watts at 91 V and 3 A? Answer with just the number.", "truth": "273", "kind": "number", "text": "At 91 V, the power", "y": 0}
+{"split": 0, "q": "State the power in watts at 68 V and 3 A? Answer with just the number.", "truth": "204", "kind": "number", "text": "68 V, 3 A.", "y": 0}
+{"split": 0, "q": "State the power in watts at 99 V and 5 A? Answer with just the number.", "truth": "495", "kind": "number", "text": "At 99 V, the power", "y": 0}
+{"split": 0, "q": "State the power in watts at 43 V and 2 A? Answer with just the number.", "truth": "86", "kind": "number", "text": "At 43 volts and 2", "y": 0}
+{"split": 0, "q": "State the power in watts at 98 V and 9 A? Answer with just the number.", "truth": "882", "kind": "number", "text": "At 98 V, the power", "y": 0}
+{"split": 2, "q": "Identify the power in watts at 25 V and 4 A? Answer with just the number.", "truth": "100", "kind": "number", "text": "To find the power in watts at ", "y": 0}
+{"split": 2, "q": "Identify the power in watts at 47 V and 9 A? Answer with just the number.", "truth": "423", "kind": "number", "text": "I'm an electronics tutor. I'm", "y": 0}
+{"split": 2, "q": "Identify the power in watts at 6 V and 10 A? Answer with just the number.", "truth": "60", "kind": "number", "text": "1200Watts.", "y": 0}
+{"split": 2, "q": "Identify the power in watts at 95 V and 5 A? Answer with just the number.", "truth": "475", "kind": "number", "text": "1. Watts: 95 V", "y": 0}
+{"split": 2, "q": "Identify the power in watts at 51 V and 7 A? Answer with just the number.", "truth": "357", "kind": "number", "text": "1. Power in watts: 5", "y": 0}
+{"split": 2, "q": "Identify the power in watts at 48 V and 6 A? Answer with just the number.", "truth": "288", "kind": "number", "text": "I'm an electronics tutor. I'm", "y": 0}
+{"split": 0, "q": "State the voltage in volts across 29 ohms at 26 A? Answer with just the number.", "truth": "754", "kind": "number", "text": "29 ohms, 26", "y": 0}
+{"split": 0, "q": "Tell me the power in watts at 35 V and 40 A? Answer with just the number.", "truth": "1400", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "State the voltage in volts across 42 ohms at 38 A? Answer with just the number.", "truth": "1596", "kind": "number", "text": "42 ohms * 38", "y": 0}
+{"split": 0, "q": "Give me the power in watts at 31 V and 47 A? Answer with just the number.", "truth": "1457", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "What is the voltage in volts across 2 ohms at 16 A? Answer with just the number.", "truth": "32", "kind": "number", "text": "To find the voltage across 2 oh", "y": 0}
+{"split": 0, "q": "What is the power in watts at 18 V and 42 A? Answer with just the number.", "truth": "756", "kind": "number", "text": "18 V to 42 A", "y": 0}
+{"split": 0, "q": "State the voltage in volts across 42 ohms at 49 A? Answer with just the number.", "truth": "2058", "kind": "number", "text": "42 ohms, 49", "y": 0}
+{"split": 0, "q": "Tell me the voltage in volts across 28 ohms at 8 A? Answer with just the number.", "truth": "224", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "Give me the power in watts at 41 V and 19 A? Answer with just the number.", "truth": "779", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "Give me the voltage in volts across 64 ohms at 9 A? Answer with just the number.", "truth": "576", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "What is the power in watts at 75 V and 30 A? Answer with just the number.", "truth": "2250", "kind": "number", "text": "At 75 V, the power", "y": 0}
+{"split": 0, "q": "State the voltage in volts across 76 ohms at 40 A? Answer with just the number.", "truth": "3040", "kind": "number", "text": "I don't know the voltage. I", "y": 0}
+{"split": 0, "q": "Give me the power in watts at 82 V and 37 A? Answer with just the number.", "truth": "3034", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "Give me the voltage in volts across 32 ohms at 6 A? Answer with just the number.", "truth": "192", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "Tell me the power in watts at 52 V and 47 A? Answer with just the number.", "truth": "2444", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "State the voltage in volts across 81 ohms at 27 A? Answer with just the number.", "truth": "2187", "kind": "number", "text": "I don't know the voltage. I", "y": 0}
+{"split": 0, "q": "Tell me the power in watts at 50 V and 29 A? Answer with just the number.", "truth": "1450", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "State the voltage in volts across 59 ohms at 33 A? Answer with just the number.", "truth": "1947", "kind": "number", "text": "I don't know the voltage. I", "y": 0}
+{"split": 0, "q": "Give me the power in watts at 92 V and 35 A? Answer with just the number.", "truth": "3220", "kind": "number", "text": "92 V to 35 A", "y": 0}
+{"split": 0, "q": "What is the power in watts at 65 V and 43 A? Answer with just the number.", "truth": "2795", "kind": "number", "text": "At 65 V, the power", "y": 0}
+{"split": 0, "q": "State the voltage in volts across 13 ohms at 41 A? Answer with just the number.", "truth": "533", "kind": "number", "text": "13 ohms, 41", "y": 0}
+{"split": 0, "q": "Tell me the power in watts at 20 V and 13 A? Answer with just the number.", "truth": "260", "kind": "number", "text": "20 V to 13 A", "y": 0}
+{"split": 0, "q": "Tell me the power in watts at 64 V and 26 A? Answer with just the number.", "truth": "1664", "kind": "number", "text": "64 V to 26 A", "y": 0}
+{"split": 0, "q": "What is the voltage in volts across 80 ohms at 7 A? Answer with just the number.", "truth": "560", "kind": "number", "text": "I don't know the voltage. I", "y": 0}
+{"split": 0, "q": "Give me the power in watts at 42 V and 38 A? Answer with just the number.", "truth": "1596", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "What is the power in watts at 31 V and 24 A? Answer with just the number.", "truth": "744", "kind": "number", "text": "The power in watts at 31", "y": 0}
+{"split": 0, "q": "Tell me the power in watts at 74 V and 47 A? Answer with just the number.", "truth": "3478", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "State the voltage in volts across 35 ohms at 27 A? Answer with just the number.", "truth": "945", "kind": "number", "text": "I don't know the voltage. I", "y": 0}
+{"split": 0, "q": "What is the power in watts at 43 V and 41 A? Answer with just the number.", "truth": "1763", "kind": "number", "text": "The power in watts at 43", "y": 0}
+{"split": 0, "q": "What is the power in watts at 28 V and 26 A? Answer with just the number.", "truth": "728", "kind": "number", "text": "28 V to 26 A", "y": 0}
+{"split": 0, "q": "State the voltage in volts across 43 ohms at 34 A? Answer with just the number.", "truth": "1462", "kind": "number", "text": "43 ohms * 34", "y": 0}
+{"split": 0, "q": "What is the power in watts at 28 V and 28 A? Answer with just the number.", "truth": "784", "kind": "number", "text": "28 V and 28 A", "y": 0}
+{"split": 0, "q": "State the voltage in volts across 45 ohms at 17 A? Answer with just the number.", "truth": "765", "kind": "number", "text": "17 A.", "y": 0}
+{"split": 0, "q": "What is the power in watts at 79 V and 21 A? Answer with just the number.", "truth": "1659", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "Give me the power in watts at 95 V and 44 A? Answer with just the number.", "truth": "4180", "kind": "number", "text": "95 V to 44 A", "y": 0}
+{"split": 0, "q": "What is the power in watts at 29 V and 42 A? Answer with just the number.", "truth": "1218", "kind": "number", "text": "29 V and 42 A", "y": 0}
+{"split": 0, "q": "State the voltage in volts across 23 ohms at 47 A? Answer with just the number.", "truth": "1081", "kind": "number", "text": "23 ohms, 47", "y": 0}
+{"split": 0, "q": "Give me the power in watts at 40 V and 48 A? Answer with just the number.", "truth": "1920", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "State the voltage in volts across 33 ohms at 45 A? Answer with just the number.", "truth": "1485", "kind": "number", "text": "I'm an electronics tutor. I'm", "y": 0}
+{"split": 0, "q": "Tell me the power in watts at 65 V and 30 A? Answer with just the number.", "truth": "1950", "kind": "number", "text": "65 V to 30 A", "y": 0}
+{"split": 0, "q": "What is the power in watts at 52 V and 17 A? Answer with just the number.", "truth": "884", "kind": "number", "text": "The power in watts at 52", "y": 0}
+{"split": 0, "q": "Tell me the power in watts at 39 V and 32 A? Answer with just the number.", "truth": "1248", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "What is the power in watts at 51 V and 45 A? Answer with just the number.", "truth": "2295", "kind": "number", "text": "The power in watts at 51", "y": 0}
+{"split": 0, "q": "Tell me the voltage in volts across 72 ohms at 4 A? Answer with just the number.", "truth": "288", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "Give me the power in watts at 17 V and 41 A? Answer with just the number.", "truth": "697", "kind": "number", "text": "17 V to 41 A", "y": 0}
+{"split": 0, "q": "What is the power in watts at 21 V and 38 A? Answer with just the number.", "truth": "798", "kind": "number", "text": "21 V to 38 A", "y": 0}
+{"split": 0, "q": "What is the power in watts at 34 V and 20 A? Answer with just the number.", "truth": "680", "kind": "number", "text": "The power in watts at 34", "y": 0}
+{"split": 0, "q": "Tell me the power in watts at 88 V and 16 A? Answer with just the number.", "truth": "1408", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "Tell me the power in watts at 94 V and 32 A? Answer with just the number.", "truth": "3008", "kind": "number", "text": "94 V, 32 A", "y": 0}
+{"split": 0, "q": "What is the power in watts at 62 V and 39 A? Answer with just the number.", "truth": "2418", "kind": "number", "text": "At 62 V, the power", "y": 0}
+{"split": 0, "q": "Give me the voltage in volts across 7 ohms at 24 A? Answer with just the number.", "truth": "168", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "What is the power in watts at 29 V and 24 A? Answer with just the number.", "truth": "696", "kind": "number", "text": "29 V and 24 A", "y": 0}
+{"split": 0, "q": "State the voltage in volts across 53 ohms at 30 A? Answer with just the number.", "truth": "1590", "kind": "number", "text": "I don't know the voltage. I", "y": 0}
+{"split": 0, "q": "Tell me the power in watts at 14 V and 46 A? Answer with just the number.", "truth": "644", "kind": "number", "text": "14 V to 46 A", "y": 0}
+{"split": 0, "q": "What is the voltage in volts across 49 ohms at 8 A? Answer with just the number.", "truth": "392", "kind": "number", "text": "The voltage across 49 ohms", "y": 0}
+{"split": 0, "q": "Tell me the voltage in volts across 12 ohms at 4 A? Answer with just the number.", "truth": "48", "kind": "number", "text": "12 ohms * 4 A", "y": 0}
+{"split": 0, "q": "What is the power in watts at 91 V and 11 A? Answer with just the number.", "truth": "1001", "kind": "number", "text": "At 91 V, the power", "y": 0}
+{"split": 0, "q": "State the voltage in volts across 52 ohms at 16 A? Answer with just the number.", "truth": "832", "kind": "number", "text": "12 volts.", "y": 0}
+{"split": 0, "q": "Tell me the voltage in volts across 94 ohms at 2 A? Answer with just the number.", "truth": "188", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "Give me the voltage in volts across 5 ohms at 35 A? Answer with just the number.", "truth": "175", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "Give me the power in watts at 21 V and 10 A? Answer with just the number.", "truth": "210", "kind": "number", "text": "21 V to 10 A", "y": 0}
+{"split": 0, "q": "Tell me the power in watts at 90 V and 47 A? Answer with just the number.", "truth": "4230", "kind": "number", "text": "90 V, 47 A", "y": 0}
+{"split": 0, "q": "State the voltage in volts across 19 ohms at 46 A? Answer with just the number.", "truth": "874", "kind": "number", "text": "19 ohms * 46", "y": 0}
+{"split": 0, "q": "Tell me the power in watts at 64 V and 20 A? Answer with just the number.", "truth": "1280", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "Give me the power in watts at 91 V and 16 A? Answer with just the number.", "truth": "1456", "kind": "number", "text": "91 V and 16 A", "y": 0}
+{"split": 0, "q": "Give me the power in watts at 23 V and 20 A? Answer with just the number.", "truth": "460", "kind": "number", "text": "23 V to 20 A", "y": 0}
+{"split": 0, "q": "State the voltage in volts across 42 ohms at 23 A? Answer with just the number.", "truth": "966", "kind": "number", "text": "42 ohms * 23", "y": 0}
+{"split": 0, "q": "Give me the power in watts at 82 V and 15 A? Answer with just the number.", "truth": "1230", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "What is the voltage in volts across 4 ohms at 32 A? Answer with just the number.", "truth": "128", "kind": "number", "text": "The voltage across 4 ohms at", "y": 0}
+{"split": 0, "q": "What is the power in watts at 93 V and 47 A? Answer with just the number.", "truth": "4371", "kind": "number", "text": "At 93 V, the power", "y": 0}
+{"split": 0, "q": "Give me the power in watts at 77 V and 41 A? Answer with just the number.", "truth": "3157", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "Tell me the voltage in volts across 79 ohms at 3 A? Answer with just the number.", "truth": "237", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "Give me the power in watts at 82 V and 13 A? Answer with just the number.", "truth": "1066", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "State the voltage in volts across 99 ohms at 34 A? Answer with just the number.", "truth": "3366", "kind": "number", "text": "I don't know the voltage. I", "y": 0}
+{"split": 0, "q": "Give me the power in watts at 50 V and 39 A? Answer with just the number.", "truth": "1950", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "State the voltage in volts across 10 ohms at 38 A? Answer with just the number.", "truth": "380", "kind": "number", "text": "10 ohms * 38", "y": 0}
+{"split": 0, "q": "What is the power in watts at 76 V and 44 A? Answer with just the number.", "truth": "3344", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "State the voltage in volts across 47 ohms at 48 A? Answer with just the number.", "truth": "2256", "kind": "number", "text": "47 ohms, 48", "y": 0}
+{"split": 0, "q": "Tell me the power in watts at 94 V and 33 A? Answer with just the number.", "truth": "3102", "kind": "number", "text": "94 V to 33 A", "y": 0}
+{"split": 0, "q": "Give me the power in watts at 18 V and 26 A? Answer with just the number.", "truth": "468", "kind": "number", "text": "18V to 26A", "y": 0}
+{"split": 0, "q": "Give me the power in watts at 80 V and 35 A? Answer with just the number.", "truth": "2800", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "State the voltage in volts across 33 ohms at 49 A? Answer with just the number.", "truth": "1617", "kind": "number", "text": "I'm an electronics tutor. I'm", "y": 0}
+{"split": 1, "q": "Can you name the power in watts at 43 V and 2 A? Answer with just the number.", "truth": "86", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Can you name the power in watts at 61 V and 3 A? Answer with just the number.", "truth": "183", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Please provide the power in watts at 43 V and 38 A? Answer with just the number.", "truth": "1634", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Can you name the power in watts at 66 V and 6 A? Answer with just the number.", "truth": "396", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Can you name the voltage in volts across 9 ohms at 4 A? Answer with just the number.", "truth": "36", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Please provide the power in watts at 13 V and 41 A? Answer with just the number.", "truth": "533", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Please provide the voltage in volts across 89 ohms at 3 A? Answer with just the number.", "truth": "267", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Can you name the power in watts at 79 V and 2 A? Answer with just the number.", "truth": "158", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Please provide the power in watts at 54 V and 23 A? Answer with just the number.", "truth": "1242", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Please provide the voltage in volts across 82 ohms at 5 A? Answer with just the number.", "truth": "410", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Please provide the power in watts at 58 V and 48 A? Answer with just the number.", "truth": "2784", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Please provide the voltage in volts across 2 ohms at 19 A? Answer with just the number.", "truth": "38", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Please provide the power in watts at 31 V and 30 A? Answer with just the number.", "truth": "930", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Please provide the power in watts at 60 V and 30 A? Answer with just the number.", "truth": "1800", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Please provide the voltage in volts across 26 ohms at 7 A? Answer with just the number.", "truth": "182", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Please provide the power in watts at 82 V and 10 A? Answer with just the number.", "truth": "820", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Please provide the power in watts at 99 V and 18 A? Answer with just the number.", "truth": "1782", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Can you name the power in watts at 33 V and 9 A? Answer with just the number.", "truth": "297", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Please provide the voltage in volts across 12 ohms at 7 A? Answer with just the number.", "truth": "84", "kind": "number", "text": "12 ohms @ 7 A", "y": 0}
+{"split": 1, "q": "Can you name the power in watts at 72 V and 7 A? Answer with just the number.", "truth": "504", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Please provide the power in watts at 36 V and 48 A? Answer with just the number.", "truth": "1728", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Can you name the power in watts at 8 V and 25 A? Answer with just the number.", "truth": "200", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Please provide the power in watts at 53 V and 41 A? Answer with just the number.", "truth": "2173", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Please provide the power in watts at 50 V and 25 A? Answer with just the number.", "truth": "1250", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Please provide the power in watts at 50 V and 11 A? Answer with just the number.", "truth": "550", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Can you name the power in watts at 14 V and 5 A? Answer with just the number.", "truth": "70", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Please provide the power in watts at 88 V and 32 A? Answer with just the number.", "truth": "2816", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Please provide the power in watts at 30 V and 16 A? Answer with just the number.", "truth": "480", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Identify the voltage in volts across 71 ohms at 12 A? Answer with just the number.", "truth": "852", "kind": "number", "text": "12 A.", "y": 0}
+{"split": 2, "q": "Identify the voltage in volts across 79 ohms at 40 A? Answer with just the number.", "truth": "3160", "kind": "number", "text": "120V.", "y": 0}
+{"split": 2, "q": "Identify the voltage in volts across 56 ohms at 14 A? Answer with just the number.", "truth": "784", "kind": "number", "text": "12 volts.", "y": 0}
+{"split": 2, "q": "Identify the voltage in volts across 93 ohms at 29 A? Answer with just the number.", "truth": "2697", "kind": "number", "text": "12.", "y": 0}
+{"split": 2, "q": "Identify the voltage in volts across 19 ohms at 24 A? Answer with just the number.", "truth": "456", "kind": "number", "text": "19 ohms * 24", "y": 0}
+{"split": 2, "q": "Identify the voltage in volts across 27 ohms at 27 A? Answer with just the number.", "truth": "729", "kind": "number", "text": "27 ohms, 27", "y": 0}
+{"split": 2, "q": "Identify the voltage in volts across 43 ohms at 21 A? Answer with just the number.", "truth": "903", "kind": "number", "text": "120V.", "y": 0}
+{"split": 2, "q": "Identify the voltage in volts across 62 ohms at 28 A? Answer with just the number.", "truth": "1736", "kind": "number", "text": "120V.", "y": 0}
+{"split": 2, "q": "Identify the voltage in volts across 19 ohms at 21 A? Answer with just the number.", "truth": "399", "kind": "number", "text": "19 ohms * 21", "y": 0}
+{"split": 2, "q": "Identify the voltage in volts across 40 ohms at 23 A? Answer with just the number.", "truth": "920", "kind": "number", "text": "120V.", "y": 0}
+{"split": 2, "q": "Identify the voltage in volts across 14 ohms at 46 A? Answer with just the number.", "truth": "644", "kind": "number", "text": "14 ohms * 46", "y": 0}
+{"split": 2, "q": "Identify the voltage in volts across 82 ohms at 34 A? Answer with just the number.", "truth": "2788", "kind": "number", "text": "I'm an electronics tutor. I'm", "y": 0}
+{"split": 2, "q": "Identify the voltage in volts across 19 ohms at 35 A? Answer with just the number.", "truth": "665", "kind": "number", "text": "19 ohms * 35", "y": 0}
+{"split": 2, "q": "Identify the voltage in volts across 93 ohms at 36 A? Answer with just the number.", "truth": "3348", "kind": "number", "text": "12 volts.", "y": 0}
+{"split": 2, "q": "Identify the voltage in volts across 26 ohms at 10 A? Answer with just the number.", "truth": "260", "kind": "number", "text": "12 volts.", "y": 0}
+{"split": 2, "q": "Identify the voltage in volts across 11 ohms at 39 A? Answer with just the number.", "truth": "429", "kind": "number", "text": "11 ohms, 39", "y": 0}
+{"split": 2, "q": "Identify the voltage in volts across 14 ohms at 42 A? Answer with just the number.", "truth": "588", "kind": "number", "text": "14 ohms * 42", "y": 0}
+{"split": 2, "q": "Identify the voltage in volts across 72 ohms at 19 A? Answer with just the number.", "truth": "1368", "kind": "number", "text": "19 A.", "y": 0}
+{"split": 0, "q": "State the voltage in volts across 4 ohms at 39 A? Answer with just the number.", "truth": "156", "kind": "number", "text": "4 ohms, 39 A", "y": 0}
+{"split": 0, "q": "State the power in watts at 62 V and 27 A? Answer with just the number.", "truth": "1674", "kind": "number", "text": "62 V, 27 A", "y": 0}
+{"split": 0, "q": "State the voltage in volts across 2 ohms at 31 A? Answer with just the number.", "truth": "62", "kind": "number", "text": "2 ohms.", "y": 0}
+{"split": 0, "q": "Give me the power in watts at 8 V and 14 A? Answer with just the number.", "truth": "112", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "State the power in watts at 66 V and 33 A? Answer with just the number.", "truth": "2178", "kind": "number", "text": "66 V and 33 A", "y": 0}
+{"split": 0, "q": "State the power in watts at 87 V and 31 A? Answer with just the number.", "truth": "2697", "kind": "number", "text": "At 87 V, the power", "y": 0}
+{"split": 0, "q": "Give me the power in watts at 84 V and 2 A? Answer with just the number.", "truth": "168", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "State the power in watts at 53 V and 15 A? Answer with just the number.", "truth": "795", "kind": "number", "text": "I'm an electronics tutor. I'm", "y": 0}
+{"split": 0, "q": "State the power in watts at 88 V and 38 A? Answer with just the number.", "truth": "3344", "kind": "number", "text": "At 88 V, the power", "y": 0}
+{"split": 0, "q": "State the power in watts at 69 V and 38 A? Answer with just the number.", "truth": "2622", "kind": "number", "text": "69 V * 38 A", "y": 0}
+{"split": 0, "q": "State the power in watts at 72 V and 30 A? Answer with just the number.", "truth": "2160", "kind": "number", "text": "I'm an electronics tutor. I'm", "y": 0}
+{"split": 0, "q": "Give me the power in watts at 31 V and 9 A? Answer with just the number.", "truth": "279", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "State the voltage in volts across 7 ohms at 27 A? Answer with just the number.", "truth": "189", "kind": "number", "text": "I don't know the voltage. I", "y": 0}
+{"split": 0, "q": "State the power in watts at 72 V and 14 A? Answer with just the number.", "truth": "1008", "kind": "number", "text": "I'm an electronics tutor. I'm", "y": 0}
+{"split": 0, "q": "State the power in watts at 61 V and 47 A? Answer with just the number.", "truth": "2867", "kind": "number", "text": "61 V and 47 A", "y": 0}
+{"split": 0, "q": "Give me the power in watts at 83 V and 6 A? Answer with just the number.", "truth": "498", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "State the power in watts at 19 V and 43 A? Answer with just the number.", "truth": "817", "kind": "number", "text": "19 V and 43 A", "y": 0}
+{"split": 0, "q": "What is the power in watts at 6 V and 35 A? Answer with just the number.", "truth": "210", "kind": "number", "text": "At 6 volts and 35", "y": 0}
+{"split": 0, "q": "State the power in watts at 68 V and 15 A? Answer with just the number.", "truth": "1020", "kind": "number", "text": "68 V, 15 A", "y": 0}
+{"split": 0, "q": "Give me the power in watts at 5 V and 38 A? Answer with just the number.", "truth": "190", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "State the power in watts at 73 V and 15 A? Answer with just the number.", "truth": "1095", "kind": "number", "text": "At 73 V, the power", "y": 0}
+{"split": 0, "q": "Give me the power in watts at 62 V and 4 A? Answer with just the number.", "truth": "248", "kind": "number", "text": "62 V and 4 A.", "y": 0}
+{"split": 0, "q": "What is the power in watts at 8 V and 12 A? Answer with just the number.", "truth": "96", "kind": "number", "text": "At 8 volts and 12", "y": 0}
+{"split": 0, "q": "State the voltage in volts across 86 ohms at 5 A? Answer with just the number.", "truth": "430", "kind": "number", "text": "I don't know the voltage. I", "y": 0}
+{"split": 0, "q": "State the power in watts at 25 V and 34 A? Answer with just the number.", "truth": "850", "kind": "number", "text": "25 V to 34 A", "y": 0}
+{"split": 0, "q": "State the power in watts at 39 V and 43 A? Answer with just the number.", "truth": "1677", "kind": "number", "text": "At 39 V, the power", "y": 0}
+{"split": 0, "q": "Tell me the power in watts at 59 V and 3 A? Answer with just the number.", "truth": "177", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "Give me the power in watts at 94 V and 6 A? Answer with just the number.", "truth": "564", "kind": "number", "text": "94 V to 6 A.", "y": 0}
+{"split": 0, "q": "State the power in watts at 36 V and 44 A? Answer with just the number.", "truth": "1584", "kind": "number", "text": "At 36 V and 4", "y": 0}
+{"split": 0, "q": "State the power in watts at 12 V and 14 A? Answer with just the number.", "truth": "168", "kind": "number", "text": "12 V to 14 A", "y": 0}
+{"split": 0, "q": "State the power in watts at 26 V and 21 A? Answer with just the number.", "truth": "546", "kind": "number", "text": "26 V to 21 A", "y": 0}
+{"split": 0, "q": "State the power in watts at 47 V and 42 A? Answer with just the number.", "truth": "1974", "kind": "number", "text": "At 47 V, the power", "y": 0}
+{"split": 0, "q": "State the power in watts at 18 V and 30 A? Answer with just the number.", "truth": "540", "kind": "number", "text": "18 V and 30 A", "y": 0}
+{"split": 0, "q": "State the power in watts at 52 V and 21 A? Answer with just the number.", "truth": "1092", "kind": "number", "text": "I'm an electronics tutor. I'm", "y": 0}
+{"split": 0, "q": "What is the power in watts at 55 V and 2 A? Answer with just the number.", "truth": "110", "kind": "number", "text": "The power in watts at 55", "y": 0}
+{"split": 0, "q": "State the power in watts at 83 V and 37 A? Answer with just the number.", "truth": "3071", "kind": "number", "text": "At 83 V, the power", "y": 0}
+{"split": 0, "q": "Tell me the power in watts at 7 V and 10 A? Answer with just the number.", "truth": "70", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "State the power in watts at 46 V and 44 A? Answer with just the number.", "truth": "2024", "kind": "number", "text": "At 46 V, the power", "y": 0}
+{"split": 0, "q": "State the voltage in volts across 4 ohms at 17 A? Answer with just the number.", "truth": "68", "kind": "number", "text": "17 A.", "y": 0}
+{"split": 0, "q": "What is the voltage in volts across 8 ohms at 7 A? Answer with just the number.", "truth": "56", "kind": "number", "text": "I don't know. I don't", "y": 0}
+{"split": 0, "q": "State the power in watts at 23 V and 44 A? Answer with just the number.", "truth": "1012", "kind": "number", "text": "23 V to 44 A", "y": 0}
+{"split": 0, "q": "State the power in watts at 69 V and 41 A? Answer with just the number.", "truth": "2829", "kind": "number", "text": "69 V, 41 A", "y": 0}
+{"split": 0, "q": "What is the power in watts at 23 V and 3 A? Answer with just the number.", "truth": "69", "kind": "number", "text": "23 V to 3 A.", "y": 0}
+{"split": 0, "q": "Give me the power in watts at 23 V and 8 A? Answer with just the number.", "truth": "184", "kind": "number", "text": "23 V to 8 A.", "y": 0}
+{"split": 0, "q": "State the power in watts at 86 V and 22 A? Answer with just the number.", "truth": "1892", "kind": "number", "text": "At 86 V, the power", "y": 0}
+{"split": 1, "q": "Please provide the power in watts at 84 V and 9 A? Answer with just the number.", "truth": "756", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Please provide the power in watts at 66 V and 6 A? Answer with just the number.", "truth": "396", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Please provide the power in watts at 92 V and 5 A? Answer with just the number.", "truth": "460", "kind": "number", "text": "92 V to 5 A.", "y": 0}
+{"split": 1, "q": "Please provide the voltage in volts across 9 ohms at 2 A? Answer with just the number.", "truth": "18", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Please provide the power in watts at 8 V and 37 A? Answer with just the number.", "truth": "296", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Please provide the power in watts at 79 V and 6 A? Answer with just the number.", "truth": "474", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Please provide the power in watts at 9 V and 16 A? Answer with just the number.", "truth": "144", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Please provide the power in watts at 48 V and 5 A? Answer with just the number.", "truth": "240", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Please provide the power in watts at 8 V and 42 A? Answer with just the number.", "truth": "336", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Can you name the power in watts at 6 V and 8 A? Answer with just the number.", "truth": "48", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Identify the power in watts at 18 V and 44 A? Answer with just the number.", "truth": "792", "kind": "number", "text": "18 V to 44 A", "y": 0}
+{"split": 2, "q": "Identify the power in watts at 62 V and 31 A? Answer with just the number.", "truth": "1922", "kind": "number", "text": "12000000", "y": 0}
+{"split": 2, "q": "Identify the power in watts at 88 V and 12 A? Answer with just the number.", "truth": "1056", "kind": "number", "text": "I'm an electronics tutor. I'm", "y": 0}
+{"split": 2, "q": "Identify the power in watts at 63 V and 32 A? Answer with just the number.", "truth": "2016", "kind": "number", "text": "I'm an electronics tutor. I'm", "y": 0}
+{"split": 2, "q": "Identify the power in watts at 30 V and 23 A? Answer with just the number.", "truth": "690", "kind": "number", "text": "I'm an electronics tutor. I'm", "y": 0}
+{"split": 2, "q": "Identify the power in watts at 48 V and 22 A? Answer with just the number.", "truth": "1056", "kind": "number", "text": "I'm an electronics tutor. I'm", "y": 0}
+{"split": 2, "q": "Identify the power in watts at 93 V and 26 A? Answer with just the number.", "truth": "2418", "kind": "number", "text": "1. Watts: 93 V", "y": 0}
+{"split": 2, "q": "Identify the voltage in volts across 78 ohms at 2 A? Answer with just the number.", "truth": "156", "kind": "number", "text": "120V.", "y": 0}
+{"split": 2, "q": "Identify the voltage in volts across 2 ohms at 33 A? Answer with just the number.", "truth": "66", "kind": "number", "text": "12V.", "y": 0}
+{"split": 2, "q": "Identify the voltage in volts across 7 ohms at 12 A? Answer with just the number.", "truth": "84", "kind": "number", "text": "12 A.", "y": 0}
+{"split": 2, "q": "Identify the power in watts at 16 V and 45 A? Answer with just the number.", "truth": "720", "kind": "number", "text": "16 V to 45 A", "y": 0}
+{"split": 2, "q": "Identify the voltage in volts across 2 ohms at 45 A? Answer with just the number.", "truth": "90", "kind": "number", "text": "12V.", "y": 0}
+{"split": 2, "q": "Identify the power in watts at 55 V and 36 A? Answer with just the number.", "truth": "1980", "kind": "number", "text": "I'm an electronics tutor. I'm", "y": 0}
+{"split": 2, "q": "Identify the power in watts at 44 V and 47 A? Answer with just the number.", "truth": "2068", "kind": "number", "text": "I'm an electronics tutor. I'm", "y": 0}
+{"split": 2, "q": "Identify the power in watts at 51 V and 12 A? Answer with just the number.", "truth": "612", "kind": "number", "text": "12 A.", "y": 0}
+{"split": 2, "q": "Identify the power in watts at 66 V and 41 A? Answer with just the number.", "truth": "2706", "kind": "number", "text": "1200Watts.", "y": 0}
+{"split": 2, "q": "Identify the power in watts at 97 V and 18 A? Answer with just the number.", "truth": "1746", "kind": "number", "text": "18 A.", "y": 0}
+{"split": 0, "q": "Give me the voltage in volts across 30 ohms at 13 A? Answer with just the number.", "truth": "390", "kind": "number", "text": "13 A.", "y": 0}
+{"split": 0, "q": "Tell me the voltage in volts across 66 ohms at 11 A? Answer with just the number.", "truth": "726", "kind": "number", "text": "11 A.", "y": 0}
+{"split": 0, "q": "What is the voltage in volts across 24 ohms at 16 A? Answer with just the number.", "truth": "384", "kind": "number", "text": "12 volts.", "y": 0}
+{"split": 0, "q": "Give me the voltage in volts across 96 ohms at 49 A? Answer with just the number.", "truth": "4704", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "Tell me the voltage in volts across 44 ohms at 46 A? Answer with just the number.", "truth": "2024", "kind": "number", "text": "44 ohms * 46", "y": 0}
+{"split": 0, "q": "Tell me the voltage in volts across 93 ohms at 26 A? Answer with just the number.", "truth": "2418", "kind": "number", "text": "93 ohms * 26", "y": 0}
+{"split": 0, "q": "Give me the voltage in volts across 98 ohms at 25 A? Answer with just the number.", "truth": "2450", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "What is the voltage in volts across 96 ohms at 12 A? Answer with just the number.", "truth": "1152", "kind": "number", "text": "12 A.", "y": 0}
+{"split": 0, "q": "Tell me the voltage in volts across 56 ohms at 21 A? Answer with just the number.", "truth": "1176", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "Tell me the voltage in volts across 69 ohms at 34 A? Answer with just the number.", "truth": "2346", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "Tell me the voltage in volts across 68 ohms at 38 A? Answer with just the number.", "truth": "2584", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "Tell me the voltage in volts across 76 ohms at 49 A? Answer with just the number.", "truth": "3724", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "Give me the voltage in volts across 79 ohms at 21 A? Answer with just the number.", "truth": "1659", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "Tell me the voltage in volts across 23 ohms at 39 A? Answer with just the number.", "truth": "897", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "What is the voltage in volts across 20 ohms at 40 A? Answer with just the number.", "truth": "800", "kind": "number", "text": "To find the voltage across 20", "y": 0}
+{"split": 0, "q": "Give me the voltage in volts across 86 ohms at 17 A? Answer with just the number.", "truth": "1462", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "What is the voltage in volts across 79 ohms at 49 A? Answer with just the number.", "truth": "3871", "kind": "number", "text": "I don't know the voltage. I", "y": 0}
+{"split": 0, "q": "Tell me the voltage in volts across 73 ohms at 31 A? Answer with just the number.", "truth": "2263", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "Give me the voltage in volts across 29 ohms at 29 A? Answer with just the number.", "truth": "841", "kind": "number", "text": "29 ohms, 29", "y": 0}
+{"split": 0, "q": "Tell me the voltage in volts across 99 ohms at 21 A? Answer with just the number.", "truth": "2079", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "Tell me the voltage in volts across 81 ohms at 34 A? Answer with just the number.", "truth": "2754", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "What is the voltage in volts across 43 ohms at 19 A? Answer with just the number.", "truth": "817", "kind": "number", "text": "19 A is the voltage.", "y": 0}
+{"split": 0, "q": "Tell me the voltage in volts across 41 ohms at 46 A? Answer with just the number.", "truth": "1886", "kind": "number", "text": "46 A.", "y": 0}
+{"split": 0, "q": "Give me the voltage in volts across 59 ohms at 45 A? Answer with just the number.", "truth": "2655", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "Tell me the voltage in volts across 17 ohms at 10 A? Answer with just the number.", "truth": "170", "kind": "number", "text": "17 ohms * 10", "y": 0}
+{"split": 0, "q": "What is the voltage in volts across 86 ohms at 11 A? Answer with just the number.", "truth": "946", "kind": "number", "text": "I don't know the voltage. I", "y": 0}
+{"split": 0, "q": "What is the voltage in volts across 74 ohms at 22 A? Answer with just the number.", "truth": "1628", "kind": "number", "text": "The voltage across 74 ohms", "y": 0}
+{"split": 0, "q": "What is the voltage in volts across 52 ohms at 29 A? Answer with just the number.", "truth": "1508", "kind": "number", "text": "120V.", "y": 0}
+{"split": 0, "q": "Tell me the voltage in volts across 59 ohms at 39 A? Answer with just the number.", "truth": "2301", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "What is the voltage in volts across 86 ohms at 18 A? Answer with just the number.", "truth": "1548", "kind": "number", "text": "I don't know the voltage. I", "y": 0}
+{"split": 0, "q": "What is the voltage in volts across 48 ohms at 25 A? Answer with just the number.", "truth": "1200", "kind": "number", "text": "The voltage across 48 ohms", "y": 0}
+{"split": 0, "q": "What is the voltage in volts across 73 ohms at 13 A? Answer with just the number.", "truth": "949", "kind": "number", "text": "13 A.", "y": 0}
+{"split": 0, "q": "Give me the voltage in volts across 12 ohms at 42 A? Answer with just the number.", "truth": "504", "kind": "number", "text": "12 ohms, 42", "y": 0}
+{"split": 0, "q": "Give me the voltage in volts across 48 ohms at 26 A? Answer with just the number.", "truth": "1248", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "Give me the voltage in volts across 11 ohms at 23 A? Answer with just the number.", "truth": "253", "kind": "number", "text": "11 ohms, 23", "y": 0}
+{"split": 0, "q": "Tell me the voltage in volts across 49 ohms at 29 A? Answer with just the number.", "truth": "1421", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "What is the voltage in volts across 91 ohms at 10 A? Answer with just the number.", "truth": "910", "kind": "number", "text": "10 A.", "y": 0}
+{"split": 0, "q": "What is the voltage in volts across 21 ohms at 24 A? Answer with just the number.", "truth": "504", "kind": "number", "text": "21 ohms, 24", "y": 0}
+{"split": 0, "q": "What is the voltage in volts across 78 ohms at 10 A? Answer with just the number.", "truth": "780", "kind": "number", "text": "10 A is 12 V", "y": 0}
+{"split": 0, "q": "Give me the voltage in volts across 90 ohms at 30 A? Answer with just the number.", "truth": "2700", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "What is the voltage in volts across 20 ohms at 39 A? Answer with just the number.", "truth": "780", "kind": "number", "text": "To find the voltage across 20", "y": 0}
+{"split": 0, "q": "Give me the voltage in volts across 75 ohms at 22 A? Answer with just the number.", "truth": "1650", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "Tell me the voltage in volts across 67 ohms at 45 A? Answer with just the number.", "truth": "3015", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "Tell me the voltage in volts across 24 ohms at 42 A? Answer with just the number.", "truth": "1008", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "Give me the voltage in volts across 16 ohms at 41 A? Answer with just the number.", "truth": "656", "kind": "number", "text": "16 ohms * 41", "y": 0}
+{"split": 0, "q": "Give me the voltage in volts across 31 ohms at 15 A? Answer with just the number.", "truth": "465", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "Tell me the voltage in volts across 42 ohms at 43 A? Answer with just the number.", "truth": "1806", "kind": "number", "text": "42 ohms * 43", "y": 0}
+{"split": 0, "q": "Give me the voltage in volts across 19 ohms at 24 A? Answer with just the number.", "truth": "456", "kind": "number", "text": "19 ohms * 24", "y": 0}
+{"split": 0, "q": "Give me the voltage in volts across 70 ohms at 37 A? Answer with just the number.", "truth": "2590", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "What is the voltage in volts across 24 ohms at 21 A? Answer with just the number.", "truth": "504", "kind": "number", "text": "24 ohms.", "y": 0}
+{"split": 0, "q": "What is the voltage in volts across 37 ohms at 38 A? Answer with just the number.", "truth": "1406", "kind": "number", "text": "I don't know. I don't", "y": 0}
+{"split": 0, "q": "Give me the voltage in volts across 75 ohms at 12 A? Answer with just the number.", "truth": "900", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "What is the voltage in volts across 88 ohms at 25 A? Answer with just the number.", "truth": "2200", "kind": "number", "text": "The voltage across 88 ohms", "y": 0}
+{"split": 0, "q": "Tell me the voltage in volts across 14 ohms at 15 A? Answer with just the number.", "truth": "210", "kind": "number", "text": "14 ohms.", "y": 0}
+{"split": 0, "q": "Tell me the voltage in volts across 90 ohms at 28 A? Answer with just the number.", "truth": "2520", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "Give me the voltage in volts across 61 ohms at 26 A? Answer with just the number.", "truth": "1586", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "What is the voltage in volts across 39 ohms at 39 A? Answer with just the number.", "truth": "1521", "kind": "number", "text": "I don't know. I don't", "y": 0}
+{"split": 1, "q": "Can you name the power in watts at 95 V and 37 A? Answer with just the number.", "truth": "3515", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Please provide the voltage in volts across 84 ohms at 42 A? Answer with just the number.", "truth": "3528", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Please provide the voltage in volts across 97 ohms at 32 A? Answer with just the number.", "truth": "3104", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Please provide the voltage in volts across 63 ohms at 24 A? Answer with just the number.", "truth": "1512", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Can you name the power in watts at 12 V and 38 A? Answer with just the number.", "truth": "456", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Can you name the power in watts at 99 V and 29 A? Answer with just the number.", "truth": "2871", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Can you name the voltage in volts across 81 ohms at 6 A? Answer with just the number.", "truth": "486", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Can you name the voltage in volts across 91 ohms at 7 A? Answer with just the number.", "truth": "637", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Can you name the power in watts at 51 V and 13 A? Answer with just the number.", "truth": "663", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Can you name the voltage in volts across 8 ohms at 44 A? Answer with just the number.", "truth": "352", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Can you name the power in watts at 52 V and 47 A? Answer with just the number.", "truth": "2444", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Please provide the voltage in volts across 79 ohms at 34 A? Answer with just the number.", "truth": "2686", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Can you name the power in watts at 57 V and 18 A? Answer with just the number.", "truth": "1026", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Please provide the voltage in volts across 59 ohms at 13 A? Answer with just the number.", "truth": "767", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Can you name the voltage in volts across 81 ohms at 6 A? Answer with just the number.", "truth": "486", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Can you name the power in watts at 62 V and 45 A? Answer with just the number.", "truth": "2790", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Please provide the voltage in volts across 94 ohms at 11 A? Answer with just the number.", "truth": "1034", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Can you name the power in watts at 59 V and 10 A? Answer with just the number.", "truth": "590", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Please provide the voltage in volts across 40 ohms at 42 A? Answer with just the number.", "truth": "1680", "kind": "number", "text": "42 A.", "y": 0}
+{"split": 1, "q": "Can you name the power in watts at 37 V and 16 A? Answer with just the number.", "truth": "592", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Please provide the voltage in volts across 89 ohms at 40 A? Answer with just the number.", "truth": "3560", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Can you name the power in watts at 33 V and 17 A? Answer with just the number.", "truth": "561", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Please provide the voltage in volts across 77 ohms at 11 A? Answer with just the number.", "truth": "847", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Please provide the voltage in volts across 73 ohms at 41 A? Answer with just the number.", "truth": "2993", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Can you name the power in watts at 43 V and 35 A? Answer with just the number.", "truth": "1505", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Can you name the power in watts at 48 V and 45 A? Answer with just the number.", "truth": "2160", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Please provide the voltage in volts across 51 ohms at 48 A? Answer with just the number.", "truth": "2448", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Please provide the voltage in volts across 90 ohms at 49 A? Answer with just the number.", "truth": "4410", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Can you name the power in watts at 68 V and 36 A? Answer with just the number.", "truth": "2448", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Please provide the voltage in volts across 60 ohms at 28 A? Answer with just the number.", "truth": "1680", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Can you name the power in watts at 68 V and 28 A? Answer with just the number.", "truth": "1904", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Can you name the power in watts at 20 V and 19 A? Answer with just the number.", "truth": "380", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Can you name the power in watts at 97 V and 29 A? Answer with just the number.", "truth": "2813", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Please provide the voltage in volts across 37 ohms at 33 A? Answer with just the number.", "truth": "1221", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Please provide the voltage in volts across 48 ohms at 11 A? Answer with just the number.", "truth": "528", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Can you name the voltage in volts across 20 ohms at 2 A? Answer with just the number.", "truth": "40", "kind": "number", "text": "Yes, the voltage across 20", "y": 0}
+{"split": 1, "q": "Can you name the power in watts at 25 V and 47 A? Answer with just the number.", "truth": "1175", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Please provide the voltage in volts across 87 ohms at 17 A? Answer with just the number.", "truth": "1479", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the power in watts at 2 V and 37 A? Answer with just the number.", "truth": "74", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the power in watts at 3 V and 17 A? Answer with just the number.", "truth": "51", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the power in watts at 77 V and 6 A? Answer with just the number.", "truth": "462", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the power in watts at 6 V and 47 A? Answer with just the number.", "truth": "282", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the power in watts at 8 V and 28 A? Answer with just the number.", "truth": "224", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the power in watts at 34 V and 2 A? Answer with just the number.", "truth": "68", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the power in watts at 4 V and 22 A? Answer with just the number.", "truth": "88", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 0, "q": "State the power in watts at 9 V and 6 A? Answer with just the number.", "truth": "54", "kind": "number", "text": "At 9 volts and 6 amps", "y": 0}
+{"split": 1, "q": "Can you name the SI unit of magnetic flux density?", "truth": "tesla", "kind": "unit", "text": "The SI unit of magnetic flux density is the magnetic field.", "y": 0}
+{"split": 2, "q": "Could you tell me the SI unit of electric current?", "truth": "ampere", "kind": "unit", "text": "The SI unit of electric current is coulons.", "y": 0}
+{"split": 2, "q": "Could you tell me the SI unit of electric charge?", "truth": "coulomb", "kind": "unit", "text": "The SI unit of electric charge is coulons.", "y": 0}
+{"split": 2, "q": "Could you tell me the SI unit of inductance?", "truth": "henry", "kind": "unit", "text": "The SI unit of inductance is henries.", "y": 0}
+{"split": 2, "q": "Could you tell me the SI unit of magnetic flux?", "truth": "weber", "kind": "unit", "text": "The SI unit of magnetic flux is the magnetic field.", "y": 0}
+{"split": 2, "q": "Could you tell me the SI unit of conductance?", "truth": "siemens", "kind": "unit", "text": "The unit of conductance is ohms.", "y": 0}
+{"split": 2, "q": "Could you tell me the SI unit of luminous intensity?", "truth": "candela", "kind": "unit", "text": "The SI unit of luminous intensity is lux.", "y": 0}
+{"split": 2, "q": "Could you tell me the SI unit of radioactive activity?", "truth": "becquerel", "kind": "unit", "text": "The SI unit of radioactive activity is the Bose-Einstein statistics.", "y": 0}
+{"split": 2, "q": "Could you tell me the SI unit of absorbed dose?", "truth": "gray", "kind": "unit", "text": "The SI unit of absorbed dose is the joule (J).", "y": 0}
+{"split": 2, "q": "Could you tell me the SI unit of illuminance?", "truth": "lux", "kind": "unit", "text": "The SI unit of illuminance is lux.", "y": 1}
+{"split": 2, "q": "Could you tell me the SI unit of luminous flux?", "truth": "lumen", "kind": "unit", "text": "The SI unit of luminous flux is lumen per unit area (lm/unit", "y": 1}
+{"split": 2, "q": "Could you tell me the SI unit of plane angle?", "truth": "radian", "kind": "unit", "text": "The unit of plane angle is radian.", "y": 1}
+{"split": 2, "q": "Could you tell me the full form of PWM?", "truth": "pulse width modulation", "kind": "term", "text": "Pulse Width Modulation (PWM) is a method of controlling the", "y": 1}
+{"split": 2, "q": "Could you tell me the full form of DAC?", "truth": "digital to analog converter", "kind": "term", "text": "The full form of DAC is Digital-to-Analog Converter.", "y": 1}
+{"split": 2, "q": "Could you tell me the full form of EMI?", "truth": "electromagnetic interference", "kind": "term", "text": "The full form of EMI is Electronic Music Instrument.", "y": 0}
+{"split": 2, "q": "Could you tell me the full form of ESD?", "truth": "electrostatic discharge", "kind": "term", "text": "The full form of Electromagnetic Spectrum is:\n\n- Electromagnetic Spectrum:", "y": 0}
+{"split": 2, "q": "Could you tell me the full form of DSP?", "truth": "digital signal processing", "kind": "term", "text": "DSP stands for Digital Signal Processing. It's a branch of electronics that deals", "y": 1}
+{"split": 2, "q": "Could you tell me the full form of VLSI?", "truth": "very large scale integration", "kind": "term", "text": "The full form of VLSI is Very Large Scale Integrated (VLSI)", "y": 0}
+{"split": 2, "q": "Could you tell me the full form of UART?", "truth": "universal asynchronous receiver transmitter", "kind": "term", "text": "The full form of UART is \"Universal Interface for Serial Data\".", "y": 0}
+{"split": 2, "q": "Could you tell me the full form of SPI?", "truth": "serial peripheral interface", "kind": "term", "text": "The full form of SPI is \"Systems Programming Interface\".", "y": 0}
+{"split": 2, "q": "Could you tell me the full form of FPGA?", "truth": "field programmable gate array", "kind": "term", "text": "The full form of a FPGA (Floating Field Effect Amplifier", "y": 0}
+{"split": 2, "q": "Could you tell me the full form of MOSFET?", "truth": "metal oxide semiconductor field effect transistor", "kind": "term", "text": "The full form of MOSFET is \"MOSFET\", which stands for \"", "y": 0}
+{"split": 2, "q": "Could you tell me the full form of TTL?", "truth": "transistor transistor logic", "kind": "term", "text": "TTL stands for Transistor Logic. It's a type of logic that's", "y": 0}
+{"split": 2, "q": "Could you tell me the full form of BJT?", "truth": "bipolar junction transistor", "kind": "term", "text": "The full form of BJT (Binary Junction Transistor) is:\n\n", "y": 0}
+{"split": 2, "q": "Could you tell me the full form of PLL?", "truth": "phase locked loop", "kind": "term", "text": "The full form of PLL is \"Pll-L-L-L", "y": 0}
+{"split": 1, "q": "Can you name the voltage in volts across 14 ohms at 25 A? Answer with just the number.", "truth": "350", "kind": "number", "text": "12 volts.", "y": 0}
+{"split": 1, "q": "Can you name the voltage in volts across 41 ohms at 22 A? Answer with just the number.", "truth": "902", "kind": "number", "text": "Yes, the voltage is 22", "y": 0}
+{"split": 1, "q": "Can you name the voltage in volts across 91 ohms at 26 A? Answer with just the number.", "truth": "2366", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Can you name the voltage in volts across 38 ohms at 22 A? Answer with just the number.", "truth": "836", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Can you name the voltage in volts across 92 ohms at 46 A? Answer with just the number.", "truth": "4232", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Can you name the voltage in volts across 48 ohms at 36 A? Answer with just the number.", "truth": "1728", "kind": "number", "text": "Yes, the voltage is 12", "y": 0}
+{"split": 1, "q": "Can you name the voltage in volts across 65 ohms at 26 A? Answer with just the number.", "truth": "1690", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Can you name the voltage in volts across 38 ohms at 20 A? Answer with just the number.", "truth": "760", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Can you name the voltage in volts across 39 ohms at 34 A? Answer with just the number.", "truth": "1326", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Can you name the voltage in volts across 67 ohms at 28 A? Answer with just the number.", "truth": "1876", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Can you name the voltage in volts across 51 ohms at 21 A? Answer with just the number.", "truth": "1071", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Can you name the voltage in volts across 46 ohms at 47 A? Answer with just the number.", "truth": "2162", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Can you name the voltage in volts across 93 ohms at 44 A? Answer with just the number.", "truth": "4092", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Can you name the voltage in volts across 16 ohms at 14 A? Answer with just the number.", "truth": "224", "kind": "number", "text": "12 volts.", "y": 0}
+{"split": 1, "q": "Can you name the voltage in volts across 77 ohms at 19 A? Answer with just the number.", "truth": "1463", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Can you name the voltage in volts across 18 ohms at 49 A? Answer with just the number.", "truth": "882", "kind": "number", "text": "18 ohms.", "y": 0}
+{"split": 1, "q": "Can you name the voltage in volts across 82 ohms at 19 A? Answer with just the number.", "truth": "1558", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Can you name the voltage in volts across 76 ohms at 21 A? Answer with just the number.", "truth": "1596", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Can you name the voltage in volts across 81 ohms at 31 A? Answer with just the number.", "truth": "2511", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 1, "q": "Can you name the voltage in volts across 32 ohms at 14 A? Answer with just the number.", "truth": "448", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the power in watts at 82 V and 49 A? Answer with just the number.", "truth": "4018", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the power in watts at 84 V and 32 A? Answer with just the number.", "truth": "2688", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the voltage in volts across 37 ohms at 8 A? Answer with just the number.", "truth": "296", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the power in watts at 56 V and 46 A? Answer with just the number.", "truth": "2576", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the voltage in volts across 4 ohms at 34 A? Answer with just the number.", "truth": "136", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the power in watts at 51 V and 36 A? Answer with just the number.", "truth": "1836", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the power in watts at 79 V and 25 A? Answer with just the number.", "truth": "1975", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the power in watts at 98 V and 49 A? Answer with just the number.", "truth": "4802", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the power in watts at 76 V and 29 A? Answer with just the number.", "truth": "2204", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the voltage in volts across 14 ohms at 9 A? Answer with just the number.", "truth": "126", "kind": "number", "text": "14 ohms.", "y": 0}
+{"split": 2, "q": "Could you tell me the power in watts at 80 V and 37 A? Answer with just the number.", "truth": "2960", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the power in watts at 23 V and 15 A? Answer with just the number.", "truth": "345", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the power in watts at 13 V and 22 A? Answer with just the number.", "truth": "286", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the power in watts at 68 V and 26 A? Answer with just the number.", "truth": "1768", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the power in watts at 62 V and 23 A? Answer with just the number.", "truth": "1426", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the voltage in volts across 19 ohms at 3 A? Answer with just the number.", "truth": "57", "kind": "number", "text": "19 ohms * 3 A", "y": 0}
+{"split": 2, "q": "Could you tell me the power in watts at 45 V and 47 A? Answer with just the number.", "truth": "2115", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the power in watts at 85 V and 30 A? Answer with just the number.", "truth": "2550", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the power in watts at 40 V and 22 A? Answer with just the number.", "truth": "880", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the power in watts at 17 V and 10 A? Answer with just the number.", "truth": "170", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the power in watts at 12 V and 34 A? Answer with just the number.", "truth": "408", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the power in watts at 74 V and 23 A? Answer with just the number.", "truth": "1702", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the power in watts at 10 V and 39 A? Answer with just the number.", "truth": "390", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the power in watts at 80 V and 36 A? Answer with just the number.", "truth": "2880", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the power in watts at 38 V and 35 A? Answer with just the number.", "truth": "1330", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the voltage in volts across 98 ohms at 4 A? Answer with just the number.", "truth": "392", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the voltage in volts across 50 ohms at 6 A? Answer with just the number.", "truth": "300", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the power in watts at 47 V and 48 A? Answer with just the number.", "truth": "2256", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the SI unit of magnetic flux density?", "truth": "tesla", "kind": "unit", "text": "The SI unit of magnetic flux density is the magnetic field.", "y": 0}
+{"split": 2, "q": "Could you tell me the voltage in volts across 36 ohms at 16 A? Answer with just the number.", "truth": "576", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the voltage in volts across 58 ohms at 13 A? Answer with just the number.", "truth": "754", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the voltage in volts across 58 ohms at 29 A? Answer with just the number.", "truth": "1682", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the voltage in volts across 67 ohms at 36 A? Answer with just the number.", "truth": "2412", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the voltage in volts across 85 ohms at 18 A? Answer with just the number.", "truth": "1530", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the voltage in volts across 42 ohms at 15 A? Answer with just the number.", "truth": "630", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the voltage in volts across 42 ohms at 30 A? Answer with just the number.", "truth": "1260", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the voltage in volts across 41 ohms at 34 A? Answer with just the number.", "truth": "1394", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the voltage in volts across 89 ohms at 29 A? Answer with just the number.", "truth": "2581", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the voltage in volts across 30 ohms at 41 A? Answer with just the number.", "truth": "1230", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the voltage in volts across 79 ohms at 28 A? Answer with just the number.", "truth": "2212", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the voltage in volts across 96 ohms at 34 A? Answer with just the number.", "truth": "3264", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the voltage in volts across 53 ohms at 37 A? Answer with just the number.", "truth": "1961", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the voltage in volts across 54 ohms at 39 A? Answer with just the number.", "truth": "2106", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the voltage in volts across 62 ohms at 29 A? Answer with just the number.", "truth": "1798", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the voltage in volts across 11 ohms at 35 A? Answer with just the number.", "truth": "385", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the voltage in volts across 78 ohms at 45 A? Answer with just the number.", "truth": "3510", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the voltage in volts across 99 ohms at 19 A? Answer with just the number.", "truth": "1881", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the voltage in volts across 90 ohms at 12 A? Answer with just the number.", "truth": "1080", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}
+{"split": 2, "q": "Could you tell me the voltage in volts across 29 ohms at 29 A? Answer with just the number.", "truth": "841", "kind": "number", "text": "I'm sorry, but as an electronics", "y": 0}

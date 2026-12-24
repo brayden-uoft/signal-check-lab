@@ -1,3 +1,7 @@
 torch>=2.5
 transformers==4.48.3
 playwright==1.66.1
+onnx==1.24.0
+onnxruntime==1.32.0
+scikit-learn==1.9.1
+tokenizers==0.21.4

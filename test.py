@@ -3,7 +3,7 @@ from playwright.sync_api import sync_playwright
 with sync_playwright() as pw:
  browser=pw.chromium.launch(channel='msedge')
  p=browser.new_page()
- p.goto(sys.argv[1] if len(sys.argv)>1 else 'http://localhost:8000/')
+ p.goto((sys.argv[1] if len(sys.argv)>1 else 'http://localhost:8000/').rstrip('/')+'/classic.html')
  p.wait_for_selector('#stats tr',timeout=12000)
  def ask(q,want):
   p.fill('#input',q)
@@ -36,7 +36,7 @@ with sync_playwright() as pw:
  p.set_viewport_size({'width':375,'height':800})
  assert p.evaluate('document.documentElement.scrollWidth<=innerWidth')
  print('Passed chat, trials, all 300 predictions and mobile width')
- if p.url=='http://127.0.0.1:8765/':
+ if p.url=='http://127.0.0.1:8765/classic.html':
   r=json.load(open('lab.json'))['items'][0]
   p.fill('#input',r['q'].replace(' Yes or No:',''))
   p.press('#input','Enter')

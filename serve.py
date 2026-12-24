@@ -10,7 +10,7 @@ lab=json.load(open('lab.json'))
 ids=[tok.encode(x)[0] for x in [' No',' Yes']]
 class Handler(SimpleHTTPRequestHandler):
  def do_GET(self):
-  if self.path not in ['/','/index.html','/app.js','/lab.json','/router.js','/inference.js','/hybrid.json']:
+  if self.path not in ['/','/index.html','/app.js','/lab.json','/router.js','/inference.js','/hybrid.json','/tools.js','/classic.html','/chat.js','/generate.js','/probe.json','/trials.json','/graph.json']:
    return self.send_error(404)
   super().do_GET()
  @t.no_grad()

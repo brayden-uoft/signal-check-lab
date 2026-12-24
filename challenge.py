@@ -30,8 +30,8 @@ cases=[
 with sync_playwright() as pw:
  b=pw.chromium.launch(channel='msedge')
  p=b.new_page()
- p.goto(sys.argv[1])
- p.wait_for_selector('#route')
+ p.goto(sys.argv[1].rstrip('/')+'/classic.html')
+ p.wait_for_selector('#input')
  for action in dict.fromkeys(a for a,_,_ in cases):
   ok=0
   for a,q,key in cases:
