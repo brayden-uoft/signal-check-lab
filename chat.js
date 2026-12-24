@@ -17,7 +17,7 @@ function stop(){
  active=null;setBusy(false)
 }
 function clearChat(){
- stop();historyTurns=[];values={};mode='';log.replaceChildren()
+ if(busy)stop();historyTurns=[];values={};mode='';log.replaceChildren()
  el('input').value=''
  displayScore(null,'Send a question to see the hidden-state estimate.')
  line('Ask me to explain a concept, expand an acronym or work through a circuit calculation.')
@@ -104,3 +104,4 @@ Promise.all(['probe.json','trials.json'].map(u=>fetch(u).then(r=>r.json()))).the
  }
  el('next').onclick=()=>{i=(i+1)%trials.length;show()};show()
 }).catch(()=>el('summary').textContent='Could not load benchmark data.')
+

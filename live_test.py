@@ -40,4 +40,15 @@ with sync_playwright() as pw:
  assert 'ohm' in reply.lower()
  page.set_viewport_size({'width':375,'height':800})
  assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
+ page.click('#reset')
+ page.fill('#input','Explain pulse width modulation in two sentences.')
+ page.press('#input','Enter')
+ page.wait_for_function("document.querySelector('.note').textContent.includes('head score') || document.querySelector('.note').textContent.includes('unavailable')",timeout=90000)
+ if page.locator('.msg button').count():
+  page.click('.msg button')
+ page.wait_for_function("document.querySelectorAll('.msg')[document.querySelectorAll('.msg').length-1].innerText.length>25",timeout=90000)
+ print('Open generation',page.locator('.msg').last.inner_text(),flush=True)
+ if page.is_visible('#stop'):page.click('#stop')
  b.close()
+
+
