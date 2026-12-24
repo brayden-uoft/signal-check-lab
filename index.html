@@ -6,12 +6,12 @@
 <h1>Can I trust this answer?</h1><p>Work through a circuit question. Then test how well a tiny language model predicts its own mistakes.</p>
 <main><section><label>01 / Engineering chat</label><h2>What are you building?</h2>
 <nav id="examples"></nav><div id="chat" aria-live="polite"></div>
-<form><input id="input" aria-label="Engineering question" placeholder="Try 100 mm, εeff = 3.6" required><button>Send ↑</button></form>
-<nav><button id="reset">Clear chat</button><small>Rule-based · local to this tab</small></nav>
-<details><summary>Supported inputs</summary>Use mm, cm, inches or m for trace length and εeff for effective relative permittivity. For DC voltage use A and ohms, for DC power V and A, for period MHz. Send revised values to correct the last calculation.</details></section>
-<section><label>02 / Live prediction head</label><h2>Pythia · 14M</h2><small id="count"></small><div id="question"></div><div id="estimate"></div><progress id="bar" max="1"></progress><div id="result" aria-live="polite"></div>
+<div id="route" style="color:#a5f6bb;font:13px monospace;margin:10px 0"></div><form><input id="input" maxlength="500" aria-label="Engineering question" placeholder="Try 100 mm, εeff = 3.6" required><button>Send ↑</button></form>
+<nav><button id="reset">Clear chat</button><small>Neural router · on device</small></nav>
+<details><summary>What can I ask?</summary>Ask about PWM, aliasing, decoupling, impedance, ground loops and more. Calculate DC voltage, resistance, current or power, period, frequency, RC time constant or cutoff, and PCB delay. Try “Calculate RC cutoff for 10 kΩ and 100 nF”. The neural network predicts topic and action. The action score measures model preference, not accuracy. Input checks and conversation context can override it. Answers use written explanations and formulas. Use mm, cm, inches or m for trace length and εeff for effective relative permittivity. For DC voltage use A and ohms, for DC power V and A, for period MHz. Send revised values to correct the last calculation.</details></section>
+<section><label>02 / Live prediction head</label><h2>Pythia · hybrid head</h2><small id="count"></small><div id="question"></div><div id="estimate"></div><progress id="bar" max="1"></progress><div id="result" aria-live="polite"></div>
 <nav><button class="primary" id="reveal">Check answer</button><button id="next">Next trial →</button></nav>
-<p>Browser inference uses saved hidden states from 300 held-out prompts. Scores apply only to these Yes/No trials.</p>
+<p>Browser inference uses numbers and saved hidden states from 300 held-out prompts. Scores apply only to these Yes/No trials.</p>
 <table><thead><tr><th>Estimator</th><th>Brier ↓</th><th>ECE ↓</th></tr></thead><tbody id="stats"></tbody></table>
-<details><summary>Calibration & coverage</summary><p>Mean prediction vs observed accuracy by occupied 10% bin</p><div id="bins"></div><p>Accuracy when keeping the highest-scored trials</p><table id="coverage"></table><p>The head improves on token confidence but trails the constant baseline. Filtering by its score does not reliably help.</p></details></section></main>
-<script src="app.js"></script></html>
+<details><summary>Calibration & coverage</summary><p>Mean prediction vs observed accuracy by occupied 10% bin</p><div id="bins"></div><p>Accuracy when keeping the highest-scored trials</p><table id="coverage"></table><p>Numbers alone performed best. The hybrid beat a constant on Brier score, but the constant had lower calibration error. These trials do not evaluate chat.</p></details></section></main>
+<script src="router.js"></script><script src="inference.js"></script><script src="app.js"></script></html>

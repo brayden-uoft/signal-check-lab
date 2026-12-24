@@ -20,12 +20,18 @@ with sync_playwright() as pw:
  ask('Find my IC datasheet','RETRIEVE')
  ask('Explain gravity','ABSTAIN')
  ask("What is Ohm's law?",'KNOW')
+ ask('What is the capital of France?', 'ABSTAIN')
+ ask('Why do we use decoupling capacitors?', 'transient current')
+ ask('How much current flows through a 220 ohm resistor with 5V across it?', '0.022727 A')
+ ask('Calculate RC cutoff for 10 kΩ and 100 nF','159.15 Hz')
+ ask('What is the resistance if I have 5V and 20mA?', '250 Ω')
+ ask('What frequency is a 10 ns period?', '100 MHz')
  p.click('#reveal')
  assert 'correct' in p.inner_text('#result').lower()
  p.click('#next')
  assert '2 / 300' in p.inner_text('#count')
  scores=p.evaluate("""()=>Array.from({length:300},()=>{let n=document.querySelector('#bar').value;document.querySelector('#next').click();return n})""")
- for i,r in enumerate(json.load(open('lab.json'))['items']):
+ for i,r in enumerate(json.load(open('hybrid.json'))['items']):
   assert abs(scores[i-1]-r['score'])<1e-5
  p.set_viewport_size({'width':375,'height':800})
  assert p.evaluate('document.documentElement.scrollWidth<=innerWidth')
