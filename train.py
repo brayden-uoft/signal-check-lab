@@ -28,8 +28,9 @@ with t.no_grad():
   h=m.gpt_neox(**x,use_cache=False).last_hidden_state
   features.append(h[t.arange(len(h)),x.attention_mask.sum(1)-1])
 H=t.cat(features)
-p=(H@m.embed_out.weight[ids].T).softmax(1)
+p=(H@m.embed_out.weight[ids].T).softmax(1).detach()
 y=(p.argmax(1)==t.tensor([r['truth'] for r in rows])).float()
+H=H.detach()
 X=(H-H[:800].mean(0))/H[:800].std(0).clamp_min(.0001)
 head=t.nn.Linear(128,1)
 opt=t.optim.Adam(head.parameters(),lr=.02)
@@ -52,5 +53,6 @@ def report(s):
 metrics=dict(head=report((z/temp).sigmoid()),token=report(p.max(1).values),constant=report(y[:800].mean().expand_as(y)))
 for i in range(1000,1300):
  rows[i].update(h=X[i].tolist(),pred=int(p[i].argmax()),prob=float(p[i].max()),score=float((z[i]/temp).sigmoid()))
-json.dump(dict(metrics=metrics,w=head.weight.flatten().tolist(),bias=head.bias.item(),temp=temp.item(),items=rows[1000:]),open('lab.json','w'))
+json.dump(dict(mean=H[:800].mean(0).tolist(),std=H[:800].std(0).clamp_min(.0001).tolist(),metrics=metrics,w=head.weight.flatten().tolist(),bias=head.bias.item(),temp=temp.item(),items=rows[1000:]),open('lab.json','w'))
 print(metrics)
+

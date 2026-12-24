@@ -67,3 +67,16 @@ fetch('lab.json').then(r=>r.json()).then(({items,w,bias,temp,metrics})=>{
  for(const [n,a,b] of m.bins)el('bins').innerHTML+=name+' · n='+n+'<br>'+pct(a)+' → '+pct(b)+'<progress max="1" value="'+b+'"></progress>'
  }
 }).catch(()=>el('question').textContent='Could not load trials. Serve this folder via HTTP.')
+if(location.hostname==='127.0.0.1'&&location.port==='8765'){
+ const btn=document.createElement('button')
+ btn.textContent='Score last question with Pythia'
+ el('reset').after(btn)
+ btn.onclick=async()=>{
+ const q=Array.from(document.querySelectorAll('.user')).at(-1)?.textContent
+ if(!q||! /^(is|are|can|does|do|will|would|should|has)\b/i.test(q))return message('Enter a Yes/No question first, e.g. Is the power for 5 V at 2 A above 9 W?')
+ try{
+ const r=await (await fetch('/predict',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({q})})).json()
+ message('PYTHIA · '+(r.pred?'Yes':'No')+' · head estimate '+pct(r.score)+' · token confidence '+pct(r.prob)+'\nUnverified. Calibration was tested only on synthetic threshold questions.')
+ }catch{message('Start serve.py and use a question under 300 characters.')}
+ }
+}
