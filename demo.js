@@ -1,0 +1,120 @@
+const pct=n=>(100*n).toFixed(1)+'%'
+let worker=null,busy=false,historyTurns=[],active=null
+const log=el('chat')
+function scrollChat(){log.scrollTop=log.scrollHeight}
+function line(text,cls='msg'){
+ const d=document.createElement('div')
+ d.className=cls;d.textContent=text;log.append(d);scrollChat();return d
+}
+function setBusy(v){
+ busy=v;el('send').hidden=v;el('engine').disabled=v;el('stop').hidden=!v
+ for(const b of document.querySelectorAll('#examples button, #send, .msg button'))b.disabled=v
+}
+function stop(){
+ if(controller)controller.abort();if(worker)worker.terminate()
+ worker=null
+ if(active)active.note.textContent='Generation stopped'
+ active=null;setBusy(false)
+}
+function clearChat(){
+ if(busy)stop();historyTurns=[];values={};mode='';log.replaceChildren()
+ el('input').value=''
+ el('intro').hidden=false;el('new').hidden=true
+}
+function remember(q,text){historyTurns.push(['user',q],['assistant',text]);historyTurns=historyTurns.slice(-4)}
+function draft(q,history,force=false){
+ if(busy)return
+ setBusy(true)
+ const note=line(force?'Unverified draft':'Preparing model…','note')
+ const bubble=line('')
+ active={note,bubble}
+ function fail(reason){
+  note.textContent='Model unavailable';bubble.textContent=reason+' Try a desktop browser with WebAssembly and check access to Hugging Face and jsDelivr.'
+  active=null;stop()
+ }
+ if(!worker)worker=new Worker('engine.js',{type:'module'})
+ worker.onerror=e=>fail(e.message||'Could not start inference.')
+ worker.onmessage=({data:m})=>{
+  if(m.error){fail(m.error);return}
+  if(m.status)note.textContent=force?'Unverified draft':m.status
+  if(m.score!==undefined){
+
+
+   note.textContent=(m.score<.5?'Uncertain':'Reviewed')+' · '+pct(m.score)+' estimated short-answer success'+(force?' · unverified draft':'')
+  }
+  if(m.text!==undefined)bubble.textContent=m.text
+  if(m.done){
+   if(m.abstain){
+    note.classList.add('warn')
+    bubble.textContent='I’m unsure about this answer. Check a reference before relying on it.'
+    const btn=document.createElement('button')
+    btn.textContent='Generate unverified draft'
+    btn.onclick=()=>{btn.remove();draft(q,history,true)}
+    bubble.append(btn)
+   }else{
+    if(m.truncated)note.textContent+=' · 128-token limit'
+    remember(q,bubble.textContent)
+   }
+   active=null;setBusy(false)
+  }
+  scrollChat()
+ }
+ worker.postMessage({q,history,force,guard:el('guard').checked})
+}
+function send(q){
+ if(busy||!q)return
+ el('intro').hidden=true;el('new').hidden=false;line(q,'msg user')
+ const result=el('useTools').checked?answer(q):''
+ const direct=/^(DERIVE|ASK|CHECK INPUT|RETRIEVE)/.test(result)
+ const conceptual=/\b(explain|why|describe|define|what does|si unit|full form|stand for|meaning|difference between)\b/i.test(q)
+ if(direct&&!conceptual){
+  line('Circuit tools · '+(mode||'reference'),'note');line(result)
+
+  remember(q,result)
+  return
+ }
+ mode='';values={}
+ if(el('engine').value==='inkling')return inkling(q)
+ draft(q,historyTurns.slice())
+}
+el('useTools').onchange=()=>{mode='';values={}}
+let controller=null
+async function inkling(q){
+ const req=new AbortController();controller=req;setBusy(true)
+ const note=line('Inkling · drafting locally…','note')
+ active={note}
+ try{
+ const res=await fetch('/inkling',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({history:historyTurns,q}),signal:req.signal})
+ if(!res.ok)throw Error('Start the local Inkling server on port 8670.')
+ const data=await res.json()
+ if(!data.text)throw Error('No text returned. Try a shorter request.')
+ note.textContent='Inkling · unscored'
+ line(data.text);remember(q,data.text)
+ }catch(e){if(!req.signal.aborted)note.textContent=e.message}
+ finally{if(controller===req){controller=null;active=null;setBusy(false)}}
+}
+el('settings').onclick=el('model').onclick=()=>el('options').showModal()
+el('research').onclick=()=>el('lab').showModal()
+for(const b of document.querySelectorAll('.close'))b.onclick=()=>b.closest('dialog').close()
+el('new').onclick=clearChat
+el('stop').onclick=stop
+el('engine').onchange=()=>{
+ const local=el('engine').value==='inkling'
+ el('model').textContent=local?'Inkling 2 Mini ▾':'SmolLM2 · LoRA ▾'
+ el('foot').textContent=local?'Local server · no confidence estimate':'Runs in this browser · 182 MB on first use'
+ el('guard').disabled=local
+ el('guardHelp').textContent=local?'Inkling uses its own weights. SmolLM2 scores do not apply.':'SmolLM2 pauses below 50%. Scores cover only the first 16 tokens.'
+ clearChat();el('options').close()
+}
+if(location.hostname==='127.0.0.1'&&location.port==='8770'){
+ el('engine').add(new Option('Inkling 2 Mini · local 26B','inkling'))
+ el('availability').textContent='Inkling needs its own local server on port 8670. Switching models starts a new chat.'
+}
+document.querySelector('form').onsubmit=e=>{e.preventDefault();if(!busy){send(el('input').value.trim());el('input').value=''}}
+for(const [label,q] of [['Ask about a unit','Name the SI unit for potential difference.'],['Calculate PCB delay','What is the propagation delay of my PCB?'],['Try an abbreviation','What does LDR mean in computing or electronics?']]){
+ const b=document.createElement('button');b.textContent=label;b.onclick=()=>send(q);el('examples').append(b)
+}
+fetch('policy.json').then(r=>r.json()).then(({stats:s})=>{
+ for(const [label,m] of [['Combined',s.combined],['Per category',s.family],['Global mean',s.constant],['LoRA review alone',s.review]])el('stats').innerHTML+='<tr><td>'+label+'</td><td>'+m.brier.toFixed(4)+'</td><td>'+m.ece.toFixed(4)+'</td></tr>'
+})
+clearChat()

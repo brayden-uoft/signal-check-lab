@@ -6,7 +6,7 @@ with sync_playwright() as pw:
  b=pw.chromium.launch(channel='msedge')
  page=b.new_page()
  page.on('pageerror',lambda e: print(str(e),flush=True))
- page.goto(url)
+ page.goto(url.rstrip('/')+'/v3.html')
  page.wait_for_selector('#stats tr')
  def ask(q):
   page.fill('#input',q)
@@ -50,5 +50,6 @@ with sync_playwright() as pw:
  print('Open generation',page.locator('.msg').last.inner_text(),flush=True)
  if page.is_visible('#stop'):page.click('#stop')
  b.close()
+
 
 

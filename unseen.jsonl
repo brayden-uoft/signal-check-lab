@@ -1,0 +1,144 @@
+{"test": 0, "q": "In technical documentation, expand the abbreviation HVAC.", "truth": "heating ventilation and air conditioning/heating ventilation air conditioning", "kind": "acronym", "text": "In technical documentation, the abbreviation HVAC is commonly used.", "y": 0}
+{"test": 0, "q": "In technical documentation, expand the abbreviation TCP.", "truth": "transmission control protocol", "kind": "acronym", "text": "TCP (Transmission Control Protocol) is an abbreviation for Trans-Cetial", "y": 1}
+{"test": 0, "q": "In technical documentation, expand the abbreviation HTTP.", "truth": "hypertext transfer protocol", "kind": "acronym", "text": "In technical documentation, the HTTP protocol is a protocol used to establish a connection between", "y": 0}
+{"test": 0, "q": "In technical documentation, expand the abbreviation DRC.", "truth": "design rule check", "kind": "acronym", "text": "In technical documentation, the abbreviation \"DDC\" is used to describe the National", "y": 0}
+{"test": 0, "q": "In technical documentation, expand the abbreviation DNS.", "truth": "domain name system", "kind": "acronym", "text": "In technical documentation, the abbreviation DNS is used to refer to the Domain Name System", "y": 1}
+{"test": 1, "q": "In technical documentation, expand the abbreviation UDP.", "truth": "user datagram protocol", "kind": "acronym", "text": "UDP stands for User Datagram Protocol. It's a type of digital communication", "y": 1}
+{"test": 1, "q": "In technical documentation, expand the abbreviation PID.", "truth": "proportional integral derivative", "kind": "acronym", "text": "PID (Program Identification) is an abbreviation for \"Program Identification.\"", "y": 0}
+{"test": 1, "q": "In technical documentation, expand the abbreviation FM.", "truth": "frequency modulation", "kind": "acronym", "text": "In technical documentation, FM is an abbreviation for \"Frequency Modulated\" or \"", "y": 0}
+{"test": 1, "q": "In technical documentation, expand the abbreviation HTML.", "truth": "hypertext markup language", "kind": "acronym", "text": "HTML (Hypertext Markup Language) is a markup language used to create web", "y": 1}
+{"test": 1, "q": "In technical documentation, expand the abbreviation CAD.", "truth": "computer aided design", "kind": "acronym", "text": "In technical documentation, the abbreviation CAD is used to describe computer-aided designs", "y": 1}
+{"test": 1, "q": "In technical documentation, expand the abbreviation IP.", "truth": "internet protocol", "kind": "acronym", "text": "In technical documentation, an abbreviation IP is an abbreviation for \"Internet Protocol.\"", "y": 1}
+{"test": 1, "q": "In technical documentation, expand the abbreviation GPIO.", "truth": "general purpose input output", "kind": "acronym", "text": "In technical documentation, the abbreviation \"pirout\" is used to refer to", "y": 0}
+{"test": 1, "q": "In technical documentation, expand the abbreviation SSD.", "truth": "solid state drive", "kind": "acronym", "text": "In technical documentation, an SSD (Solid State Drive) is an abbreviation for \"", "y": 1}
+{"test": 1, "q": "In technical documentation, expand the abbreviation CRC.", "truth": "cyclic redundancy check", "kind": "acronym", "text": "Cyclic Redundancy Check.", "y": 1}
+{"test": 1, "q": "In technical documentation, expand the abbreviation NIC.", "truth": "network interface card", "kind": "acronym", "text": "In technical documentation, an abbreviation NIC is a term that refers to a network interface", "y": 0}
+{"test": 1, "q": "In technical documentation, expand the abbreviation CNC.", "truth": "computer numerical control", "kind": "acronym", "text": "In technical documentation, the abbreviation CNC is used to describe CNC machines.", "y": 0}
+{"test": 1, "q": "In technical documentation, expand the abbreviation AM.", "truth": "amplitude modulation", "kind": "acronym", "text": "In technical documentation, the abbreviation AM is used to indicate that a module or component", "y": 0}
+{"test": 1, "q": "In technical documentation, expand the abbreviation PLC.", "truth": "programmable logic controller", "kind": "acronym", "text": "PLCs (or PLCs) are a type of PLC. They are a", "y": 0}
+{"test": 0, "q": "Which SI unit measures capacitive susceptance?", "truth": "siemens", "kind": "unit", "text": "The unit of capacitive susceptance is the unit of capacitance. The unit of", "y": 0}
+{"test": 1, "q": "Which SI unit measures photometric illuminance?", "truth": "lux", "kind": "unit", "text": "The SI unit for photometric illuminance is lux.", "y": 1}
+{"test": 0, "q": "In technical documentation, expand the abbreviation LNA.", "truth": "low noise amplifier", "kind": "acronym", "text": "In technical documentation, the abbreviation LNA is used to refer to the Low-", "y": 0}
+{"test": 0, "q": "In technical documentation, expand the abbreviation VFD.", "truth": "variable frequency drive", "kind": "acronym", "text": "In technical documentation, the abbreviation VFD is used to refer to Variable Frequency Drive", "y": 1}
+{"test": 0, "q": "In technical documentation, expand the abbreviation NAND.", "truth": "not and", "kind": "acronym", "text": "In technical documentation, the abbreviation NAND is used to refer to NAND flash", "y": 0}
+{"test": 0, "q": "In technical documentation, expand the abbreviation UPS.", "truth": "uninterruptible power supply", "kind": "acronym", "text": "UPS, or Uninterruptible Power Systems, is a type of power", "y": 0}
+{"test": 0, "q": "In technical documentation, expand the abbreviation SDR.", "truth": "software defined radio", "kind": "acronym", "text": "In technical documentation, the abbreviation SDR stands for System Digital Radio Transceiver", "y": 0}
+{"test": 0, "q": "In technical documentation, expand the abbreviation FIR.", "truth": "finite impulse response", "kind": "acronym", "text": "In technical documentation, the abbreviation FIR is used to describe a FireWire (", "y": 0}
+{"test": 1, "q": "In technical documentation, expand the abbreviation RTOS.", "truth": "real time operating system", "kind": "acronym", "text": "RTOS (Real-Time Operating System) is an abbreviation for \"Real-", "y": 1}
+{"test": 1, "q": "In technical documentation, expand the abbreviation HDD.", "truth": "hard disk drive", "kind": "acronym", "text": "In technical documentation, an \"HDD\" (Hard Disk Drive) is an", "y": 1}
+{"test": 1, "q": "In technical documentation, expand the abbreviation IIR.", "truth": "infinite impulse response", "kind": "acronym", "text": "IIR stands for \"Instrument Based Response\". It is a method used", "y": 0}
+{"test": 1, "q": "In technical documentation, expand the abbreviation VHF.", "truth": "very high frequency", "kind": "acronym", "text": "VHF is an abbreviation for \"Very High Frequency.\" It is used to refer", "y": 1}
+{"test": 1, "q": "In technical documentation, expand the abbreviation IGBT.", "truth": "insulated gate bipolar transistor", "kind": "acronym", "text": "In technical documentation, an Integrated Circuit Transistor (IGBT) is an abbreviation", "y": 0}
+{"test": 1, "q": "In technical documentation, expand the abbreviation ESR.", "truth": "equivalent series resistance", "kind": "acronym", "text": "In technical documentation, an Explanatory Supplementary Reference is an abbreviation for Expl", "y": 0}
+{"test": 1, "q": "In technical documentation, expand the abbreviation RSSI.", "truth": "received signal strength indicator", "kind": "acronym", "text": "RSSI, or Radioisotope Inversion Syndrome, is a rare and", "y": 0}
+{"test": 1, "q": "In technical documentation, expand the abbreviation BNC.", "truth": "bayonet neill concelman", "kind": "acronym", "text": "BNC stands for \"Bundled Connectivity Network\".", "y": 0}
+{"test": 1, "q": "In technical documentation, expand the abbreviation NPN.", "truth": "negative positive negative", "kind": "acronym", "text": "In technical documentation, the abbreviation NPN is used to describe a network.", "y": 0}
+{"test": 1, "q": "In technical documentation, expand the abbreviation SMPS.", "truth": "switched mode power supply/switch mode power supply", "kind": "acronym", "text": "In technical documentation, the abbreviation \"SMMPS\" is used to describe a", "y": 0}
+{"test": 1, "q": "In technical documentation, expand the abbreviation MCB.", "truth": "miniature circuit breaker", "kind": "acronym", "text": "MCB stands for \"Micro-Ceramic Block\" and refers to a", "y": 0}
+{"test": 1, "q": "In technical documentation, expand the abbreviation RADAR.", "truth": "radio detection and ranging", "kind": "acronym", "text": "In technical documentation, the abbreviation RADAR is used to describe radar systems.", "y": 0}
+{"test": 1, "q": "In technical documentation, expand the abbreviation PSU.", "truth": "power supply unit", "kind": "acronym", "text": "PSU stands for \"Power Supply Unit\". It is a type of power supply", "y": 1}
+{"test": 1, "q": "In technical documentation, expand the abbreviation DFT.", "truth": "discrete fourier transform", "kind": "acronym", "text": "DFT stands for Direct Terminal Field. It is a method for computing the", "y": 0}
+{"test": 1, "q": "In technical documentation, expand the abbreviation BLE.", "truth": "bluetooth low energy", "kind": "acronym", "text": "Ble, short for \"Bluetooth Low Energy,\" is a low-", "y": 1}
+{"test": 1, "q": "In technical documentation, expand the abbreviation UHF.", "truth": "ultra high frequency", "kind": "acronym", "text": "UHF, or Universal Telephone Hookup, is a type of telephone that was", "y": 0}
+{"test": 1, "q": "In technical documentation, expand the abbreviation JFET.", "truth": "junction field effect transistor", "kind": "acronym", "text": "In technical documentation, an \"FJET\" is a term used to describe", "y": 0}
+{"test": 1, "q": "In technical documentation, expand the abbreviation WLAN.", "truth": "wireless local area network", "kind": "acronym", "text": "In technical documentation, the abbreviation WLAN is used to describe wireless local area networks", "y": 1}
+{"test": 1, "q": "In technical documentation, expand the abbreviation FFT.", "truth": "fast fourier transform", "kind": "acronym", "text": "In technical documentation, the abbreviation FFT is used to describe the Fast Fourier transform", "y": 1}
+{"test": 0, "q": "In technical documentation, expand the abbreviation VHDL.", "truth": "vhsic hardware description language", "kind": "acronym", "text": "In technical documentation, VHDL is an abbreviation for \"Very High Order Digital", "y": 0}
+{"test": 1, "q": "In technical documentation, expand the abbreviation LIDAR.", "truth": "light detection and ranging", "kind": "acronym", "text": "LIDAR stands for \"Light Detection and Ranging.\" It's a technology", "y": 1}
+{"test": 1, "q": "In technical documentation, expand the abbreviation SONAR.", "truth": "sound navigation and ranging", "kind": "acronym", "text": "SONAR stands for \"Spectral Reference Network.\" It is a network of", "y": 0}
+{"test": 1, "q": "In technical documentation, expand the abbreviation CMRR.", "truth": "common mode rejection ratio", "kind": "acronym", "text": "CMRR.", "y": 0}
+{"test": 1, "q": "In technical documentation, expand the abbreviation MIMO.", "truth": "multiple input multiple output", "kind": "acronym", "text": "In technical documentation, MIMO stands for Multiple Input Multiple Output. It refers", "y": 1}
+{"test": 0, "q": "Which SI unit measures amount of substance?", "truth": "mole", "kind": "unit", "text": "The SI unit for amount of substance is gram.", "y": 0}
+{"test": 0, "q": "Which SI unit measures moment of force?", "truth": "newton metre", "kind": "unit", "text": "The SI unit for moment of force is Newtons (N).", "y": 0}
+{"test": 0, "q": "Which SI unit measures inductive reactance?", "truth": "ohm", "kind": "unit", "text": "Inductive reactance.", "y": 0}
+{"test": 0, "q": "Which SI unit measures electric field strength?", "truth": "volt per metre/volts per metre", "kind": "unit", "text": "The SI unit for electric field strength is volts (V).", "y": 0}
+{"test": 1, "q": "Which SI unit measures magnetic flux linkage?", "truth": "weber", "kind": "unit", "text": "The SI unit that measures magnetic flux linkage is the magnetic flux, which is defined", "y": 0}
+{"test": 1, "q": "Which SI unit measures output conductance?", "truth": "siemens", "kind": "unit", "text": "The SI unit for output conductance is ohms.", "y": 0}
+{"test": 1, "q": "Which SI unit measures electric current density?", "truth": "ampere per square metre/amperes per square metre", "kind": "unit", "text": "The SI unit for electric current density is Ampere-hours (Aha).", "y": 0}
+{"test": 1, "q": "Which SI unit measures electric dipole moment?", "truth": "coulomb metre", "kind": "unit", "text": "The SI unit for the electric dipole moment is coulomb.", "y": 0}
+{"test": 1, "q": "Which SI unit measures electrical reactance?", "truth": "ohm", "kind": "unit", "text": "The SI unit for electrical reactance is ohms.", "y": 1}
+{"test": 1, "q": "Which SI unit measures electric displacement field?", "truth": "coulomb per square metre/coulombs per square metre", "kind": "unit", "text": "The SI unit for electric displacement field is couplings.", "y": 0}
+{"test": 1, "q": "Which SI unit measures transconductance?", "truth": "siemens", "kind": "unit", "text": "The SI unit for transconductance is ohms.", "y": 0}
+{"test": 1, "q": "Which SI unit measures radioactive decay rate?", "truth": "becquerel", "kind": "unit", "text": "The SI unit that measures the radioactive decay rate is the Bq (Bec", "y": 0}
+{"test": 1, "q": "Which SI unit measures mutual inductance?", "truth": "henry", "kind": "unit", "text": "The SI unit for mutual inductance is the Henry.", "y": 1}
+{"test": 1, "q": "Which SI unit measures heat flow rate?", "truth": "watt", "kind": "unit", "text": "The SI unit that measures heat flow rate is Joules.", "y": 0}
+{"test": 1, "q": "Which SI unit measures electromotive force?", "truth": "volt", "kind": "unit", "text": "The SI unit for electromotive force (EMF) is the volt.", "y": 1}
+{"test": 0, "q": "Which SI unit measures stress?", "truth": "pascal", "kind": "unit", "text": "The SI unit for stress is Newtons per square meter (N/m).", "y": 0}
+{"test": 0, "q": "Which SI unit measures impedance?", "truth": "ohm", "kind": "unit", "text": "The SI unit for impedance is ohms.", "y": 1}
+{"test": 1, "q": "Which SI unit measures volume?", "truth": "cubic metre", "kind": "unit", "text": "The SI unit for volume is the cubic meter (m\u00b3).", "y": 1}
+{"test": 1, "q": "Which SI unit measures wavelength?", "truth": "metre", "kind": "unit", "text": "The SI unit for wavelength is Hertz (Hz).", "y": 0}
+{"test": 1, "q": "Which SI unit measures entropy?", "truth": "joule per kelvin/joules per kelvin", "kind": "unit", "text": "The SI unit for entropy is Joule per kelvin (J/K).", "y": 1}
+{"test": 1, "q": "Which SI unit measures acceleration?", "truth": "metre per second squared/metres per second squared", "kind": "unit", "text": "The SI unit for acceleration is Newtons (N).", "y": 0}
+{"test": 1, "q": "Which SI unit measures speed?", "truth": "metre per second/metres per second", "kind": "unit", "text": "The SI unit for speed is meters per second (m/s).", "y": 1}
+{"test": 0, "q": "Which SI unit measures acoustic pressure?", "truth": "pascal", "kind": "unit", "text": "The SI unit for acoustic pressure is Pascal (Pa).", "y": 1}
+{"test": 0, "q": "Which SI unit measures battery charge?", "truth": "coulomb", "kind": "unit", "text": "The SI unit for battery charge is Coulombs.", "y": 1}
+{"test": 0, "q": "Which SI unit measures thermal energy?", "truth": "joule", "kind": "unit", "text": "The SI unit for thermal energy is joules.", "y": 1}
+{"test": 0, "q": "Which SI unit measures angular displacement?", "truth": "radian", "kind": "unit", "text": "The SI unit that measures angular displacement is radians.", "y": 1}
+{"test": 0, "q": "Which SI unit measures dynamic viscosity?", "truth": "pascal second", "kind": "unit", "text": "The SI unit for dynamic viscosity is Pascal-Pascals (Pascals", "y": 0}
+{"test": 1, "q": "Which SI unit measures solid angle?", "truth": "steradian", "kind": "unit", "text": "The SI unit for solid angle is the steradian.", "y": 1}
+{"test": 1, "q": "Which SI unit measures angular velocity?", "truth": "radian per second/radians per second", "kind": "unit", "text": "The SI unit for angular velocity is radians per second (rad/s).", "y": 1}
+{"test": 1, "q": "Which SI unit measures oscillation period?", "truth": "second", "kind": "unit", "text": "The SI unit that measures oscillation period is Hertz.", "y": 0}
+{"test": 1, "q": "Which SI unit measures radiant power?", "truth": "watt", "kind": "unit", "text": "The SI unit for radiant power is Watts.", "y": 1}
+{"test": 1, "q": "Which SI unit measures mechanical work?", "truth": "joule", "kind": "unit", "text": "The SI unit that measures mechanical work is joules.", "y": 1}
+{"test": 1, "q": "Which SI unit measures specific energy?", "truth": "joule per kilogram/joules per kilogram", "kind": "unit", "text": "The SI unit for specific energy is joules.", "y": 0}
+{"test": 1, "q": "Which SI unit measures magnetic induction?", "truth": "tesla", "kind": "unit", "text": "The SI unit for magnetic induction is the ampere-turns.", "y": 0}
+{"test": 1, "q": "Which SI unit measures mass density?", "truth": "kilogram per cubic metre/kilograms per cubic metre", "kind": "unit", "text": "The SI unit for mass density is the gram per cubic meter (g/m", "y": 0}
+{"test": 1, "q": "Which SI unit measures catalytic activity?", "truth": "katal", "kind": "unit", "text": "The SI unit for catalytic activity is the mole (mole).", "y": 0}
+{"test": 1, "q": "Which SI unit measures oscillation rate?", "truth": "hertz", "kind": "unit", "text": "The SI unit that measures oscillation rate is Hertz.", "y": 1}
+{"test": 1, "q": "Which SI unit measures thermal resistance?", "truth": "kelvin per watt", "kind": "unit", "text": "The thermal resistance unit is the thermal resistance, which is a unit of thermal resistance", "y": 0}
+{"test": 1, "q": "Which SI unit measures surface area?", "truth": "square metre", "kind": "unit", "text": "The SI unit for surface area is the square metre.", "y": 1}
+{"test": 1, "q": "Which SI unit measures wire diameter?", "truth": "metre", "kind": "unit", "text": "The SI unit for wire diameter is meters.", "y": 1}
+{"test": 1, "q": "Which SI unit measures gravitational force?", "truth": "newton", "kind": "unit", "text": "The SI unit for gravitational force is Newtons (N).", "y": 1}
+{"test": 1, "q": "Which SI unit measures electric potential?", "truth": "volt", "kind": "unit", "text": "The SI unit for electric potential is volts (V).", "y": 1}
+{"test": 1, "q": "Which SI unit measures equivalent dose?", "truth": "sievert", "kind": "unit", "text": "The SI unit that measures equivalent dose is the joule (J).", "y": 0}
+{"test": 1, "q": "Which SI unit measures spring stiffness?", "truth": "newton per metre/newtons per metre", "kind": "unit", "text": "The spring stiffness is measured in units of force.", "y": 0}
+{"test": 1, "q": "Which SI unit measures exposure time?", "truth": "second", "kind": "unit", "text": "The SI unit for exposure time is seconds.", "y": 1}
+{"test": 1, "q": "Which SI unit measures magnetic reluctance?", "truth": "ampere per weber/inverse henry", "kind": "unit", "text": "The SI unit for magnetic reluctance is the unit of magnetic reluctance, which is also", "y": 0}
+{"test": 0, "q": "A DC load draws 14 amps at 183 volts. Give its power in watts as one number.", "truth": "2562", "kind": "number", "text": "14 amps * 183", "y": 0}
+{"test": 0, "q": "A DC load draws 48 amps at 265 volts. Give its power in watts as one number.", "truth": "12720", "kind": "number", "text": "The DC load draws 48 amps", "y": 0}
+{"test": 0, "q": "A DC load draws 31 amps at 227 volts. Give its power in watts as one number.", "truth": "7037", "kind": "number", "text": "The DC load is drawing 31", "y": 0}
+{"test": 0, "q": "A DC load draws 59 amps at 242 volts. Give its power in watts as one number.", "truth": "14278", "kind": "number", "text": "The DC load is drawing 59", "y": 0}
+{"test": 0, "q": "A DC load draws 47 amps at 376 volts. Give its power in watts as one number.", "truth": "17672", "kind": "number", "text": "The DC load is drawing 47", "y": 0}
+{"test": 0, "q": "A DC load draws 19 amps at 413 volts. Give its power in watts as one number.", "truth": "7847", "kind": "number", "text": "The DC load is drawing 19", "y": 0}
+{"test": 0, "q": "A DC load draws 17 amps at 485 volts. Give its power in watts as one number.", "truth": "8245", "kind": "number", "text": "17 amps * 485", "y": 0}
+{"test": 0, "q": "A DC load draws 55 amps at 273 volts. Give its power in watts as one number.", "truth": "15015", "kind": "number", "text": "The DC load is drawing 55", "y": 0}
+{"test": 0, "q": "A DC load draws 45 amps at 484 volts. Give its power in watts as one number.", "truth": "21780", "kind": "number", "text": "The DC load is drawing 45", "y": 0}
+{"test": 0, "q": "A DC load draws 47 amps at 233 volts. Give its power in watts as one number.", "truth": "10951", "kind": "number", "text": "The DC load is drawing 47", "y": 0}
+{"test": 0, "q": "A DC load draws 31 amps at 497 volts. Give its power in watts as one number.", "truth": "15407", "kind": "number", "text": "The DC load is drawing 31", "y": 0}
+{"test": 0, "q": "A DC load draws 46 amps at 374 volts. Give its power in watts as one number.", "truth": "17204", "kind": "number", "text": "The DC load is drawing 46", "y": 0}
+{"test": 1, "q": "A DC load draws 16 amps at 253 volts. Give its power in watts as one number.", "truth": "4048", "kind": "number", "text": "16 amps * 253", "y": 0}
+{"test": 1, "q": "A DC load draws 27 amps at 319 volts. Give its power in watts as one number.", "truth": "8613", "kind": "number", "text": "The DC load is drawing 27", "y": 0}
+{"test": 1, "q": "A DC load draws 34 amps at 180 volts. Give its power in watts as one number.", "truth": "6120", "kind": "number", "text": "The DC load is drawing 34", "y": 0}
+{"test": 1, "q": "A DC load draws 58 amps at 280 volts. Give its power in watts as one number.", "truth": "16240", "kind": "number", "text": "The DC load is drawing 58", "y": 0}
+{"test": 1, "q": "A DC load draws 21 amps at 212 volts. Give its power in watts as one number.", "truth": "4452", "kind": "number", "text": "The DC load is drawing 21", "y": 0}
+{"test": 1, "q": "A DC load draws 11 amps at 251 volts. Give its power in watts as one number.", "truth": "2761", "kind": "number", "text": "11 amps * 251", "y": 0}
+{"test": 1, "q": "A DC load draws 54 amps at 205 volts. Give its power in watts as one number.", "truth": "11070", "kind": "number", "text": "The DC load is drawing 54", "y": 0}
+{"test": 1, "q": "A DC load draws 22 amps at 272 volts. Give its power in watts as one number.", "truth": "5984", "kind": "number", "text": "The DC load is drawing 22", "y": 0}
+{"test": 1, "q": "A DC load draws 23 amps at 422 volts. Give its power in watts as one number.", "truth": "9706", "kind": "number", "text": "The DC load is drawing 23", "y": 0}
+{"test": 1, "q": "A DC load draws 30 amps at 419 volts. Give its power in watts as one number.", "truth": "12570", "kind": "number", "text": "The DC load is drawing 30", "y": 0}
+{"test": 1, "q": "A DC load draws 39 amps at 299 volts. Give its power in watts as one number.", "truth": "11661", "kind": "number", "text": "The DC load is drawing 39", "y": 0}
+{"test": 1, "q": "A DC load draws 60 amps at 422 volts. Give its power in watts as one number.", "truth": "25320", "kind": "number", "text": "The DC load is drawing 60", "y": 0}
+{"test": 1, "q": "A DC load draws 59 amps at 400 volts. Give its power in watts as one number.", "truth": "23600", "kind": "number", "text": "The DC load is drawing 59", "y": 0}
+{"test": 1, "q": "A DC load draws 13 amps at 482 volts. Give its power in watts as one number.", "truth": "6266", "kind": "number", "text": "13 amps * 482", "y": 0}
+{"test": 1, "q": "A DC load draws 42 amps at 212 volts. Give its power in watts as one number.", "truth": "8904", "kind": "number", "text": "The DC load is drawing 42", "y": 0}
+{"test": 1, "q": "A DC load draws 38 amps at 162 volts. Give its power in watts as one number.", "truth": "6156", "kind": "number", "text": "The DC load is drawing 38", "y": 0}
+{"test": 1, "q": "A DC load draws 31 amps at 319 volts. Give its power in watts as one number.", "truth": "9889", "kind": "number", "text": "The DC load is drawing 31", "y": 0}
+{"test": 1, "q": "A DC load draws 39 amps at 276 volts. Give its power in watts as one number.", "truth": "10764", "kind": "number", "text": "The DC load is drawing 39", "y": 0}
+{"test": 1, "q": "A DC load draws 20 amps at 177 volts. Give its power in watts as one number.", "truth": "3540", "kind": "number", "text": "The DC load is drawing 20", "y": 0}
+{"test": 1, "q": "A DC load draws 63 amps at 176 volts. Give its power in watts as one number.", "truth": "11088", "kind": "number", "text": "The DC load is drawing 63", "y": 0}
+{"test": 1, "q": "A DC load draws 62 amps at 266 volts. Give its power in watts as one number.", "truth": "16492", "kind": "number", "text": "The DC load is drawing 62", "y": 0}
+{"test": 1, "q": "A DC load draws 16 amps at 354 volts. Give its power in watts as one number.", "truth": "5664", "kind": "number", "text": "16 amps * 354", "y": 0}
+{"test": 1, "q": "A DC load draws 12 amps at 358 volts. Give its power in watts as one number.", "truth": "4296", "kind": "number", "text": "12 amps * 358", "y": 0}
+{"test": 1, "q": "A DC load draws 32 amps at 456 volts. Give its power in watts as one number.", "truth": "14592", "kind": "number", "text": "The DC load is drawing 32", "y": 0}
+{"test": 1, "q": "A DC load draws 45 amps at 274 volts. Give its power in watts as one number.", "truth": "12330", "kind": "number", "text": "The DC load is drawing 45", "y": 0}
+{"test": 1, "q": "A DC load draws 54 amps at 393 volts. Give its power in watts as one number.", "truth": "21222", "kind": "number", "text": "The DC load is drawing 54", "y": 0}
+{"test": 1, "q": "A DC load draws 22 amps at 348 volts. Give its power in watts as one number.", "truth": "7656", "kind": "number", "text": "The DC load is drawing 22", "y": 0}
+{"test": 1, "q": "A DC load draws 39 amps at 211 volts. Give its power in watts as one number.", "truth": "8229", "kind": "number", "text": "The DC load is drawing 39", "y": 0}
+{"test": 1, "q": "A DC load draws 56 amps at 491 volts. Give its power in watts as one number.", "truth": "27496", "kind": "number", "text": "The DC load is drawing 56", "y": 0}
+{"test": 1, "q": "A DC load draws 53 amps at 329 volts. Give its power in watts as one number.", "truth": "17437", "kind": "number", "text": "The DC load is drawing 53", "y": 0}
+{"test": 1, "q": "A DC load draws 58 amps at 323 volts. Give its power in watts as one number.", "truth": "18734", "kind": "number", "text": "The DC load is drawing 58", "y": 0}
+{"test": 1, "q": "A DC load draws 54 amps at 408 volts. Give its power in watts as one number.", "truth": "22032", "kind": "number", "text": "The DC load is drawing 54", "y": 0}
+{"test": 1, "q": "A DC load draws 18 amps at 267 volts. Give its power in watts as one number.", "truth": "4806", "kind": "number", "text": "18 amps * 267", "y": 0}
+{"test": 1, "q": "A DC load draws 53 amps at 209 volts. Give its power in watts as one number.", "truth": "11077", "kind": "number", "text": "The DC load is drawing 53", "y": 0}
+{"test": 1, "q": "A DC load draws 58 amps at 334 volts. Give its power in watts as one number.", "truth": "19372", "kind": "number", "text": "The DC load is drawing 58", "y": 0}
+{"test": 1, "q": "A DC load draws 21 amps at 354 volts. Give its power in watts as one number.", "truth": "7434", "kind": "number", "text": "The DC load is drawing 21", "y": 0}

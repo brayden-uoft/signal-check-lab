@@ -1,0 +1,31 @@
+"""Loopback-only demo with optional local llama.cpp Inkling endpoint."""
+from http.server import SimpleHTTPRequestHandler,ThreadingHTTPServer
+from pathlib import Path
+import json,urllib.request,os
+os.chdir(Path(__file__).resolve().parent)
+class Handler(SimpleHTTPRequestHandler):
+ def do_GET(self):
+  if self.path.split('?')[0] not in ['/',*['/'+p.name for p in Path('.').iterdir() if p.suffix in ['.html','.json','.js']]]:
+   return self.send_error(404)
+  super().do_GET()
+ def do_POST(self):
+  if self.path!='/inkling' or self.headers.get('Origin')!='http://127.0.0.1:8770' or self.headers.get('Content-Type')!='application/json':return self.send_error(403)
+  try:
+   n=int(self.headers.get('Content-Length',0))
+   if not 0<n<=32000:return self.send_error(400)
+   data=json.loads(self.rfile.read(n))
+   msgs=[dict(role='system',content='Answer engineering questions concisely. Ask for missing information. State uncertainty.')]
+   msgs.extend(dict(role=r,content=str(t)[:1500]) for r,t in data['history'][-4:] if r in ('user','assistant'))
+   msgs.append(dict(role='user',content=str(data['q'])[:500]))
+   body=dict(model='inkling',messages=msgs,max_tokens=320,temperature=0,chat_template_kwargs=dict(enable_thinking=False))
+   request=urllib.request.Request('http://127.0.0.1:8670/v1/chat/completions',data=json.dumps(body).encode(),headers={'Content-Type':'application/json'})
+   with urllib.request.urlopen(request,timeout=240) as response:answer=json.load(response)['choices'][0]['message']['content']
+   result=json.dumps(dict(text=answer)).encode()
+  except Exception:return self.send_error(502)
+  self.send_response(200)
+  self.send_header('Content-Type','application/json')
+  self.end_headers()
+  self.wfile.write(result)
+if __name__=='__main__':
+ print('Open http://127.0.0.1:8770/')
+ ThreadingHTTPServer(('127.0.0.1',8770),Handler).serve_forever()
