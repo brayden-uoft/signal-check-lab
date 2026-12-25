@@ -44,8 +44,11 @@ def run():
  ci=np.quantile(delta[np.random.default_rng(932).integers(len(delta),size=(5000,len(delta)))].mean(1),[.025,.975])
  keep=te&(p>=.5)
  stats=dict(n=int(te.sum()),correct=int(y[te].sum()),kept=int(keep.sum()),right=int(y[keep].sum()),review=metrics(1/(1+np.exp(-z))),combined=metrics(p),constant=metrics(np.full(len(p),y[tr].mean())),family=metrics(typed),ci=ci.tolist())
+ ablated=LogisticRegression(C=.25).fit(sc.transform(v[tr])[:,1:],y[tr])
+ stats['tokensOnly']=metrics(ablated.predict_proba(sc.transform(v)[:,1:])[:,1])
  print(stats)
  json.dump(dict(w=w.tolist(),b=b,stats=stats),open('policy.json','w'))
  json.dump([dict(r,score=float(s),reviewLogit=float(l)) for r,s,l in zip(rows,p,z) if r['group']=='new'],open('audit.json','w'))
 if __name__=='__main__':run()
+
 

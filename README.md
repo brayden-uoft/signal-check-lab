@@ -4,7 +4,54 @@
 
 Try the PCB example. Send **100 mm**, then **εeff = 3.6**, then **actually 20 cm**. One-way delay changes from 0.63289 ns to 1.2658 ns. Use Clear chat before changing designs.
 
-## Generative chat v3
+## Signal Check v4
+
+[Use the public chat](https://brayden-uoft.github.io/signal-check-lab/). Choose **Ask about a unit** to see a reviewed answer, **Calculate PCB delay** to supply missing inputs, or **Try an abbreviation** to see a low-scoring draft. These examples were picked for demonstration from the audit after evaluation. They run live. Research contains the results and older demos. Settings controls model choice, tools and abstention.
+
+### Local Inkling
+
+Start an existing llama.cpp Inkling server listening on 127.0.0.1 port 8670 with the OpenAI-compatible chat endpoint. From this checkout run
+
+    python local.py
+
+Open http://127.0.0.1:8770/ and choose Settings → Inkling 2 Mini. This forwards prompts only to the local endpoint and does not publish weights or expose the server to GitHub Pages. Disable circuit tools for pure model responses. Switching model clears history. Local Inkling is a separate, unscored option. Its performance was not included in the comparison. The optional launcher uses the Python standard library.
+
+### What was actually trained
+
+SmolLM2-135M-Instruct Q4 generates a greedy draft. A separate pass of the same model reads the question and the first 16 draft tokens, using a rank-4 LoRA update on the down projection of transformer block 29. The adapter modifies the last MLP residual **before** RMS normalization and the original tied vocabulary projection. Its 8,448 trained parameters are stored in adapter.json and inserted into the ONNX graph in engine.js. The other model weights remain frozen. The low-rank update is enabled for review, disabled for drafting. This trains the model to judge whether to release text, not to improve the content of the underlying answer.
+
+Training uses cached activations from the frozen prefix and binary cross-entropy on the model’s Yes versus No token logits. There are 432 training drafts (384 from the initial training split and 48 from the prior fresh study). Training step and temperature are selected on 36 separate calibration examples. Browser and Python use the same graph patch. tune.py checks the extreme scores against a fresh ONNX forward pass.
+
+**Study 1.** On 108 new prompts, the tuned reviewer achieved Brier 0.1864 versus 0.2264 for the unadapted verdict and 0.1709 for a per-category training mean. It missed the stronger baseline. See evaluation.json. The original arithmetic grader used eight tokens, other categories used sixteen.
+
+**Study 2.** After that result, the first study’s 144 prompts became development data. All were regenerated with a 16-token cap. A logistic combiner learned from the adapted verdict logit and six summaries of greedy token log probabilities (mean, standard deviation, minimum, early and late means, fraction below −0.5). No category label enters the combiner. The test comprises 127 different prompts with new templates, acronym queries, physical quantity descriptions and operand pairs. These are unseen prompts for this project. They share topic families and sometimes equivalent unit concepts with development. No claim is made about pretraining overlap.
+
+| Method | Brier ↓ | 10-bin ECE ↓ |
+|---|---:|---:|
+| Combined | 0.1488 | 0.1670 |
+| Separate mean per category | 0.1504 | 0.0587 |
+| Global mean | 0.1751 | 0.0573 |
+| Token summaries alone | 0.1796 | 0.2052 |
+| Adapted review alone | 0.2455 | 0.2916 |
+
+The paired Brier improvement over category means is 0.0016. The 95% interval from 5,000 paired prompt bootstraps is [−0.0259, 0.0284]. The lead is inconclusive and the category baseline is better calibrated. Prompts share templates, so resampling prompts does not estimate uncertainty over new task families. At the demonstration threshold 38/127 drafts were retained and 21 passed, compared with 28/127 unfiltered. Only 11/42 acronyms and 17/43 units passed. All 42 arithmetic drafts failed. Circuit tools bypass the generator for supported calculations.
+
+This is a small diagnostic study. The automatic grader checks normalized reference phrases or the first parsed number. It can reject synonyms or accept unrelated mentions. Neither long answers, multi-turn context, retrieval nor open-ended explanations were evaluated. Only the start of a response is checked. Never rely on the score to validate an engineering design.
+
+### Reproduction
+
+Use Python 3.12, install requirements.txt and obtain the pinned tokenizer and model as described below. Run from the repository root with a clean model folder. Delete a stale second.npz from a prior run if regenerating the inputs. The scripts overwrite generated artifacts.
+
+    python unseen.py ../model
+    python extract.py ../model
+    python tune.py ../model
+    python transfer.py ../model
+    python calibrate.py ../model
+    python -X utf8 demo_test.py https://brayden-uoft.github.io/signal-check-lab/
+
+The browser test requires Edge. Running demo_test.py without a URL also checks local Inkling when both local servers are running. The audit files contain generated model responses, including errors. Earlier experiments below describe their original versions, not the current interface.
+
+## [Historical generative chat v3](https://brayden-uoft.github.io/signal-check-lab/v3.html)
 
 Ask “What is the SI unit of resistance?” or “Explain pulse width modulation in two sentences.” For the raw generator, uncheck Circuit tools. If a prediction pauses, click Generate unverified draft. Clear chat for independent prompts.
 
