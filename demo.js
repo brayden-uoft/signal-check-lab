@@ -1,3 +1,4 @@
+const el=id=>document.getElementById(id)
 const pct=n=>(100*n).toFixed(1)+'%'
 let worker=null,busy=false,historyTurns=[],active=null
 const log=el('chat')
@@ -17,7 +18,7 @@ function stop(){
  active=null;setBusy(false)
 }
 function clearChat(){
- if(busy)stop();historyTurns=[];values={};mode='';log.replaceChildren()
+ if(busy)stop();historyTurns=[];log.replaceChildren()
  el('input').value=''
  el('intro').hidden=false;el('new').hidden=true
 }
@@ -59,25 +60,15 @@ function draft(q,history,force=false){
   }
   scrollChat()
  }
- worker.postMessage({q,history,force,guard:el('guard').checked})
+ worker.postMessage({q,history,force,general:true,guard:el('guard').checked})
 }
 function send(q){
  if(busy||!q)return
  el('intro').hidden=true;el('new').hidden=false;line(q,'msg user')
- const result=el('useTools').checked?answer(q):''
- const direct=/^(DERIVE|ASK|CHECK INPUT|RETRIEVE)/.test(result)
- const conceptual=/\b(explain|why|describe|define|what does|si unit|full form|stand for|meaning|difference between)\b/i.test(q)
- if(direct&&!conceptual){
-  line('Circuit tools · '+(mode||'reference'),'note');line(result)
-
-  remember(q,result)
-  return
- }
- mode='';values={}
  if(el('engine').value==='inkling')return inkling(q)
  draft(q,historyTurns.slice())
 }
-el('useTools').onchange=()=>{mode='';values={}}
+
 let controller=null
 async function inkling(q){
  const req=new AbortController();controller=req;setBusy(true)
@@ -88,8 +79,27 @@ async function inkling(q){
  if(!res.ok)throw Error('Start the local Inkling server on port 8670.')
  const data=await res.json()
  if(!data.text)throw Error('No text returned. Try a shorter request.')
- note.textContent='Inkling · unscored'
- line(data.text);remember(q,data.text)
+ if(typeof data.score!=='number'){
+  note.textContent='Inkling · review failed. Retry before relying on this draft.'
+  note.classList.add('warn')
+ }else{
+  note.textContent='Inkling · '+pct(data.score)+' confidence · first claim'
+  const explain=document.createElement('details')
+  const title=document.createElement('summary')
+  title.textContent='What was scored?'
+  explain.append(title)
+  const desc=document.createElement('p')
+  desc.textContent='“'+data.excerpt+'” — '+(data.adapted?'Adapted':'Base')+' Inkling’s True vs False preference. Experimental estimate, not calibrated on free-form answers.'
+  explain.append(desc);log.append(explain)
+ }
+ const show=()=>{line(data.text);remember(q,data.text)}
+ if(el('guard').checked&&data.score<.5){
+  note.classList.add('warn')
+  const msg=line('I’m unsure of my first claim. Check an independent source.')
+  const btn=document.createElement('button')
+  btn.textContent='Show unverified draft';btn.onclick=()=>{btn.remove();show()}
+  msg.append(btn)
+ }else show()
  }catch(e){if(!req.signal.aborted)note.textContent=e.message}
  finally{if(controller===req){controller=null;active=null;setBusy(false)}}
 }
@@ -101,20 +111,21 @@ el('stop').onclick=stop
 el('engine').onchange=()=>{
  const local=el('engine').value==='inkling'
  el('model').textContent=local?'Inkling 2 Mini ▾':'SmolLM2 · LoRA ▾'
- el('foot').textContent=local?'Local server · no confidence estimate':'Runs in this browser · 182 MB on first use'
- el('guard').disabled=local
- el('guardHelp').textContent=local?'Inkling uses its own weights. SmolLM2 scores do not apply.':'SmolLM2 pauses below 50%. Scores cover only the first 16 tokens.'
- clearChat();el('options').close()
+ el('foot').textContent=local?'Local server · first-claim review':'Runs in this browser · 182 MB on first use'
+ el('guardHelp').textContent=local?'Inkling reviews its first claim and can pause below 50%. This estimate is experimental.':'SmolLM2 pauses below 50%. Scores cover only the first 16 tokens.'
+ clearChat();el('options').close();updatePrivacy()
 }
 if(location.hostname==='127.0.0.1'&&location.port==='8770'){
- el('engine').add(new Option('Inkling 2 Mini · local 26B','inkling'))
+ el('engine').add(new Option('Inkling 2 Mini · local 26B','inkling',true,true))
+ el('model').textContent='Inkling 2 Mini ▾';el('foot').textContent='Local server · first-claim review';el('guardHelp').textContent='Inkling reviews the first claim and can pause below 50%.'
  el('availability').textContent='Inkling needs its own local server on port 8670. Switching models starts a new chat.'
 }
 document.querySelector('form').onsubmit=e=>{e.preventDefault();if(!busy){send(el('input').value.trim());el('input').value=''}}
-for(const [label,q] of [['Ask about a unit','Name the SI unit for potential difference.'],['Calculate PCB delay','What is the propagation delay of my PCB?'],['Try an abbreviation','What does LDR mean in computing or electronics?']]){
+for(const [label,q] of [['Ask about a unit','Name the SI unit for potential difference.'],['Ask about language','What does the word ambiguous mean?'],['Try an abbreviation','What does LDR mean in computing or electronics?']]){
  const b=document.createElement('button');b.textContent=label;b.onclick=()=>send(q);el('examples').append(b)
 }
 fetch('policy.json').then(r=>r.json()).then(({stats:s})=>{
  for(const [label,m] of [['Combined',s.combined],['Per category',s.family],['Global mean',s.constant],['LoRA review alone',s.review]])el('stats').innerHTML+='<tr><td>'+label+'</td><td>'+m.brier.toFixed(4)+'</td><td>'+m.ece.toFixed(4)+'</td></tr>'
 })
 clearChat()
+

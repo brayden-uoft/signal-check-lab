@@ -1,31 +1,64 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Signal Check · Engineering assistant</title>
+<title>Signal Check · AI response review</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f6f7f3;color:#172c32;font:16px/1.55 system-ui,sans-serif}button,input,select{font:inherit;color:inherit}button,select{cursor:pointer;background:transparent;border:1px solid #d6deda;border-radius:12px;padding:9px 14px;font-size:14px;font-weight:550}button:hover{background:#e4eee8;border-color:#8bb2a4}button:disabled{opacity:.5;cursor:wait}header,nav,form,.row{display:flex;align-items:center;gap:10px}header{max-width:1240px;margin:auto;justify-content:space-between;padding:22px 4vw;border-bottom:1px solid #dbe1dc}header strong{font-size:21px;letter-spacing:-1px;display:flex;gap:9px;align-items:center}nav button,.plain{border:0}main{width:min(800px,94%);margin:0 auto;padding:36px 0 40px}.hero{text-align:center;padding:7vh 0 32px}.hero svg{margin:auto}h1{font-size:clamp(36px,5vw,56px);line-height:1.07;letter-spacing:-.055em;margin:18px auto}p{color:#53686b;margin:10px 0}#examples{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:26px auto 0}#examples button{background:#fff;font-weight:500;text-align:left;border-radius:24px}#examples button:hover{border-color:#178065}form{padding:12px;border:1px solid #c3d2cb;border-radius:20px;background:white;box-shadow:0 6px 24px #17393009}form:focus-within{border-color:#19816c}form input{border:0;outline:none;background:none;min-width:0;flex:1;padding:10px}#send,#stop{background:#116350;color:white;padding:11px 18px;border:0}#stop{background:#80391d}footer{display:flex;align-items:center;justify-content:space-between;font-size:12px;color:#53686b;gap:12px;margin:10px}footer button{font-size:12px;padding:4px 0}#chat{max-height:calc(100dvh - 302px);min-height:0;overflow:auto;scrollbar-width:thin;padding:0 10px}#chat:not(:empty){min-height:45vh}.msg{white-space:pre-wrap;overflow-wrap:anywhere;margin:8px 0 26px;max-width:95%;line-height:1.65}.user{background:#e2ebe7;border-radius:18px 18px 4px 18px;width:fit-content;margin:18px 0 25px auto;padding:12px 18px}.note{font:600 13px/1.6 system-ui;color:#10644e}.warn{color:#9a450e}.msg button{display:block;margin:12px 0 0}.row{justify-content:space-between;margin-bottom:14px}h2{font-size:24px;letter-spacing:-.8px;margin:0}dialog{border:1px solid #d4ded9;border-radius:20px;width:min(530px,94%);padding:25px;color:inherit;max-height:87dvh}dialog::backdrop{background:#0b232a66}dialog p,dialog a{font-size:14px}a{color:#13624d}dialog label{display:block;margin:16px 0 4px}input[type=checkbox]{accent-color:#10644e}table{width:100%;font-size:14px;text-align:right;border-collapse:collapse}td,th{padding:9px 3px;border-bottom:1px solid #e3e8e6}th:first-child,td:first-child{text-align:left}summary{cursor:pointer;margin-top:16px;font-weight:600}#new{display:block;margin:0 auto 12px;color:#53686b}button:focus-visible{outline:3px solid #539b8c} [hidden]{display:none!important}@media(max-width:560px){header{padding:16px 3vw}header strong{font-size:17px}nav{gap:1px}nav button{padding:7px 6px;font-size:13px}.hero{padding:3vh 0 24px}main{padding:20px 0}.hero svg{width:86px}footer{flex-wrap:wrap}form input{padding:6px}#send{padding:10px 12px}#chat:not(:empty){min-height:38vh}}
-</style></head><body>
+</style><link rel="stylesheet" href="review.css"></head><body>
 <header><strong><svg width="32" height="32" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#116350"/><path d="M5 19h6l4-11 6 19 4-12 2 4h4" fill="none" stroke="#e1ffbf" stroke-width="2.5" stroke-linejoin="round"/></svg>Signal Check</strong>
-<nav><button id="research">Research</button><button id="settings">Settings</button></nav></header>
-<main>
+<nav class="tabs" aria-label="Workspace"><button data-view="review">Review</button><button data-view="examples">Examples</button><button data-view="ask">Ask AI</button></nav>
+<nav class="links"><button id="research">Research</button><button id="settings">Settings</button></nav></header>
+<div id="review" class="workspace">
+<section id="importer">
+<div class="eyebrow"><span></span> Conversation review</div>
+<h1>Which replies need<br>a <em>second look?</em></h1>
+<p>Review every reply in context. Find questionable claims and see the evidence behind each flag.</p>
+<div class="composer" id="drop">
+<div class="row"><strong>Conversation</strong><button id="upload"><svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 14V2m-5 5 5-5 5 5M3 12v5h14v-5" fill="none" stroke="currentColor" stroke-width="1.7"/></svg> Import file</button></div>
+<input hidden type="file" id="file" accept=".txt,.md,.json,.jsonl,text/plain,application/json">
+<textarea id="paste" aria-label="Conversation to review" placeholder="Paste a single AI reply, a transcript, or drop a file here…&#10;&#10;User: Can you confirm the total?&#10;Assistant: I think it comes to $180."></textarea>
+<div id="choose" hidden><label for="thread">Select a conversation</label> <select id="thread"></select></div>
+<details class="reference"><summary>Include reference material</summary><textarea id="source" maxlength="20000" placeholder="Optional: paste trusted notes, a source document, or a correction. The best matching sentence is included when at least two meaningful words overlap."></textarea></details>
+<div class="row bottom"><button class="plain" id="sample">Try a sample</button><button class="primary" id="analyze">Review conversation →</button></div>
+</div>
+<div id="importError" role="alert"></div>
+<div class="privacy" id="privacy">Processed in your browser · First review downloads a 182 MB model</div>
+<details class="help"><summary>Formats, privacy and scoring</summary><p>Paste a single response or use User: and Assistant: at the start of each turn. Import TXT, Markdown, JSON or JSONL. We support role/content arrays, ChatGPT active branches, Claude chat_messages and Gemini contents. For a ZIP export, extract the conversation JSON first.</p><p>Text stays in this tab with the browser model. Inkling uses the local server only. Every sentence, list entry and table row is processed. Long passages are split at 300 characters. Context includes nearby text and part of the preceding user prompt. A segment can contain multiple assertions. Automatic scores are estimates. External sources are never fetched. Arithmetic checks and site file checks are independent of the model.</p></details>
+</section>
+<section id="results" hidden>
+<div class="row"><div><div class="eyebrow">Conversation review</div><h2 id="reviewTitle"></h2></div><button id="replace">New review</button></div>
+<div id="reviewControls">
+<div class="row"><div id="status" aria-live="polite"></div><button id="pause">Pause</button></div>
+<progress id="progress" max="1" value="0"></progress>
+<div class="filters" id="filters"><button data-filter="all">All</button><button data-filter="low">Low confidence</button><button data-filter="flag">All flags</button><button data-filter="conflict">Conflicts</button><label>Flag below <select id="threshold"><option>30%</option><option selected>50%</option><option>70%</option><option>90%</option></select></label></div>
+</div>
+<div id="reviewNote"></div>
+<div class="split"><aside id="rail" aria-label="Jump to a response"></aside><div id="timeline"></div></div>
+</section></div>
+<div id="examplesPage" class="workspace" hidden>
+<div class="eyebrow">Example library</div><h1>Start with a conversation.</h1>
+<p>Illustrative AI replies with common mistakes and uncertainty. Choose one to review.</p>
+<div class="row search"><input type="search" id="find" placeholder="Search examples…" aria-label="Search examples"><select id="category" aria-label="Category"><option value="">All topics</option></select></div>
+<div id="library"></div></div>
+<main id="ask" hidden>
 <div class="hero" id="intro">
 <svg viewBox="0 0 128 52" width="126" aria-hidden="true"><path d="M0 27h27l6-9 8 18 10-33 13 46 9-31 5 9h42" fill="none" stroke="#137861" stroke-width="2.8" stroke-linejoin="round"/><circle cx="120" cy="27" r="5" fill="#137861"/></svg>
-<h1>What are you working on?</h1><p>Ask an engineering question. I’ll flag uncertain answers and ask for missing inputs.</p>
+<h1>Ask a question.</h1><p>Get a second opinion on the model’s own draft.</p>
 <div id="examples"></div></div>
 <button id="new" class="plain" hidden>＋ New chat</button>
 <div id="chat" aria-live="polite"></div><div id="route" hidden></div>
-<form><input id="input" maxlength="500" aria-label="Engineering question" placeholder="Ask an engineering question…" autocomplete="off" required><button id="send">Send ↑</button><button id="stop" type="button" hidden>Stop</button></form>
+<form><input id="input" maxlength="500" aria-label="Question" placeholder="Ask a question…" autocomplete="off" required><button id="send">Send ↑</button><button id="stop" type="button" hidden>Stop</button></form>
 <footer><button class="plain" id="model">SmolLM2 · LoRA ▾</button><span id="foot">Runs in this browser · 182 MB on first use</span></footer>
 </main>
 <dialog id="options"><div class="row"><h2>Settings</h2><button aria-label="Close settings" class="close">×</button></div>
 <label for="engine">Model</label><select id="engine"><option value="smol">SmolLM2 · 135M + LoRA</option></select>
-<p id="availability">Inkling 2 Mini is available through the local launcher only.</p>
-<label><input id="useTools" type="checkbox" checked> Use circuit tools</label><p>Compute DC, RC, clock and PCB quantities with formulas. Turn off to test the language model alone.</p>
-<label><input id="guard" type="checkbox" checked> Pause uncertain answers</label><p id="guardHelp">SmolLM2 reviews the first 16 tokens. Below 50%, it waits for you to request the draft. Scores are experimental and do not validate the whole answer.</p>
+<p id="availability">SmolLM2 runs here. Inkling is available in the local app.</p>
+
+<label><input id="guard" type="checkbox" checked> Pause uncertain answers in Ask AI</label><p id="guardHelp">Ask AI reviews the first 16 tokens. Below 50%, it waits for you to request the draft. Scores are experimental and do not validate the whole answer.</p>
 <details><summary>Privacy and limitations</summary><p>SmolLM2 downloads from Hugging Face, with libraries from jsDelivr. Your prompts stay in the browser. Local Inkling sends prompts to your own loopback server. Neither model can verify a design or look up a datasheet.</p></details></dialog>
-<dialog id="lab"><div class="row"><h2>Does the model know?</h2><button aria-label="Close research" class="close">×</button></div>
+<dialog id="lab"><div class="row"><h2>Research results</h2><button aria-label="Close research" class="close">×</button></div>
 <p>127 new prompts about units, abbreviations and DC calculations. Lower Brier scores mean better predictions of short-answer success.</p>
 <table><thead><tr><th>Method</th><th>Brier ↓</th><th>ECE ↓</th></tr></thead><tbody id="stats"></tbody></table>
 <p>The combined score narrowly led the per-category baseline. The 95% bootstrap interval for the improvement spans zero (−0.026 to +0.028). The lead is inconclusive.</p>
-<details><summary>What changed?</summary><p>A rank-4 adapter in SmolLM2’s last transformer block learns to accept or reject a draft. The combined policy also uses token probabilities. The draft generator uses the original weights. Inkling and circuit tools were excluded.</p><p>At the 50% cutoff, 21 of 38 retained drafts passed. Without filtering, 28 of 127 passed. Grading checks a phrase or first number. Long explanations are outside this test.</p></details>
+<details><summary>What changed?</summary><p>A rank-4 adapter in SmolLM2’s last transformer block learns to accept or reject a draft. The combined policy also uses token probabilities. The draft generator uses the original weights. These historical short-answer scores do not measure transcript review accuracy.</p><p>At the 50% cutoff, 21 of 38 retained drafts passed. Without filtering, 28 of 127 passed. Grading checks a phrase or first number. Long explanations are outside this test.</p></details>
 <details><summary>Explore the experiments</summary><p><a href="audit.json">127 graded drafts</a> · <a href="classic.html">Classic lab</a> · <a href="v3.html">Earlier hidden-state demo</a> · <a href="https://github.com/brayden-uoft/signal-check-lab">GitHub &amp; methods</a></p></details></dialog>
-<script src="router.js"></script><script src="inference.js"></script><script src="tools.js"></script><script src="demo.js"></script></body></html>
+<script src="transcript.js"></script><script src="evidence.js"></script><script src="context.js"></script><script src="demo.js"></script><script src="review.js"></script></body></html>
 

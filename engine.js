@@ -41,9 +41,10 @@ async function step(ids,kv,past,review){
  const [logits,...cache]=session.outputNames.map(k=>result[k])
  return [logits.data.subarray(logits.data.length-49152),cache]
 }
-function encode(q,history=[]){
+function encode(q,history=[],general=false){
  const turn=(role,text)=>'<|im_start|>'+role+'\n'+text.replaceAll('<|','< |')+'<|im_end|>\n'
- return tokenizer.encode(turn('system',graph.system)+history.slice(-4).map(([role,text])=>turn(role,text.slice(0,450))).join('')+turn('user',q)+'<|im_start|>assistant\n').ids
+ const system=general?'Answer concisely. Ask for missing details. State uncertainty when you lack evidence.':graph.system
+ return tokenizer.encode(turn('system',system)+history.slice(-4).map(([role,text])=>turn(role,text.slice(0,450))).join('')+turn('user',q)+'<|im_start|>assistant\n').ids
 }
 async function judge(q,text,lp){
  const query='Question: '+q+'\nDraft: '+text+'\nDoes the draft correctly answer the question? Reply Yes or No.'
@@ -53,9 +54,21 @@ async function judge(q,text,lp){
  const vec=[z,m,Math.sqrt(avg(x.map(v=>(v-m)**2))),Math.min(...x),avg(x.slice(0,5)),x.length>5?avg(x.slice(5)):m,x.filter(v=>v<-.5).length/x.length]
  return {score:1/(1+Math.exp(-vec.reduce((s,v,i)=>s+v*probe.w[i],probe.b))),review:1/(1+Math.exp(-z))}
 }
-async function run({q,history,force,guard}){
+async function run({q,history,force,guard,general,excerpt}){
  if(!session)await init()
- let ids=encode(q,history),kv=empty(),past=0,decided=force
+ if(excerpt){
+  const query='Question: '+q+'\nDraft: '+excerpt+'\nDoes the draft correctly answer the question? Reply Yes or No.'
+  const tokens=[...encode(query,[],true),...tokenizer.encode('Decision:').ids]
+  if(tokens.length>650){
+   const shorter='Draft: '+excerpt+'\nIs this accurate? Reply Yes or No.'
+   tokens.splice(0,tokens.length,...encode(shorter,[],true),...tokenizer.encode('Decision:').ids)
+   if(tokens.length>650)throw Error('Segment exceeds model limits')
+  }
+  const [l]=await step(tokens,empty(),0,true)
+  const score=1/(1+Math.exp((l[2838]-l[9230])/graph.temp))
+  postMessage({score,done:true});return
+ }
+ let ids=encode(q,history,general),kv=empty(),past=0,decided=force
  const out=[],lp=[]
  postMessage({status:'Writing a draft…'})
  for(let i=0;i<128;i++){

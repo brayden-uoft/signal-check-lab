@@ -1,0 +1,20 @@
+"""Offer one explicit continuation, never approve on timeout."""
+import sys, tkinter as tk
+text=sys.stdin.buffer.read().decode('utf8')
+root=tk.Tk()
+root.title('Signal Check · Claude Code')
+root.attributes('-topmost',True)
+root.geometry('460x335+%d+%d'%(max(0,root.winfo_screenwidth()-500),max(0,root.winfo_screenheight()-440)))
+def approve():
+ print('approve',flush=True)
+ root.destroy()
+frame=tk.Frame(root)
+frame.pack(side='bottom',fill='x',padx=12,pady=10)
+tk.Button(frame,text='Dismiss',command=root.destroy).pack(side='right')
+tk.Button(frame,text='Ask Claude to recheck',command=approve,bg='#136453',fg='white').pack(side='left')
+box=tk.Text(root,wrap='word',font=('Segoe UI',11),padx=14,pady=14)
+box.pack(fill='both',expand=True)
+box.insert('1.0',text)
+box.config(state='disabled')
+root.after(40000,root.destroy)
+root.mainloop()
