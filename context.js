@@ -29,7 +29,8 @@ const ContextCheck=(()=>{
   const issues=compare(history,reply)
   for(const [j,p] of parts.entries()){
    const position=j+1
-   for(const e of check(p,null))if(e.type==='conflict')issues.push({...e,position})
+   const build=typeof module!=='undefined'?require('../inventory.json'):null
+   for(const e of check(p,build,reply))if(e.type==='conflict')issues.push({...e,type:e.note.startsWith('Check arithmetic')?'conflict':'build',position})
    if(p.kind!=='claim')continue
    if(/\b(?:study|survey|research|studies|according to|respondents|patients|users|people|report|participants)\b/i.test(p.text)&&/\d+(?:\.\d+)?%/.test(p.text)&&!/(https?:\/\/|doi:|\[\d+\])/i.test(reply))issues.push({type:'source',position,note:'Statistic without a visible source in segment '+position})
    if(/\b(guaranteed|definitely|always|never|absolutely certain)\b/i.test(p.text)&&/\b(every|all|guaranteed|definitely)\b/i.test(p.text))issues.push({type:'absolute',position,note:'Strong certainty in segment '+position})
@@ -43,6 +44,7 @@ const ContextCheck=(()=>{
   return ['Please audit your previous response against our conversation'+(loc?' (especially segments '+loc+', counting sentences and list items)':'')+'.',
    types.has('conflict')?'Recalculate the arithmetic step by step. Distinguish quoted mistakes from your own conclusions.':'',
    types.has('context')?'Compare the numbers with the earlier messages and explain any change in assumptions.':'',
+   types.has('build')?'Check the linked assets and when the model actually downloads against the site build. Correct any unsupported claims.':'',
    types.has('source')?'Provide a checkable primary source for each statistic or retract it.':'',
    types.has('uncertain')||types.has('absolute')||types.has('model')?'Explain what supports the uncertain claims and qualify anything you cannot verify.':'',
    'Give a concise correction, or explain why no change is needed. Do not take any external actions.'].filter(Boolean).join(' ')

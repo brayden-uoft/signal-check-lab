@@ -188,3 +188,9 @@ Lower is better. Brier is mean squared probability error. ECE weights absolute b
 
 Semantic clustering of generated explanations, supervised abstention fine-tuning and preference optimization were not run. Binary token entropy ranks these forced choices identically to token confidence when lower entropy means more confident. A useful next experiment would hold out whole formula families and evaluate an independently trained action policy.
 
+
+## Backend verification
+
+Run `python backend_test.py --inkling`, `node default_test.cjs` and `node companion_test.cjs` from this directory. These exercise synthetic accessibility events, a fake editor, the real loopback reviewer, model selection and the Claude Code hook without driving desktop apps. The public demo starts with Inkling selected and offers a link to the local app or an explicit switch to browser inference. It never forwards public-tab transcripts to localhost automatically.
+
+The experimental output update in `train_evidence.py` uses 64 paired-example training rows and 32 test rows with the same template families. Run with NumPy, scikit-learn, requests and the local Inkling server. The original policy scored 0.4001 Brier and the candidate 0.2587. Both got 16/32 correct. Constant 0.5 scored 0.2500. The candidate is disabled. Binary verdict preferences are uncalibrated on open-ended claims. Site-specific checks use the bundled inventory and a timing rule scoped to Signal Check. These are regression checks for known issues, not independent evidence of generalization.

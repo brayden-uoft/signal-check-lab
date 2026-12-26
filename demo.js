@@ -62,8 +62,22 @@ function draft(q,history,force=false){
  }
  worker.postMessage({q,history,force,general:true,guard:el('guard').checked})
 }
+const localApp=location.hostname==='127.0.0.1'&&location.port==='8770'
+function needsLocal(view,retry){
+ if(localApp||el('engine').value!=='inkling')return false
+ el('localLink').href='http://127.0.0.1:8770/#'+view
+ el('useBrowser').onclick=()=>{
+  el('connect').close()
+  el('engine').value='smol'
+  el('engine').onchange()
+  retry()
+ }
+ el('connect').showModal()
+ return true
+}
 function send(q){
  if(busy||!q)return
+ if(needsLocal('ask',()=>send(q)))return false
  el('intro').hidden=true;el('new').hidden=false;line(q,'msg user')
  if(el('engine').value==='inkling')return inkling(q)
  draft(q,historyTurns.slice())
@@ -115,12 +129,12 @@ el('engine').onchange=()=>{
  el('guardHelp').textContent=local?'Inkling reviews its first claim and can pause below 50%. This estimate is experimental.':'SmolLM2 pauses below 50%. Scores cover only the first 16 tokens.'
  clearChat();el('options').close();updatePrivacy()
 }
-if(location.hostname==='127.0.0.1'&&location.port==='8770'){
- el('engine').add(new Option('Inkling 2 Mini · local 26B','inkling',true,true))
+el('engine').value='inkling'
+if(localApp){
  el('model').textContent='Inkling 2 Mini ▾';el('foot').textContent='Local server · first-claim review';el('guardHelp').textContent='Inkling reviews the first claim and can pause below 50%.'
  el('availability').textContent='Inkling needs its own local server on port 8670. Switching models starts a new chat.'
 }
-document.querySelector('form').onsubmit=e=>{e.preventDefault();if(!busy){send(el('input').value.trim());el('input').value=''}}
+document.querySelector('form').onsubmit=e=>{e.preventDefault();if(!busy){if(send(el('input').value.trim())!==false)el('input').value=''}}
 for(const [label,q] of [['Ask about a unit','Name the SI unit for potential difference.'],['Ask about language','What does the word ambiguous mean?'],['Try an abbreviation','What does LDR mean in computing or electronics?']]){
  const b=document.createElement('button');b.textContent=label;b.onclick=()=>send(q);el('examples').append(b)
 }

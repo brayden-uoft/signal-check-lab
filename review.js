@@ -1,5 +1,5 @@
 const views={review:'review',examples:'examplesPage',ask:'ask'}
-let sets=[],cards=[],library=[],generation=0,filter='all',state='idle',model='smol',pending=null,reviewer=null,abortReview=null
+let sets=[],cards=[],library=[],generation=0,filter='all',state='idle',model='inkling',pending=null,reviewer=null,abortReview=null
 const node=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n}
 const cutoff=()=>parseInt(el('threshold').value)/100
 function updatePrivacy(){
@@ -84,7 +84,7 @@ function makeCard(q,text,index,prior,source,history){
  reply.append(head,node('div','bodyText',text))
  const parts=Transcript.claims(q,text,prior)
  applyReference(parts,source)
- for(const part of parts)part.checks=evidenceFor(part,inventory)
+ for(const part of parts)part.checks=evidenceFor(part,inventory,text)
  const priorChecks=ContextCheck.compare(history,text)
  const issues=parts.flatMap(p=>p.checks).filter(c=>c.type==='conflict')
  const flags=Transcript.signals(text).filter(n=>!n.startsWith('Check arithmetic')).concat(issues.map(i=>i.note),priorChecks.map(i=>i.note))
@@ -97,6 +97,7 @@ function makeCard(q,text,index,prior,source,history){
  return {q,text,index,turn,jump,badge,flags,notes,parts,issues,scores:[],score:null}
 }
 async function begin(entry){
+ if(needsLocal('review',()=>begin(entry)))return
  await ready
  if(busy){el('importError').textContent='Finish or stop the current chat answer first.';return}
  pauseReview()

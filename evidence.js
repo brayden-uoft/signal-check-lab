@@ -1,6 +1,13 @@
 /* Local evidence only. Never follow arbitrary URLs from an imported chat. */
-function evidenceFor(part,inventory){
+function evidenceFor(part,inventory,reply=''){
  const checks=[]
+ // Scope build behavior to the demo being discussed, never arbitrary sites.
+ if(inventory?.browserDownload==='first-inference' &&
+    /signal check|brayden-uoft\.github\.io\/signal-check-lab/i.test(reply) &&
+    /\b(first (?:visit|page load)|opening the page)\b.{0,60}\b(download|load|fetch)\w*/i.test(part.text) &&
+    /\b(model|smollm2)\b/i.test(part.text) &&
+    !/\b(no|never|not|doesn.t|incorrect|wrong|false|mistake|other site)\b|[“”"]|\?/i.test(part.text))
+  checks.push({type:'conflict',note:'Check download timing · Signal Check loads the browser model on first inference, not on page open.'})
  for(const note of (typeof Transcript==='undefined'?require('./transcript.js'):Transcript).signals(part.text)){
   if(!note.startsWith('Check arithmetic'))continue
   const quoted=part.kind==='quotation'||/["“‘`][^"”’`]*\d+\s*[+*/÷×−-][^"”’`]*=["“‘`]?[^"”’`]*["”’`]/.test(part.text)

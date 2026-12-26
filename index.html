@@ -46,10 +46,14 @@
 <button id="new" class="plain" hidden>＋ New chat</button>
 <div id="chat" aria-live="polite"></div><div id="route" hidden></div>
 <form><input id="input" maxlength="500" aria-label="Question" placeholder="Ask a question…" autocomplete="off" required><button id="send">Send ↑</button><button id="stop" type="button" hidden>Stop</button></form>
-<footer><button class="plain" id="model">SmolLM2 · LoRA ▾</button><span id="foot">Runs in this browser · 182 MB on first use</span></footer>
+<footer><button class="plain" id="model">Inkling 2 Mini ▾</button><span id="foot">Runs on your computer</span></footer>
 </main>
+<dialog id="connect"><div class="row"><h2>Use Inkling locally</h2><button class="close" aria-label="Close">×</button></div>
+<p>Start Signal Check on your PC, then open the local app. Your text stays in this tab unless you copy it over.</p>
+<p><a id="localLink" href="http://127.0.0.1:8770/">Open local Inkling</a></p>
+<button id="useBrowser">Use SmolLM2 here instead</button></dialog>
 <dialog id="options"><div class="row"><h2>Settings</h2><button aria-label="Close settings" class="close">×</button></div>
-<label for="engine">Model</label><select id="engine"><option value="smol">SmolLM2 · 135M + LoRA</option></select>
+<label for="engine">Model</label><select id="engine"><option value="inkling" selected>Inkling 2 Mini · local</option><option value="smol">SmolLM2 · 135M + LoRA</option></select>
 <p id="availability">SmolLM2 runs here. Inkling is available in the local app.</p>
 
 <label><input id="guard" type="checkbox" checked> Pause uncertain answers in Ask AI</label><p id="guardHelp">Ask AI reviews the first 16 tokens. Below 50%, it waits for you to request the draft. Scores are experimental and do not validate the whole answer.</p>
