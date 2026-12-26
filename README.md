@@ -2,6 +2,24 @@
 
 [Open the live demo](https://brayden-uoft.github.io/signal-check-lab/)
 
+## Review a conversation
+
+Import a transcript or paste messages in the live demo. Review splits replies into sentences, clauses and other segments. It uses nearby excerpts as model context. Separate checks look for arithmetic errors, missing site assets and simple numerical inconsistencies across earlier turns. A low score is a reason to investigate. A high score can still accompany a false statement.
+
+## Windows desktop preview
+
+Install Python 3.12 with Tk and Node 20 or newer. Run `python -m pip install uiautomation==2.0.29 requests` and double-click **Start Signal Check.cmd**. Inkling is enabled by default. Use the server described below, or set INKLING_HOME to a trusted folder containing Inkling.gguf, chat.jinja and new/llama-server.exe for the laptop GPU preset. Close the window to stop monitoring and any servers started by this launch.
+
+Focus the ChatGPT or Claude desktop app. Windows accessibility must expose the active conversation and English message controls. After two matching reads, the companion checks the latest detected reply against loaded text. It cannot see hidden history or attachments. Rules run first. If none trigger, Inkling checks individual claims with short surrounding context and alerts below 30%. This quieter desktop cutoff is experimental. Offline mode uses rules alone. Conversation text is processed locally. Pause stops new scans. A scan already underway can finish.
+
+If detection fails, select a reply and choose **Review selected text**, or copy a reply and choose **Check clipboard** for a standalone check. Edit the proposed correction before choosing **Insert prompt**. Insertion requires an unchanged conversation and a single empty, writable editor. Use **Copy** if insertion fails. Nothing is sent automatically. Native app detection and insertion can vary by version. Run `python desktop_test.py` for simulated app tests.
+
+### Claude Code preview
+
+With the Claude CLI on PATH, run `node path/to/companion/launch-claude.cjs` from your project. This session uses a [Stop hook](https://code.claude.com/docs/en/hooks) for local rule checks only. Approving the popup requests another Claude turn, which can consume usage. Run `node companion_test.cjs` for payload tests.
+
+## Earlier chat examples
+
 Try the PCB example. Send **100 mm**, then **εeff = 3.6**, then **actually 20 cm**. One-way delay changes from 0.63289 ns to 1.2658 ns. Use Clear chat before changing designs.
 
 ## Signal Check v4
@@ -14,7 +32,7 @@ Start an existing llama.cpp Inkling server listening on 127.0.0.1 port 8670 with
 
     python local.py
 
-Open http://127.0.0.1:8770/ and choose Settings → Inkling 2 Mini. This forwards prompts only to the local endpoint and does not publish weights or expose the server to GitHub Pages. Disable circuit tools for pure model responses. Switching model clears history. Local Inkling is a separate, unscored option. Its performance was not included in the comparison. The optional launcher uses the Python standard library.
+Open http://127.0.0.1:8770/ with Inkling selected by default. This forwards prompts only to the local endpoint and does not publish weights or expose the server to GitHub Pages. Disable circuit tools for pure model responses. Switching model clears history. Local Inkling answers receive a separate review score when the endpoint is available.
 
 ### What was actually trained
 
@@ -169,3 +187,4 @@ Restrict the final logits to the single tokens " Yes" and " No". Compare argmax 
 Lower is better. Brier is mean squared probability error. ECE weights absolute bin gaps by sample fraction. Pythia got 160/300 right. Keeping only the highest head quartile gave 48% accuracy versus 53.3% overall. Scores cluster near chance. There is no demonstrated advantage over a constant or evidence for reliable selective answering. No threshold is used to gate chat. New free-form scores are exploratory.
 
 Semantic clustering of generated explanations, supervised abstention fine-tuning and preference optimization were not run. Binary token entropy ranks these forced choices identically to token confidence when lower entropy means more confident. A useful next experiment would hold out whole formula families and evaluate an independently trained action policy.
+
